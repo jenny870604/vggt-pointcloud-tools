@@ -147,3 +147,24 @@ skyseg.onnx
 # pixi environments
 .pixi
 *.egg-info
+
+# macOS
+.DS_Store
+
+# VGGT + GeoCalib custom project
+my_images/
+output_vggt/
+output_geocalib/
+runs/
+manual_split_results/
+
+# Point cloud and prediction results
+*.ply
+*.npz
+*.npy
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
