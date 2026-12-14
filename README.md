@@ -1,23 +1,25 @@
-# VGGT Point Cloud Tools｜多視角 3D 重建、水平校正比較與物件編輯
+# VGGT Point Cloud Tools
 
-從不同角度拍攝同一個靜態場景，重建彩色點雲，再於同一個視窗框選、命名、移動及旋轉物件。以桌上的玩偶為例，校正後可沿 XY 平面移動玩偶，保持高度不變，並匯出編輯後的完整場景。
+**English** · [繁體中文](README.zh-TW.md)
 
-已有點雲和 GeoCalib 參數時，可直接跳到[五組校正比較](#比較五種點雲校正方法)。
+Reconstruct a colored 3D point cloud from overlapping photos of a static scene, compare five ways to level it, and edit individual objects. For example, you can select a figurine on a table, slide it across the XY plane without changing its height, and export the edited scene.
 
-## 專案結構
+Already have a point cloud and GeoCalib parameters? Skip to [Compare five alignment methods](#compare-five-alignment-methods).
 
-在 Apple Silicon Mac 上，使用 [VGGT](https://github.com/facebookresearch/vggt) 重建點雲，並以 [GeoCalib](https://github.com/cvg/GeoCalib) 估計第一張影像的垂直方向。以下列出本專題的四支程式。執行時仍需保留上游 VGGT 套件、模型依賴與授權檔。
+## Project structure
 
-| 程式 | 用途 |
+The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstruction on Apple Silicon and [GeoCalib](https://github.com/cvg/GeoCalib) to estimate the vertical direction from the first image. Keep the upstream VGGT package, dependencies, and license files alongside these four scripts.
+
+| Script | Purpose |
 | --- | --- |
-| `main.py` | 串接重建、GeoCalib 推論、五組校正比較與編輯器 |
-| `run_vggt.py` | 讀取照片，以 MPS 重建並保存點雲和照片順序 |
-| `run_all.py` | 使用已有的 PLY 與重力參數比較 A～E 組 |
-| `manual_split_move.py` | 互動分割、平移、旋轉及匯出點雲 |
+| `main.py` | Run reconstruction, estimate gravity, compare alignments, and open the editor |
+| `run_vggt.py` | Run VGGT with PyTorch MPS and save the point cloud and image order |
+| `run_all.py` | Compare methods A–E using an existing PLY file and gravity estimate |
+| `manual_split_move.py` | Select, move, rotate, and export objects interactively |
 
-## 安裝
+## Installation
 
-完整重建流程需要支援 MPS 的 Mac。建議使用 Python 3.11 和獨立虛擬環境。請先安裝 Git，首次執行需要網路下載模型權重。
+The full reconstruction workflow targets Macs with MPS support. Install Git and use Python 3.11 in a virtual environment. The first run needs internet access to download model weights.
 
 ```bash
 git clone https://github.com/jenny870604/vggt-pointcloud-tools.git
@@ -28,41 +30,41 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-## 快速開始
+## Quick start
 
-在專案根目錄建立 `my_images/`，放入至少兩張有重疊視野的 JPG、JPEG 或 PNG。建議以 `001.jpg`、`002.jpg` 等方式命名。程式按檔名排序，可在 VGGT 推論腳本調整 `MAX_IMAGES` 和 `LONG_SIDE`。建議先用 5 張、長邊 280 測試，再依記憶體容量調整。
+Create `my_images/` in the project root. Add at least two overlapping views of the same scene in JPG, JPEG, or PNG format. Files are sorted by name, so use names such as `001.jpg` and `002.jpg`. Start with `MAX_IMAGES = 5` and `LONG_SIDE = 280` in `run_vggt.py`, then adjust them to fit available memory.
 
 ```bash
 python main.py
 ```
 
-預設會比較五組方法並開啟 E 組編輯器。第一次使用建議先執行 `python main.py --no-editor`，再檢查比較圖。每次執行使用新的 `runs/<批次>/`，終端機會顯示比較結果的完整路徑。
+By default, the pipeline compares all five methods and opens group E in the editor. On your first run, try `python main.py --no-editor` to inspect the comparison first. Each run creates a new `runs/<run_id>/` directory and prints the comparison folder path.
 
-| 需求 | 指令 |
+| Task | Command |
 | --- | --- |
-| 指定照片資料夾 | `python main.py --images ./photos` |
-| 執行比較後編輯 B 組 | `python main.py --group B` |
-| 沿用重建，重新估計重力 | `python main.py --reuse runs/RUN_ID --images my_images` |
-| 沿用點雲及重力參數 | `python main.py --reuse output_vggt --params output_geocalib/geocalib_params.npz --no-editor` |
-| 直接編輯任一點雲 | `python main.py --edit path/to/E.ply` |
+| Use a different image directory | `python main.py --images ./photos` |
+| Open group B after comparison | `python main.py --group B` |
+| Reuse a reconstruction and estimate gravity again | `python main.py --reuse runs/RUN_ID --images my_images` |
+| Reuse both the point cloud and gravity estimate | `python main.py --reuse output_vggt --params output_geocalib/geocalib_params.npz --no-editor` |
+| Edit an existing point cloud | `python main.py --edit path/to/E.ply` |
 
-將範例路徑換成實際位置。單用 `--reuse` 時需保留原始照片、含 `image_names` 的 `prediction.npz` 和 `point_cloud.ply`。如果另給 `--params`，只需要點雲和相符的重力參數。切換第一張照片時請重新執行完整流程。
+Replace example paths with your own. With `--reuse` alone, keep the original images, `prediction.npz` containing `image_names`, and `point_cloud.ply`. With `--reuse` and `--params`, you only need the point cloud and matching gravity parameters. Run the full pipeline again if you change the first image.
 
-## 比較五種點雲校正方法
+## Compare five alignment methods
 
-`run_all.py` 讀取同一次重建的點雲與第一張影像的 GeoCalib 參數，一次比較五組方法。它只做後處理，不執行 VGGT 或 GeoCalib 推論。
+`run_all.py` operates on the point cloud and first-image gravity estimate from the same reconstruction. It skips model inference.
 
-| 組別 | 方法 | 如何決定垂直方向 |
+| Group | Method | How it determines the vertical direction |
 | --- | --- | --- |
-| A | VGGT | 固定轉換相機座標軸，將影像上方當成 +Z |
-| B | GeoCalib | 依第一張影像估計的重力方向校正 |
-| C | RANSAC + SVD | 從 A 尋找下方支撐平面，以 SVD 精修法向量 |
-| D | GeoCalib + RANSAC + SVD | 從 B 再做一次支撐平面校正 |
-| E | 依角度選擇 B 或 D | D 通過平面檢查且額外旋轉不超過 5° 時採用 D，否則保留 B |
+| A | VGGT baseline | Remap the camera axes so image up becomes +Z |
+| B | GeoCalib | Align the scene using the gravity estimate from the first image |
+| C | RANSAC + SVD | Find a support plane in the lower part of A and refine its normal with SVD |
+| D | GeoCalib + RANSAC + SVD | Apply the same plane fitting procedure to B |
+| E | Adaptive selection | Use D if its plane passes the reliability checks and the additional rotation is at most 5°. Otherwise keep B |
 
-### 執行比較
+### Run a comparison
 
-若兩個檔案都在同一個 `runs/` 子資料夾，將下方的 `RUN_ID` 換成實際資料夾名稱。若分開存放，直接指定各自的路徑。
+If both files are in the same run directory, replace `RUN_ID` with its name. Otherwise, supply the two paths separately.
 
 ```bash
 python run_all.py --ply runs/RUN_ID/point_cloud.ply \
@@ -70,59 +72,59 @@ python run_all.py --ply runs/RUN_ID/point_cloud.ply \
   --tol 0.025 --max-angle 5
 ```
 
-若檔案分別位於 `output_vggt/point_cloud.ply` 和 `output_geocalib/geocalib_params.npz`，直接執行 `python run_all.py`。更換第一張影像後，需重新執行 VGGT 和 GeoCalib。只調整比較參數時可沿用原本的 PLY 和 NPZ。
+Run `python run_all.py` without arguments if your inputs are `output_vggt/point_cloud.ply` and `output_geocalib/geocalib_params.npz`. You can reuse these files while tuning the comparison parameters.
 
-- `--tol` 控制點到平面的容許距離，預設為場景尺度的 2.5%。
-- `--max-angle` 限制 E 組接受的額外旋轉角度，預設 5°。這是實驗設定，尚未跨場景驗證。
-- `--no-ply` 略過輸出點雲，保留比較圖、轉換矩陣與 CSV。
-- `--office` 僅適用於下方辦公室原始視角及相近尺度。它以相機座標 `-Y > 0.90` 篩選天花板候選點，換視角後這個條件可能選錯表面。
+- `--tol` sets the point-to-plane distance tolerance as a fraction of scene scale. The default is 0.025 (2.5%).
+- `--max-angle` sets the largest additional rotation E will accept. The 5° default is experimental and has not been validated across scenes.
+- `--no-ply` skips point cloud export while retaining plots, matrices, and the CSV.
+- `--office` estimates ceiling tilt for the original office viewpoint and scale. It selects candidates with camera coordinates satisfying `-Y > 0.90`. A different viewpoint can cause this filter to select the wrong surface.
 
-單獨執行 `run_all.py` 時預設建立 `output_compare/<時間戳記>/`。查看 `comparison.png` 可比較正面、側面與俯視投影。正面只顯示原始相機前方的點。橘色虛線標示擬合平面的高度，未必對應地板。
+Standalone comparisons go to `output_compare/<timestamp>/`. Open `comparison.png` for front, side, and top views. The front view shows only points in front of the original camera. Orange dashed lines mark the fitted plane, which may be a tabletop or another surface.
 
-`results.csv` 記錄各組狀態、建議旋轉角度及 E 組選擇原因。**建議旋轉角度和校正後的水平誤差是兩個不同的量。** 成功的組別另存 PLY 和 4×4 轉換矩陣。若 C 或 D 找不到可信平面，程式會記錄原因並繼續其他組別。
+`results.csv` records the status of each method, the proposed rotation, and the reason for group E’s decision. **The proposed rotation measures how far RANSAC would turn the scene. Residual tilt measures how far a reference surface remains from horizontal.** If C or D fails, the script records the reason and continues with the other methods.
 
-### 辦公室案例
+### Office case study
 
-同一間辦公室的 26 張影像以五種順序輸入 VGGT，輸入尺寸為 392 × 252。下表以天花板近似水平為前提，列出擬合平面法向量與垂直軸的夾角，單位為度，越小越接近水平。
+Five image orders used the same 26 office photos at 392 × 252 pixels. Assuming a level ceiling, we estimated tilt as the angle between the fitted ceiling normal and the vertical axis. Values are in degrees. Lower is better.
 
-| 第一張影像 | A | B | C | D | E |
+| First view | A | B | C | D | E |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 正常拍攝 | 1.09 | 1.36 | 15.86 | 12.17 | 1.36 |
-| 大角度仰拍 | 54.83 | 2.70 | 55.28 | 15.03 | 2.70 |
-| 側拍牆壁 | 1.12 | 1.01 | 2.72 | 6.62 | 1.01 |
-| 小角度仰拍 | 19.95 | 1.07 | 13.56 | 12.29 | 1.07 |
-| 俯拍桌面 | 29.59 | 0.98 | 偵測失敗 | 11.65 | 0.98 |
+| Straight ahead | 1.09 | 1.36 | 15.86 | 12.17 | 1.36 |
+| Steep upward view | 54.83 | 2.70 | 55.28 | 15.03 | 2.70 |
+| Side wall | 1.12 | 1.01 | 2.72 | 6.62 | 1.01 |
+| Slight upward view | 19.95 | 1.07 | 13.56 | 12.29 | 1.07 |
+| Looking down at the desk | 29.59 | 0.98 | Failed | 11.65 | 0.98 |
 
-大角度仰拍時，GeoCalib 將估計傾角從 54.83° 降至 2.70°，再套用平面校正後反而增加到 15.03°。五次測試中，D 組建議的額外旋轉角度都超過 5°，因此 E 組全部保留 B 組結果。這個案例尚未證明 E 優於單獨使用 GeoCalib。
+For the steep upward view, GeoCalib reduced estimated tilt from 54.83° to 2.70°. Plane fitting then increased it to 15.03°. In all five runs, D proposed more than 5° of additional rotation, so E kept B every time. These results show no advantage for E over GeoCalib alone in this scene.
 
-**評估限制**　不同順序的實驗另以影像及像素位置匹配原始視角選出的天花板區域，再擬合平面。這項跨視角匹配未整合進 `run_all.py`。部分實驗也改變了其餘影像的順序。結果只描述單一場景的水平程度，缺少獨立重力真值，無法據此判斷整體重建精度。
+**Evaluation limits.** We matched images and pixel positions across runs to locate the ceiling region selected in the original view, then fitted a plane to that region. This matching step is separate from `run_all.py`. Some runs also changed the order of the remaining images. The measurements describe leveling in one room without independent gravity ground truth. They do not measure overall reconstruction accuracy.
 
-## 分割與編輯
+## Select and edit objects
 
-1. 用 **Rectangle** 或 **Polygon** 選取物件。切換視角後用 **Intersect** 排除背景，再用 **Subtract** 移除誤選的點。
-2. 輸入名稱，按 **Add object**。已加入的物件會暫時隱藏，方便繼續分割。
-3. 按 **Move** 顯示完整場景，以 **Next object** 切換物件。橘色表示目前操作的物件。
-4. 用 X、Y、Z 按鈕平移，或用 **Turn** 每次旋轉 5°。按 **Undo move** 復原，按 **Select** 返回分割模式。
-5. 按 **Export all** 匯出物件、剩餘點雲及完整場景。
+1. Draw a **Rectangle** or **Polygon** around an object. Switch between XY, XZ, and YZ views. Use **Intersect** to exclude background points and **Subtract** to remove unwanted points.
+2. Enter a name and click **Add object**. The editor temporarily hides that object so you can select others.
+3. Click **Move** to show the full scene. Use **Next object** to switch objects. Orange highlights the active object.
+4. Translate along X, Y, or Z, or click **Turn** to rotate 5° around Z. Use **Undo move** to reverse a change or **Select** to resume selection.
+5. Click **Export all** to save individual objects, the remaining points, and the full edited scene.
 
-## 主要輸出
+## Outputs
 
-以 `main.py` 完整重建時，`runs/<批次>/` 包含原始 `point_cloud.ply`、`prediction.npz` 和 `geocalib_params.npz`。沿用重建時，原始檔留在來源目錄。
+A full `main.py` run saves `point_cloud.ply`, `prediction.npz`, and `geocalib_params.npz` in `runs/<run_id>/`. When reusing a reconstruction, its original files stay in the source directory.
 
-| 比較資料夾 `compare/<時間戳記>/` 內的檔案 | 用途 |
+| Files in `compare/<timestamp>/` | Contents |
 | --- | --- |
-| `A.ply` 至 `E.ply` | 各組輸出。C 或 D 偵測失敗時略過該組 |
-| `A_matrix.npy` 至 `E_matrix.npy` | 由原始點雲轉到各組座標的 4×4 矩陣 |
-| `comparison.png`、`results.csv` | 三視圖、旋轉角度與採用或退回的原因 |
+| `A.ply` through `E.ply` | One cloud per successful method. Failed C or D runs omit that cloud |
+| `A_matrix.npy` through `E_matrix.npy` | 4 × 4 transforms from the original cloud to each successful output |
+| `comparison.png` and `results.csv` | Three views, proposed rotations, and selection or fallback reasons |
 
-編輯後的完整場景位於所選 PLY 旁的 `manual_split_results/<匯出批次>/scene_edited.ply`。
+The editor saves the complete scene under `manual_split_results/<export_id>/scene_edited.ply` alongside the selected PLY file.
 
-## 使用限制
+## Limitations
 
-若桌面與地板同時入鏡，請檢查擬合平面是否符合預期。E 組退回 B 時只校正垂直方向，不會將支撐面移到 Z = 0。點雲使用模型單位，尚未換算成公尺。移動物件後，原先被遮擋的區域可能留下空洞。
+When both a floor and a tabletop are visible, check which surface the algorithm selected. If E falls back to B, the scene is oriented vertically without shifting a support plane to Z = 0. Coordinates are in model units. Moving objects may expose holes where the original cameras could not see behind them.
 
-## 來源與授權
+## Credits and licenses
 
-- [VGGT 原始專案](https://github.com/facebookresearch/vggt) · [VGGT 授權條款](LICENSE.txt)
-- [GeoCalib 原始專案與授權資訊](https://github.com/cvg/GeoCalib)
-- 本專題載入 [facebook/VGGT-1B](https://huggingface.co/facebook/VGGT-1B)。使用或散布模型前，請另行確認該權重的授權條款。
+- [VGGT repository](https://github.com/facebookresearch/vggt) · [VGGT license](LICENSE.txt)
+- [GeoCalib repository and license information](https://github.com/cvg/GeoCalib)
+- This project loads [facebook/VGGT-1B](https://huggingface.co/facebook/VGGT-1B). Check the checkpoint’s license before using or redistributing the weights.
