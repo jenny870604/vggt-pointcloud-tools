@@ -15,8 +15,8 @@ IMAGE_DIR = ROOT / "my_images"
 OUTPUT_DIR = ROOT / "output_vggt"
 
 # 首次先測試 2 張照片與較小尺寸。
-MAX_IMAGES = 5
-LONG_SIDE = 280  # 必須是 patch size 14 的倍數
+MAX_IMAGES = 26
+LONG_SIDE = 392  # 必須是 patch size 14 的倍數
 
 
 def main():
@@ -102,7 +102,7 @@ def main():
 
     # 僅供首次展示：保留有效點中信心分數較高的一半。
     # 這個分數不是機率，也不是準確率。
-    threshold = np.quantile(confidence[valid], 0.5)
+    threshold = np.quantile(confidence[valid], 0.1)
     keep = valid & (confidence >= threshold)
 
     xyz = points[keep]

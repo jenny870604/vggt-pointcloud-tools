@@ -28,7 +28,7 @@ def preview(before, after, colors, path):
             ["Before | camera frame", "After | Z up"], ["-Y", "Z"]):
         ax.scatter(*points.T, c=colors, s=0.6, linewidths=0)
         ax.set_aspect("equal", adjustable="datalim")
-        ax.set(title=title, xlabel="Forward", ylabel=label)
+        ax.set(title=title, xlabel="X", ylabel=label)
         ax.grid(alpha=.2)
     fig.savefig(path, dpi=170)
     plt.close(fig)
@@ -87,8 +87,8 @@ def main():
     print("校正後單位上方向", np.round(R @ (up/np.linalg.norm(up)),6))
     if not a.no_preview:
         path = out.with_name(out.stem+"_compare.png")
-        preview(np.column_stack((sample[:,2],-sample[:,1])),
-                (sample @ R.T)[:,1:], colors, path)
+        preview(np.column_stack((sample[:,0],-sample[:,1])),
+                (sample @ R.T)[:, [0, 2]], colors, path)
         print("側視對照圖",path)
 
 if __name__ == "__main__":

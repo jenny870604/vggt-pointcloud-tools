@@ -151,14 +151,15 @@ skyseg.onnx
 # macOS
 .DS_Store
 
-# VGGT + GeoCalib custom project
+# Experiment outputs
 my_images/
 output_vggt/
 output_geocalib/
 runs/
 manual_split_results/
+output_compare/
 
-# Point cloud and prediction results
+# Point cloud and prediction files
 *.ply
 *.npz
 *.npy

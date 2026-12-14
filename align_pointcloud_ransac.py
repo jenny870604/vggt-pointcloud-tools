@@ -51,7 +51,7 @@ def bed(points, tol):
         raise ValueError("找不到可信的下方平面，請檢查原始方向或調整 --tol")
     for _ in range(4):
         if keep.mean()<.05 or keep.sum()<30:
-            raise ValueError("床面候選點不足")
+            raise ValueError("候選點不足")
         center = q[keep].mean(0)
         _,sv,V = np.linalg.svd(q[keep]-center,full_matrices=False)
         n = V[-1]*np.sign(V[-1,2])
@@ -72,13 +72,13 @@ def preview(raw,geo,final,mask,colors,path):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     fig,axes=plt.subplots(1,3,figsize=(16,5),constrained_layout=True)
-    for ax,p,title in zip(axes,[raw,geo[:,1:],final[:,1:]],
+    for ax,p,title in zip(axes,[raw,geo[:, [0, 2]],final[:, [0, 2]]],
                           ["1   Camera","2   GeoCalib | cyan = plane candidates","3   Bed aligned | Z = 0"]):
         ax.scatter(*p.T,c=colors,s=.6,linewidths=0)
         ax.set_aspect("equal",adjustable="datalim")
-        ax.set(title=title,xlabel="Forward",ylabel="-Y" if ax==axes[0] else "Z")
+        ax.set(title=title,xlabel="X",ylabel="-Y" if ax==axes[0] else "Z")
         ax.grid(alpha=.2)
-    axes[1].scatter(*geo[mask,1:].T,c="#00ced1",s=.5,linewidths=0)
+    axes[1].scatter(*geo[mask][:, [0, 2]].T,c="#00ced1",s=.5,linewidths=0)
     axes[2].axhline(0,color="#e67e22",ls="--",lw=1)
     fig.savefig(path,dpi=170)
     plt.close(fig)
@@ -87,14 +87,14 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--ply", type=Path, default=ROOT/"output_vggt/point_cloud.ply")
     p.add_argument("--params", type=Path, default=ROOT/"output_geocalib/geocalib_params.npz")
-    p.add_argument("--out", type=Path, help="預設在輸入檔旁加上 _plane_aligned.ply")
+    p.add_argument("--out", type=Path, help="預設在輸入檔旁加上 _adaptive.ply")
     p.add_argument("--flip", choices=["x","y","z","xy","xz","yz","xyz"],
                    default=None, help="還原匯出 PLY 時曾乘以 -1 的軸，例如 --flip yz")
     p.add_argument("--no-preview", action="store_true")
     p.add_argument("--tol",type=float,default=.012,help="床面距離容差相對於場景尺寸，預設 0.012")
     a = p.parse_args()
     src = a.ply
-    out = a.out or src.with_name(src.stem + "_plane_aligned.ply")
+    out = a.out or src.with_name(src.stem + "_adaptive.ply")
     if out.suffix.lower() != ".ply" or out.resolve() == src.resolve() or (out.exists() and out.samefile(src)):
         p.error("請指定與原檔不同的 .ply 路徑")
     for f in (src, a.params):
@@ -122,7 +122,39 @@ def main():
     if len(sample)<60 or not np.isfinite(sample).all():
         p.error("有效點不足或存在非有限值")
     geo = sample @ R.T
-    B,t,mask = bed(geo,a.tol)
+    # B,t,mask = bed(geo,a.tol)
+    # transform = B @ transform
+  
+    # 自適應 RANSAC
+    MAX_ANGLE = 5.0
+
+    try:
+        B, t, mask = bed(geo, a.tol)
+
+        # 計算 RANSAC 額外校正的角度
+        angle = np.degrees(
+            np.arccos(np.clip(B[2, 2], -1, 1))
+        )
+
+        print(f"RANSAC 校正角度：{angle:.2f}°")
+
+        if angle <= MAX_ANGLE:
+            print("採用 GeoCalib + RANSAC")
+
+        else:
+            print("校正角度過大，僅採用 GeoCalib")
+            B = np.eye(3)
+            t = np.zeros(3)
+            mask = np.zeros(len(geo), dtype=bool)
+
+    except ValueError as e:
+        print(f"RANSAC 偵測失敗：{e}")
+        print("僅採用 GeoCalib")
+
+        B = np.eye(3)
+        t = np.zeros(3)
+        mask = np.zeros(len(geo), dtype=bool)
+
     transform = B @ transform
     groups = [tuple("xyz")]
     if all(k in fields for k in ("nx","ny","nz")):
@@ -146,7 +178,7 @@ def main():
     print("第一階段單位上方向", np.round(R @ (up/np.linalg.norm(up)),6))
     if not a.no_preview:
         path = out.with_name(out.stem+"_compare.png")
-        preview(np.column_stack((sample[:,2],-sample[:,1])),
+        preview(np.column_stack((sample[:,0],-sample[:,1])),
                 geo,geo @ B.T+t,mask,colors,path)
         print("側視對照圖",path)
 
