@@ -4,14 +4,16 @@
 
 已有點雲和 GeoCalib 參數時，可直接跳到[五組校正比較](#比較五種點雲校正方法)。
 
-## 專題實作
+## 專案結構
 
-本專題使用 [VGGT](https://github.com/facebookresearch/vggt) 預訓練模型重建點雲，使用 [GeoCalib](https://github.com/cvg/GeoCalib) 估計相機的垂直方向。我在 MacBook Air M3（16 GB）上調整推論設定，並實作以下流程。
+在 Apple Silicon Mac 上，使用 [VGGT](https://github.com/facebookresearch/vggt) 重建點雲，並以 [GeoCalib](https://github.com/cvg/GeoCalib) 估計第一張影像的垂直方向。以下列出本專題的四支程式。執行時仍需保留上游 VGGT 套件、模型依賴與授權檔。
 
-1. **重建**　以 PyTorch MPS 執行 VGGT，保存點雲與實際輸入的照片順序。
-2. **方向校正**　從 `prediction.npz` 取得第一張照片的檔名，用 GeoCalib 在 CPU 推論，將場景上方對齊 +Z。
-3. **平面校正**　用 RANSAC 尋找場景下方接近水平的支撐平面，旋轉點雲並將擬合平面移至 Z = 0。
-4. **互動編輯**　在 XY、XZ、YZ 投影間切換，手動分割物件，再對選取的物件平移或繞 Z 軸旋轉。
+| 程式 | 用途 |
+| --- | --- |
+| `main.py` | 串接重建、GeoCalib 推論、五組校正比較與編輯器 |
+| `run_vggt.py` | 讀取照片，以 MPS 重建並保存點雲和照片順序 |
+| `run_all.py` | 使用已有的 PLY 與重力參數比較 A～E 組 |
+| `manual_split_move.py` | 互動分割、平移、旋轉及匯出點雲 |
 
 ## 安裝
 
@@ -34,16 +36,17 @@ python -m pip check
 python main.py
 ```
 
-每次重建或重新校正都會在 `runs/` 建立時間戳記資料夾。以下指令可分別使用，請將路徑換成自己的檔案位置。
+預設會比較五組方法並開啟 E 組編輯器。第一次使用建議先執行 `python main.py --no-editor`，再檢查比較圖。每次執行使用新的 `runs/<批次>/`，終端機會顯示比較結果的完整路徑。
 
 | 需求 | 指令 |
 | --- | --- |
 | 指定照片資料夾 | `python main.py --images ./photos` |
-| 校正後先檢查比較圖 | `python main.py --no-editor` |
-| 沿用已有的重建結果 | `python main.py --reuse runs/RUN_ID --images my_images` |
-| 直接編輯已校正的點雲 | `python main.py --edit runs/RUN_ID/point_cloud_plane_aligned.ply` |
+| 執行比較後編輯 B 組 | `python main.py --group B` |
+| 沿用重建，重新估計重力 | `python main.py --reuse runs/RUN_ID --images my_images` |
+| 沿用點雲及重力參數 | `python main.py --reuse output_vggt --params output_geocalib/geocalib_params.npz --no-editor` |
+| 直接編輯任一點雲 | `python main.py --edit path/to/E.ply` |
 
-使用 `--reuse` 時，資料夾需包含同一次重建的 `prediction.npz` 和 `point_cloud.ply`。請保留原始照片與檔名，讓 GeoCalib 能讀取相同的第一張照片。
+將範例路徑換成實際位置。單用 `--reuse` 時需保留原始照片、含 `image_names` 的 `prediction.npz` 和 `point_cloud.ply`。如果另給 `--params`，只需要點雲和相符的重力參數。切換第一張照片時請重新執行完整流程。
 
 ## 比較五種點雲校正方法
 
@@ -74,7 +77,7 @@ python run_all.py --ply runs/RUN_ID/point_cloud.ply \
 - `--no-ply` 略過輸出點雲，保留比較圖、轉換矩陣與 CSV。
 - `--office` 僅適用於下方辦公室原始視角及相近尺度。它以相機座標 `-Y > 0.90` 篩選天花板候選點，換視角後這個條件可能選錯表面。
 
-每次執行會建立 `output_compare/<時間戳記>/`。查看 `comparison.png` 可比較正面、側面與俯視投影。正面只顯示原始相機前方的點。橘色虛線標示擬合平面的高度，未必對應地板。
+單獨執行 `run_all.py` 時預設建立 `output_compare/<時間戳記>/`。查看 `comparison.png` 可比較正面、側面與俯視投影。正面只顯示原始相機前方的點。橘色虛線標示擬合平面的高度，未必對應地板。
 
 `results.csv` 記錄各組狀態、建議旋轉角度及 E 組選擇原因。**建議旋轉角度和校正後的水平誤差是兩個不同的量。** 成功的組別另存 PLY 和 4×4 轉換矩陣。若 C 或 D 找不到可信平面，程式會記錄原因並繼續其他組別。
 
@@ -104,18 +107,19 @@ python run_all.py --ply runs/RUN_ID/point_cloud.ply \
 
 ## 主要輸出
 
-| 檔案 | 用途 |
+以 `main.py` 完整重建時，`runs/<批次>/` 包含原始 `point_cloud.ply`、`prediction.npz` 和 `geocalib_params.npz`。沿用重建時，原始檔留在來源目錄。
+
+| 比較資料夾 `compare/<時間戳記>/` 內的檔案 | 用途 |
 | --- | --- |
-| `point_cloud.ply`、`prediction.npz` | 原始點雲及重建資料 |
-| `geocalib_params.npz` | 第一張照片的校正參數 |
-| `point_cloud_plane_aligned_compare.png` | 比較原始、重力校正及平面校正結果 |
-| `point_cloud_plane_aligned.ply` | 編輯器載入的校正點雲 |
-| `point_cloud_plane_aligned_matrix.npy` | 從原始點雲到校正點雲的 4×4 轉換矩陣 |
-| `manual_split_results/<匯出批次>/scene_edited.ply` | 編輯後的完整場景，位於輸入 PLY 所在資料夾下 |
+| `A.ply` 至 `E.ply` | 各組輸出。C 或 D 偵測失敗時略過該組 |
+| `A_matrix.npy` 至 `E_matrix.npy` | 由原始點雲轉到各組座標的 4×4 矩陣 |
+| `comparison.png`、`results.csv` | 三視圖、旋轉角度與採用或退回的原因 |
+
+編輯後的完整場景位於所選 PLY 旁的 `manual_split_results/<匯出批次>/scene_edited.ply`。
 
 ## 使用限制
 
-校正前請確認場景中有足夠的水平支撐面。若桌面與地板同時入鏡，請檢查比較圖中青色點是否落在預期平面。Z = 0 代表擬合平面的高度。點雲座標採用模型單位，未換算成公尺。移動物件後，原先被遮擋的區域可能留下空洞。
+若桌面與地板同時入鏡，請檢查擬合平面是否符合預期。E 組退回 B 時只校正垂直方向，不會將支撐面移到 Z = 0。點雲使用模型單位，尚未換算成公尺。移動物件後，原先被遮擋的區域可能留下空洞。
 
 ## 來源與授權
 
