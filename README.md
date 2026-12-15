@@ -80,27 +80,10 @@ Run `python run_all.py` without arguments if your inputs are `output_vggt/point_
 - `--tol` sets the point-to-plane distance tolerance as a fraction of scene scale. The default is 0.025 (2.5%).
 - `--max-angle` sets the largest additional rotation E will accept. The 5° default is experimental and has not been validated against independent gravity measurements.
 - `--no-ply` skips point cloud export while retaining plots, matrices, and the CSV.
-- `--office` estimates ceiling tilt for the original office viewpoint and scale. It selects candidates with camera coordinates satisfying `-Y > 0.90`. A different viewpoint can cause this filter to select the wrong surface.
 
 Standalone comparisons go to `output_compare/<timestamp>/`. Open `comparison.png` for front, side, and top views. The front view shows only points in front of the original camera. Orange dashed lines mark the fitted plane, which may be a tabletop or another surface.
 
 `results.csv` records the status of each method, the proposed rotation, and the reason for group E’s decision. **The proposed rotation measures how far RANSAC would turn the scene. Residual tilt measures how far a reference surface remains from horizontal.** If C or D fails, the script records the reason and continues with the other methods.
-
-### Office case study
-
-Five image orders used the same 26 office photos at 392 × 252 pixels. Assuming a level ceiling, we estimated tilt as the angle between the fitted ceiling normal and the vertical axis. Values are in degrees. Lower is better.
-
-| First view | A | B | C | D | E |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Straight ahead | 1.09 | 1.36 | 15.86 | 12.17 | 1.36 |
-| Steep upward view | 54.83 | 2.70 | 55.28 | 15.03 | 2.70 |
-| Side wall | 1.12 | 1.01 | 2.72 | 6.62 | 1.01 |
-| Slight upward view | 19.95 | 1.07 | 13.56 | 12.29 | 1.07 |
-| Looking down at the desk | 29.59 | 0.98 | Failed | 11.65 | 0.98 |
-
-For the steep upward view, GeoCalib reduced estimated tilt from 54.83° to 2.70°. Plane fitting then increased it to 15.03°. In all five runs, D proposed more than 5° of additional rotation, so E kept B every time. These results show no advantage for E over GeoCalib alone in this scene.
-
-**Evaluation limits.** We matched images and pixel positions across runs to locate the ceiling region selected in the original view, then fitted a plane to that region. This matching step is separate from `run_all.py`. Some runs also changed the order of the remaining images. The measurements describe leveling in one room without independent gravity ground truth. They do not measure overall reconstruction accuracy.
 
 ## Alignment stability tests
 
@@ -135,11 +118,11 @@ These tests use `--tol 0.012` (the default for `run_all.py` is 0.025) and `--max
 | Living Room | Wide | 0/18 | 18/18 | 0/18 | 18/18 | 18/18 |
 | Living Room | Gravity | — | 4/16 | — | 9/16 | 8/16 |
 
-[Download the results CSV](docs/alignment-results.csv). Office and Living Room labels were inferred from baseline fits. A dash indicates an untested method.
+[Download the results CSV](alignment-results.csv). Office and Living Room labels were inferred from baseline fits. A dash indicates an untested method.
 
 Rotation trials rotate the cloud and gravity direction together, so B should show near-zero drift. Gravity trials hold the cloud fixed and inject 1°, 3°, 5° and 10° offsets in four directions each. In Living Room, D returned 10 outputs and passed 9 trials. E returned all 16 outputs and passed 8. The fallback improved availability but sometimes discarded a useful correction.
 
-**Scope.** These tests measure directional stability under synthetic perturbations. The office case study above estimates tilt using a ceiling. Neither experiment has independent gravity ground truth.
+**Scope.** These tests measure directional stability under synthetic perturbations. Without an independent gravity reference, they cannot establish absolute leveling accuracy.
 
 ## Select and edit objects
 
