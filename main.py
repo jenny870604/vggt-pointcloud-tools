@@ -15,7 +15,7 @@ def run(*args):
 def first_image(folder, images):
     with np.load(folder/'prediction.npz', allow_pickle=False) as data:
         if 'image_names' not in data:
-            raise ValueError('prediction.npz 缺少 image_names，請用相容的 run_mac.py 重建')
+            raise ValueError('prediction.npz 缺少 image_names，請用相容的 run_vggt.py 重建')
         name = str(data['image_names'].reshape(-1)[0])
     first = images / Path(name).name
     if not first.is_file():
@@ -56,17 +56,17 @@ def main():
     src=a.reuse.resolve() if a.reuse else dest
     if not a.reuse:
         print('1/4 VGGT 重建',dest,flush=True)
-        run('-c','import sys, pathlib, run_mac as m; m.IMAGE_DIR=pathlib.Path(sys.argv[1]); m.OUTPUT_DIR=pathlib.Path(sys.argv[2]); m.main()',images,dest)
+        run('-c','import sys, pathlib, run_vggt as m; m.IMAGE_DIR=pathlib.Path(sys.argv[1]); m.OUTPUT_DIR=pathlib.Path(sys.argv[2]); m.main()',images,dest)
     for f in ('point_cloud.ply','prediction.npz'):
         if not (src/f).is_file():
-            p.error(f'找不到 {src/f}，請確認 run_mac.py 版本及資料夾')
+            p.error(f'找不到 {src/f}，請確認 run_vggt.py 版本及資料夾')
     first=first_image(src,images)
     print('2/4 GeoCalib 使用',first,flush=True)
     params=dest/'geocalib_params.npz'
     calibrate(first,params)
     out=dest/'point_cloud_plane_aligned.ply'
     print('3/4 支撐平面校正',flush=True)
-    run('align_pointcloud_ransac.py','--ply',src/'point_cloud.ply','--params',params,
+    run('run_ransac.py','--ply',src/'point_cloud.ply',
         '--out',out,'--tol',a.tol,*(['--flip',a.flip] if a.flip else []))
     if not a.no_editor:
         print('4/4 選取與移動',flush=True)

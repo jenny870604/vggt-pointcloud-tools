@@ -1,6 +1,6 @@
 # VGGT Point Cloud Tools｜多視角 3D 重建、水平校正比較與物件編輯
 
-[English](README.md) · **繁體中文**
+[English](README.md) · **繁體中文** · [校正穩定性測試](#校正穩定性測試)
 
 從不同角度拍攝同一個靜態場景，重建彩色點雲，再於同一個視窗框選、命名、移動及旋轉物件。以桌上的玩偶為例，校正後可沿 XY 平面移動玩偶，保持高度不變，並匯出編輯後的完整場景。
 
@@ -8,7 +8,7 @@
 
 ## 專案結構
 
-在 Apple Silicon Mac 上，使用 [VGGT](https://github.com/facebookresearch/vggt) 重建點雲，並以 [GeoCalib](https://github.com/cvg/GeoCalib) 估計第一張影像的垂直方向。以下列出本專題的四支程式。執行時仍需保留上游 VGGT 套件、模型依賴與授權檔。
+在 Apple Silicon Mac 上，使用 [VGGT](https://github.com/facebookresearch/vggt) 重建點雲，並以 [GeoCalib](https://github.com/cvg/GeoCalib) 估計第一張影像的垂直方向。以下列出本專題的七支程式。執行時仍需保留上游 VGGT 套件、模型依賴與授權檔。
 
 | 程式 | 用途 |
 | --- | --- |
@@ -16,6 +16,9 @@
 | `run_vggt.py` | 讀取照片，以 MPS 重建並保存點雲和照片順序 |
 | `run_all.py` | 使用已有的 PLY 與重力參數比較 A～E 組 |
 | `manual_split_move.py` | 互動分割、平移、旋轉及匯出點雲 |
+| `rotation_demo.py` | 輸入旋轉角度，匯出校正點雲與比較圖 |
+| `evaluate_stability.py` | 批次測試不同旋轉角度下的方向穩定性 |
+| `evaluate_gravity.py` | 固定點雲，測試重力方向偏差對 B、D、E 的影響 |
 
 ## 安裝
 
@@ -75,7 +78,7 @@ python run_all.py --ply runs/RUN_ID/point_cloud.ply \
 若檔案分別位於 `output_vggt/point_cloud.ply` 和 `output_geocalib/geocalib_params.npz`，直接執行 `python run_all.py`。更換第一張影像後，需重新執行 VGGT 和 GeoCalib。只調整比較參數時可沿用原本的 PLY 和 NPZ。
 
 - `--tol` 控制點到平面的容許距離，預設為場景尺度的 2.5%。
-- `--max-angle` 限制 E 組接受的額外旋轉角度，預設 5°。這是實驗設定，尚未跨場景驗證。
+- `--max-angle` 限制 E 組接受的額外旋轉角度，預設 5°。這是實驗設定，尚未以獨立水平真值驗證。
 - `--no-ply` 略過輸出點雲，保留比較圖、轉換矩陣與 CSV。
 - `--office` 僅適用於下方辦公室原始視角及相近尺度。它以相機座標 `-Y > 0.90` 篩選天花板候選點，換視角後這個條件可能選錯表面。
 
@@ -98,6 +101,45 @@ python run_all.py --ply runs/RUN_ID/point_cloud.ply \
 大角度仰拍時，GeoCalib 將估計傾角從 54.83° 降至 2.70°，再套用平面校正後反而增加到 15.03°。五次測試中，D 組建議的額外旋轉角度都超過 5°，因此 E 組全部保留 B 組結果。這個案例尚未證明 E 優於單獨使用 GeoCalib。
 
 **評估限制**　不同順序的實驗另以影像及像素位置匹配原始視角選出的天花板區域，再擬合平面。這項跨視角匹配未整合進 `run_all.py`。部分實驗也改變了其餘影像的順序。結果只描述單一場景的水平程度，缺少獨立重力真值，無法據此判斷整體重建精度。
+
+## 校正穩定性測試
+
+已有同一次比較的 `A.ply` 和 `B.ply` 就能測試。保留點的順序，將三支測試程式放在專案根目錄。若曾使用 `--no-ply`，請先重新執行比較並輸出點雲。
+
+把下方的 `SCENE` 換成實際含有這兩個檔案的資料夾。省略 `--folder` 時，程式會在 `output_compare/` 下選取 B.ply 修改時間最新的一組。切換場景時建議明確指定路徑。
+
+```bash
+python -m pip install numpy matplotlib plyfile
+SCENE="output_compare/TIMESTAMP"
+python rotation_demo.py --folder "$SCENE" --roll 10 --pitch -5
+python evaluate_stability.py --folder "$SCENE"
+python evaluate_stability.py --folder "$SCENE" --angles="5,0;10,0;15,0;20,0;25,0;30,0;35,0;40,0;45,0;0,5;0,10;0,15;0,20;0,25;0,30;0,35;0,40;0,45"
+python evaluate_gravity.py --folder "$SCENE" --angles 1,3,5,10
+```
+
+省略 Demo 的 `--roll` 和 `--pitch` 可互動輸入角度。每次執行會在 `rotation_results/<時間戳記>/` 建立新資料夾，保存來源、圖表與 CSV。Demo 另存各組成功產生的 PLY。
+
+### 三個場景的測試結果
+
+測試使用 `--tol 0.012`（`run_all.py` 預設為 0.025）和 `--max-angle 5`。每組以自身未受擾動的垂直方向為基準，換回原座標系後偏差不超過 2° 算成功。偵測失敗計入成功率分母，平均角度只計有效輸出。表內為成功次數／測試次數。
+
+| 場景 | 測試 | A | B | C | D | E |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Office | 小角度 | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Office | 大範圍 | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
+| Office | 重力偏差 | — | 4/16 | — | 16/16 | 9/16 |
+| Lecture Room | 小角度 | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Lecture Room | 大範圍 | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
+| Lecture Room | 重力偏差 | — | 4/16 | — | 16/16 | 10/16 |
+| Living Room | 小角度 | 0/10 | 10/10 | 0/10 | 10/10 | 10/10 |
+| Living Room | 大範圍 | 0/18 | 18/18 | 0/18 | 18/18 | 18/18 |
+| Living Room | 重力偏差 | — | 4/16 | — | 9/16 | 8/16 |
+
+[下載逐組統計 CSV](docs/alignment-results.csv) · Office 與 Living Room 的場景名稱依基準擬合角度推定。破折號表示未測試。
+
+旋轉測試同步旋轉點雲及重力方向，因此 B 的偏差預期接近零。重力測試則固定點雲，分別沿四個方向加入 1°、3°、5°、10° 偏差。客廳重力測試中，D 有 10 次輸出、9 次通過，E 有 16 次輸出、8 次通過。退回機制增加了輸出次數，也可能放棄有效的修正。
+
+**評估範圍**　這些數據衡量人工擾動下的方向穩定性。上方辦公室案例另以天花板估計傾角。兩項測試都缺少獨立重力真值。
 
 ## 分割與編輯
 

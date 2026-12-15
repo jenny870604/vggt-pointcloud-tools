@@ -94,7 +94,7 @@ def main():
     p.add_argument('--ply',type=Path,default=ROOT/'output_vggt/point_cloud.ply')
     p.add_argument('--params',type=Path,default=ROOT/'output_geocalib/geocalib_params.npz')
     p.add_argument('--out',type=Path,default=ROOT/'output_compare')
-    p.add_argument('--tol',type=float,default=.025)
+    p.add_argument('--tol',type=float,default=.012)
     p.add_argument('--max-angle',type=float,default=5.)
     p.add_argument('--flip',choices='x y z xy xz yz xyz'.split(),default='')
     p.add_argument('--office',action='store_true',help='僅限之前的 26 張辦公室，估算天花板傾角')

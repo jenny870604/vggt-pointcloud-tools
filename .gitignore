@@ -158,6 +158,7 @@ output_geocalib/
 runs/
 manual_split_results/
 output_compare/
+rotation_results/
 
 # Point cloud and prediction files
 *.ply

@@ -1,0 +1,40 @@
+scene,test,method,passed,trials,success_pct
+Office,small,A,0,10,0.0
+Office,small,B,10,10,100.0
+Office,small,C,10,10,100.0
+Office,small,D,10,10,100.0
+Office,small,E,10,10,100.0
+Office,wide,A,0,18,0.0
+Office,wide,B,18,18,100.0
+Office,wide,C,7,18,38.89
+Office,wide,D,18,18,100.0
+Office,wide,E,18,18,100.0
+Office,gravity,B,4,16,25.0
+Office,gravity,D,16,16,100.0
+Office,gravity,E,9,16,56.25
+Lecture Room,wide,A,0,18,0.0
+Lecture Room,wide,B,18,18,100.0
+Lecture Room,wide,C,7,18,38.89
+Lecture Room,wide,D,18,18,100.0
+Lecture Room,wide,E,18,18,100.0
+Lecture Room,small,A,0,10,0.0
+Lecture Room,small,B,10,10,100.0
+Lecture Room,small,C,10,10,100.0
+Lecture Room,small,D,10,10,100.0
+Lecture Room,small,E,10,10,100.0
+Lecture Room,gravity,B,4,16,25.0
+Lecture Room,gravity,D,16,16,100.0
+Lecture Room,gravity,E,10,16,62.5
+Living Room,small,A,0,10,0.0
+Living Room,small,B,10,10,100.0
+Living Room,small,C,0,10,0.0
+Living Room,small,D,10,10,100.0
+Living Room,small,E,10,10,100.0
+Living Room,wide,A,0,18,0.0
+Living Room,wide,B,18,18,100.0
+Living Room,wide,C,0,18,0.0
+Living Room,wide,D,18,18,100.0
+Living Room,wide,E,18,18,100.0
+Living Room,gravity,B,4,16,25.0
+Living Room,gravity,D,9,16,56.25
+Living Room,gravity,E,8,16,50.0

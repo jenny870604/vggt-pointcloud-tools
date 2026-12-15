@@ -366,7 +366,7 @@ class Editor:
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('input', nargs='?', type=Path, default=Path('output_vggt/point_cloud_plane_aligned.ply'))
+    parser.add_argument('input', nargs='?', type=Path, default=Path('output_vggt/point_cloud.ply'))
     parser.add_argument('--output', type=Path)
     parser.add_argument('--max-display', type=int, default=100000)
     args = parser.parse_args()

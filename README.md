@@ -1,6 +1,6 @@
 # VGGT Point Cloud Tools
 
-**English** · [繁體中文](README.zh-TW.md)
+**English** · [繁體中文](README.zh-TW.md) · [Alignment stability tests](#alignment-stability-tests)
 
 Reconstruct a colored 3D point cloud from overlapping photos of a static scene, compare five ways to level it, and edit individual objects. For example, you can select a figurine on a table, slide it across the XY plane without changing its height, and export the edited scene.
 
@@ -8,7 +8,7 @@ Already have a point cloud and GeoCalib parameters? Skip to [Compare five alignm
 
 ## Project structure
 
-The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstruction on Apple Silicon and [GeoCalib](https://github.com/cvg/GeoCalib) to estimate the vertical direction from the first image. Keep the upstream VGGT package, dependencies, and license files alongside these four scripts.
+The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstruction on Apple Silicon and [GeoCalib](https://github.com/cvg/GeoCalib) to estimate the vertical direction from the first image. Keep the upstream VGGT package, dependencies, and license files alongside the scripts below.
 
 | Script | Purpose |
 | --- | --- |
@@ -16,6 +16,9 @@ The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstru
 | `run_vggt.py` | Run VGGT with PyTorch MPS and save the point cloud and image order |
 | `run_all.py` | Compare methods A–E using an existing PLY file and gravity estimate |
 | `manual_split_move.py` | Select, move, rotate, and export objects interactively |
+| `rotation_demo.py` | Rotate a cloud and export aligned clouds and previews |
+| `evaluate_stability.py` | Measure recovery across roll and pitch perturbations |
+| `evaluate_gravity.py` | Test B, D and E with a fixed cloud and perturbed gravity |
 
 ## Installation
 
@@ -75,7 +78,7 @@ python run_all.py --ply runs/RUN_ID/point_cloud.ply \
 Run `python run_all.py` without arguments if your inputs are `output_vggt/point_cloud.ply` and `output_geocalib/geocalib_params.npz`. You can reuse these files while tuning the comparison parameters.
 
 - `--tol` sets the point-to-plane distance tolerance as a fraction of scene scale. The default is 0.025 (2.5%).
-- `--max-angle` sets the largest additional rotation E will accept. The 5° default is experimental and has not been validated across scenes.
+- `--max-angle` sets the largest additional rotation E will accept. The 5° default is experimental and has not been validated against independent gravity measurements.
 - `--no-ply` skips point cloud export while retaining plots, matrices, and the CSV.
 - `--office` estimates ceiling tilt for the original office viewpoint and scale. It selects candidates with camera coordinates satisfying `-Y > 0.90`. A different viewpoint can cause this filter to select the wrong surface.
 
@@ -98,6 +101,45 @@ Five image orders used the same 26 office photos at 392 × 252 pixels. Assuming 
 For the steep upward view, GeoCalib reduced estimated tilt from 54.83° to 2.70°. Plane fitting then increased it to 15.03°. In all five runs, D proposed more than 5° of additional rotation, so E kept B every time. These results show no advantage for E over GeoCalib alone in this scene.
 
 **Evaluation limits.** We matched images and pixel positions across runs to locate the ceiling region selected in the original view, then fitted a plane to that region. This matching step is separate from `run_all.py`. Some runs also changed the order of the remaining images. The measurements describe leveling in one room without independent gravity ground truth. They do not measure overall reconstruction accuracy.
+
+## Alignment stability tests
+
+Start with matching `A.ply` and `B.ply` files from one comparison. Preserve point order and keep all three evaluation scripts in the project root. If you used `--no-ply`, rerun the comparison with point cloud export enabled.
+
+Set `SCENE` to the folder containing both files. Without `--folder`, the scripts select the pair with the most recently modified B.ply under `output_compare/`. Specify the path when switching scenes.
+
+```bash
+python -m pip install numpy matplotlib plyfile
+SCENE="output_compare/TIMESTAMP"
+python rotation_demo.py --folder "$SCENE" --roll 10 --pitch -5
+python evaluate_stability.py --folder "$SCENE"
+python evaluate_stability.py --folder "$SCENE" --angles="5,0;10,0;15,0;20,0;25,0;30,0;35,0;40,0;45,0;0,5;0,10;0,15;0,20;0,25;0,30;0,35;0,40;0,45"
+python evaluate_gravity.py --folder "$SCENE" --angles 1,3,5,10
+```
+
+Omit `--roll` and `--pitch` to enter angles interactively. Each run writes the source settings, plots and CSV files to a new `rotation_results/<timestamp>/` folder. The demo also exports PLY files for successful methods.
+
+### Results across three scenes
+
+These tests use `--tol 0.012` (the default for `run_all.py` is 0.025) and `--max-angle 5`. After mapping back to the original frame, a trial passes if the vertical direction stays within 2° of that method’s unperturbed direction. Failed fits count against the success rate. Mean errors include valid outputs only. Cells show passes / trials.
+
+| Scene | Test | A | B | C | D | E |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Office | Small | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Office | Wide | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
+| Office | Gravity | — | 4/16 | — | 16/16 | 9/16 |
+| Lecture Room | Small | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Lecture Room | Wide | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
+| Lecture Room | Gravity | — | 4/16 | — | 16/16 | 10/16 |
+| Living Room | Small | 0/10 | 10/10 | 0/10 | 10/10 | 10/10 |
+| Living Room | Wide | 0/18 | 18/18 | 0/18 | 18/18 | 18/18 |
+| Living Room | Gravity | — | 4/16 | — | 9/16 | 8/16 |
+
+[Download the results CSV](docs/alignment-results.csv). Office and Living Room labels were inferred from baseline fits. A dash indicates an untested method.
+
+Rotation trials rotate the cloud and gravity direction together, so B should show near-zero drift. Gravity trials hold the cloud fixed and inject 1°, 3°, 5° and 10° offsets in four directions each. In Living Room, D returned 10 outputs and passed 9 trials. E returned all 16 outputs and passed 8. The fallback improved availability but sometimes discarded a useful correction.
+
+**Scope.** These tests measure directional stability under synthetic perturbations. The office case study above estimates tilt using a ceiling. Neither experiment has independent gravity ground truth.
 
 ## Select and edit objects
 

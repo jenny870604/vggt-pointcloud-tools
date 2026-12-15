@@ -8,7 +8,7 @@ from geocalib import GeoCalib
 # ==========================
 # 1. 基本設定
 # ==========================
-IMAGE_PATH = "my_images/1.jpg"
+IMAGE_PATH = "my_images/DSC_1549.jpg"
 OUTPUT_DIR = Path("output_geocalib")
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
