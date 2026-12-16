@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](README.zh-TW.md) · [Alignment stability tests](#alignment-stability-tests)
 
-Reconstruct a colored 3D point cloud from overlapping photos of a static scene, compare five ways to level it, and edit individual objects. For example, you can select a figurine on a table, slide it across the XY plane without changing its height, and export the edited scene.
+Reconstruct a colored point cloud from overlapping views with VGGT. Compare five alignment methods using gravity estimates from GeoCalib and planes fitted with RANSAC, then test their stability under controlled perturbations.
 
 Already have a point cloud and GeoCalib parameters? Skip to [Compare five alignment methods](#compare-five-alignment-methods).
 
@@ -12,10 +12,10 @@ The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstru
 
 | Script | Purpose |
 | --- | --- |
-| `main.py` | Run reconstruction, estimate gravity, compare alignments, and open the editor |
 | `run_vggt.py` | Run VGGT with PyTorch MPS and save the point cloud and image order |
+| `run_geocalib.py` | Estimate gravity from the first image used for reconstruction |
+| `run_ransac.py` | Fit a plane to the point cloud using RANSAC |
 | `run_all.py` | Compare methods A–E using an existing PLY file and gravity estimate |
-| `manual_split_move.py` | Select, move, rotate, and export objects interactively |
 | `rotation_demo.py` | Rotate a cloud and export aligned clouds and previews |
 | `evaluate_stability.py` | Measure recovery across roll and pitch perturbations |
 | `evaluate_gravity.py` | Test B, D and E with a fixed cloud and perturbed gravity |
@@ -33,25 +33,26 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
+## Dataset
+
+This project uses three indoor scenes from [ETH3D](https://www.eth3d.net/datasets).
+
+- Lecture Room (`lecture_room`)
+- Living Room (`living_room`)
+- Lounge (`lounge`)
+
 ## Quick start
 
-Create `my_images/` in the project root. Add at least two overlapping views of the same scene in JPG, JPEG, or PNG format. Files are sorted by name, so use names such as `001.jpg` and `002.jpg`. Start with `MAX_IMAGES = 5` and `LONG_SIDE = 280` in `run_vggt.py`, then adjust them to fit available memory.
+Process one scene at a time. Create `my_images/` in the project root. Add at least two overlapping views of the same scene in JPG, JPEG, or PNG format. Files are sorted by name, so use names such as `001.jpg` and `002.jpg`. Start with `MAX_IMAGES = 5` and `LONG_SIDE = 280` in `run_vggt.py`, then adjust them to fit available memory.
+
+Run these four commands in order from the project root.
 
 ```bash
-python main.py
+python run_vggt.py
+python run_geocalib.py
+python run_ransac.py
+python run_all.py
 ```
-
-By default, the pipeline compares all five methods and opens group E in the editor. On your first run, try `python main.py --no-editor` to inspect the comparison first. Each run creates a new `runs/<run_id>/` directory and prints the comparison folder path.
-
-| Task | Command |
-| --- | --- |
-| Use a different image directory | `python main.py --images ./photos` |
-| Open group B after comparison | `python main.py --group B` |
-| Reuse a reconstruction and estimate gravity again | `python main.py --reuse runs/RUN_ID --images my_images` |
-| Reuse both the point cloud and gravity estimate | `python main.py --reuse output_vggt --params output_geocalib/geocalib_params.npz --no-editor` |
-| Edit an existing point cloud | `python main.py --edit path/to/E.ply` |
-
-Replace example paths with your own. With `--reuse` alone, keep the original images, `prediction.npz` containing `image_names`, and `point_cloud.ply`. With `--reuse` and `--params`, you only need the point cloud and matching gravity parameters. Run the full pipeline again if you change the first image.
 
 ## Compare five alignment methods
 
@@ -65,7 +66,7 @@ Replace example paths with your own. With `--reuse` alone, keep the original ima
 | D | GeoCalib + RANSAC + SVD | Apply the same plane fitting procedure to B |
 | E | Adaptive selection | Use D if its plane passes the reliability checks and the additional rotation is at most 5°. Otherwise keep B |
 
-### Run a comparison
+### Optional input paths for step 4
 
 If both files are in the same run directory, replace `RUN_ID` with its name. Otherwise, supply the two paths separately.
 
@@ -108,9 +109,9 @@ These tests use `--tol 0.012` (the default for `run_all.py` is 0.025) and `--max
 
 | Scene | Test | A | B | C | D | E |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Office | Small | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
-| Office | Wide | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
-| Office | Gravity | — | 4/16 | — | 16/16 | 9/16 |
+| Lounge | Small | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Lounge | Wide | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
+| Lounge | Gravity | — | 4/16 | — | 16/16 | 9/16 |
 | Lecture Room | Small | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
 | Lecture Room | Wide | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
 | Lecture Room | Gravity | — | 4/16 | — | 16/16 | 10/16 |
@@ -118,35 +119,23 @@ These tests use `--tol 0.012` (the default for `run_all.py` is 0.025) and `--max
 | Living Room | Wide | 0/18 | 18/18 | 0/18 | 18/18 | 18/18 |
 | Living Room | Gravity | — | 4/16 | — | 9/16 | 8/16 |
 
-[Download the results CSV](alignment-results.csv). Office and Living Room labels were inferred from baseline fits. A dash indicates an untested method.
+[Download the results CSV](docs/alignment-results.csv). The Living Room label was inferred from baseline fits. A dash indicates an untested method.
 
 Rotation trials rotate the cloud and gravity direction together, so B should show near-zero drift. Gravity trials hold the cloud fixed and inject 1°, 3°, 5° and 10° offsets in four directions each. In Living Room, D returned 10 outputs and passed 9 trials. E returned all 16 outputs and passed 8. The fallback improved availability but sometimes discarded a useful correction.
 
 **Scope.** These tests measure directional stability under synthetic perturbations. Without an independent gravity reference, they cannot establish absolute leveling accuracy.
 
-## Select and edit objects
-
-1. Draw a **Rectangle** or **Polygon** around an object. Switch between XY, XZ, and YZ views. Use **Intersect** to exclude background points and **Subtract** to remove unwanted points.
-2. Enter a name and click **Add object**. The editor temporarily hides that object so you can select others.
-3. Click **Move** to show the full scene. Use **Next object** to switch objects. Orange highlights the active object.
-4. Translate along X, Y, or Z, or click **Turn** to rotate 5° around Z. Use **Undo move** to reverse a change or **Select** to resume selection.
-5. Click **Export all** to save individual objects, the remaining points, and the full edited scene.
-
 ## Outputs
 
-A full `main.py` run saves `point_cloud.ply`, `prediction.npz`, and `geocalib_params.npz` in `runs/<run_id>/`. When reusing a reconstruction, its original files stay in the source directory.
-
-| Files in `compare/<timestamp>/` | Contents |
+| Files in `output_compare/<timestamp>/` | Contents |
 | --- | --- |
 | `A.ply` through `E.ply` | One cloud per successful method. Failed C or D runs omit that cloud |
 | `A_matrix.npy` through `E_matrix.npy` | 4 × 4 transforms from the original cloud to each successful output |
 | `comparison.png` and `results.csv` | Three views, proposed rotations, and selection or fallback reasons |
 
-The editor saves the complete scene under `manual_split_results/<export_id>/scene_edited.ply` alongside the selected PLY file.
-
 ## Limitations
 
-When both a floor and a tabletop are visible, check which surface the algorithm selected. If E falls back to B, the scene is oriented vertically without shifting a support plane to Z = 0. Coordinates are in model units. Moving objects may expose holes where the original cameras could not see behind them.
+When both a floor and a tabletop are visible, check which surface the algorithm selected. If E falls back to B, the scene is oriented vertically without shifting a support plane to Z = 0. Coordinates are in model units.
 
 ## Credits and licenses
 

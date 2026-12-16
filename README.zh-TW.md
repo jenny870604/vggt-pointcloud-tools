@@ -1,8 +1,8 @@
-# VGGT Point Cloud Tools｜多視角 3D 重建、水平校正比較與物件編輯
+# VGGT Point Cloud Tools｜多視角 3D 重建、水平校正比較
 
 [English](README.md) · **繁體中文** · [校正穩定性測試](#校正穩定性測試)
 
-從不同角度拍攝同一個靜態場景，重建彩色點雲，再於同一個視窗框選、命名、移動及旋轉物件。以桌上的玩偶為例，校正後可沿 XY 平面移動玩偶，保持高度不變，並匯出編輯後的完整場景。
+使用 VGGT 從多視角影像重建彩色點雲，結合 GeoCalib 估計的重力方向與 RANSAC 擬合的平面，比較五種水平校正方法在不同擾動下的穩定性。
 
 已有點雲和 GeoCalib 參數時，可直接跳到[五組校正比較](#比較五種點雲校正方法)。
 
@@ -12,10 +12,10 @@
 
 | 程式 | 用途 |
 | --- | --- |
-| `main.py` | 串接重建、GeoCalib 推論、五組校正比較與編輯器 |
 | `run_vggt.py` | 讀取照片，以 MPS 重建並保存點雲和照片順序 |
+| `run_geocalib.py` | 從重建時的第一張影像估計重力方向 |
+| `run_ransac.py` | 使用 RANSAC 在點雲中擬合平面 |
 | `run_all.py` | 使用已有的 PLY 與重力參數比較 A～E 組 |
-| `manual_split_move.py` | 互動分割、平移、旋轉及匯出點雲 |
 | `rotation_demo.py` | 輸入旋轉角度，匯出校正點雲與比較圖 |
 | `evaluate_stability.py` | 批次測試不同旋轉角度下的方向穩定性 |
 | `evaluate_gravity.py` | 固定點雲，測試重力方向偏差對 B、D、E 的影響 |
@@ -33,25 +33,26 @@ python -m pip install -r requirements.txt
 python -m pip check
 ```
 
+## 資料集
+
+本專題使用 [ETH3D](https://www.eth3d.net/datasets) 的三個室內場景。
+
+- Lecture Room (`lecture_room`)
+- Living Room (`living_room`)
+- Lounge (`lounge`)
+
 ## 快速開始
 
-在專案根目錄建立 `my_images/`，放入至少兩張有重疊視野的 JPG、JPEG 或 PNG。建議以 `001.jpg`、`002.jpg` 等方式命名。程式按檔名排序，可在 VGGT 推論腳本調整 `MAX_IMAGES` 和 `LONG_SIDE`。建議先用 5 張、長邊 280 測試，再依記憶體容量調整。
+每次只處理一個場景。在專案根目錄建立 `my_images/`，放入至少兩張有重疊視野的 JPG、JPEG 或 PNG。建議以 `001.jpg`、`002.jpg` 等方式命名。程式按檔名排序，可在 VGGT 推論腳本調整 `MAX_IMAGES` 和 `LONG_SIDE`。建議先用 5 張、長邊 280 測試，再依記憶體容量調整。
+
+在專案根目錄依序執行以下四個指令。
 
 ```bash
-python main.py
+python run_vggt.py
+python run_geocalib.py
+python run_ransac.py
+python run_all.py
 ```
-
-預設會比較五組方法並開啟 E 組編輯器。第一次使用建議先執行 `python main.py --no-editor`，再檢查比較圖。每次執行使用新的 `runs/<批次>/`，終端機會顯示比較結果的完整路徑。
-
-| 需求 | 指令 |
-| --- | --- |
-| 指定照片資料夾 | `python main.py --images ./photos` |
-| 執行比較後編輯 B 組 | `python main.py --group B` |
-| 沿用重建，重新估計重力 | `python main.py --reuse runs/RUN_ID --images my_images` |
-| 沿用點雲及重力參數 | `python main.py --reuse output_vggt --params output_geocalib/geocalib_params.npz --no-editor` |
-| 直接編輯任一點雲 | `python main.py --edit path/to/E.ply` |
-
-將範例路徑換成實際位置。單用 `--reuse` 時需保留原始照片、含 `image_names` 的 `prediction.npz` 和 `point_cloud.ply`。如果另給 `--params`，只需要點雲和相符的重力參數。切換第一張照片時請重新執行完整流程。
 
 ## 比較五種點雲校正方法
 
@@ -65,7 +66,7 @@ python main.py
 | D | GeoCalib + RANSAC + SVD | 從 B 再做一次支撐平面校正 |
 | E | 依角度選擇 B 或 D | D 通過平面檢查且額外旋轉不超過 5° 時採用 D，否則保留 B |
 
-### 執行比較
+### 自訂第四步的輸入路徑（選用）
 
 若兩個檔案都在同一個 `runs/` 子資料夾，將下方的 `RUN_ID` 換成實際資料夾名稱。若分開存放，直接指定各自的路徑。
 
@@ -108,9 +109,9 @@ python evaluate_gravity.py --folder "$SCENE" --angles 1,3,5,10
 
 | 場景 | 測試 | A | B | C | D | E |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Office | 小角度 | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
-| Office | 大範圍 | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
-| Office | 重力偏差 | — | 4/16 | — | 16/16 | 9/16 |
+| Lounge | 小角度 | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Lounge | 大範圍 | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
+| Lounge | 重力偏差 | — | 4/16 | — | 16/16 | 9/16 |
 | Lecture Room | 小角度 | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
 | Lecture Room | 大範圍 | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
 | Lecture Room | 重力偏差 | — | 4/16 | — | 16/16 | 10/16 |
@@ -118,35 +119,23 @@ python evaluate_gravity.py --folder "$SCENE" --angles 1,3,5,10
 | Living Room | 大範圍 | 0/18 | 18/18 | 0/18 | 18/18 | 18/18 |
 | Living Room | 重力偏差 | — | 4/16 | — | 9/16 | 8/16 |
 
-[下載逐組統計 CSV](alignment-results.csv) · Office 與 Living Room 的場景名稱依基準擬合角度推定。破折號表示未測試。
+[下載逐組統計 CSV](docs/alignment-results.csv) · Living Room 的場景名稱依基準擬合角度推定。破折號表示未測試。
 
 旋轉測試同步旋轉點雲及重力方向，因此 B 的偏差預期接近零。重力測試則固定點雲，分別沿四個方向加入 1°、3°、5°、10° 偏差。客廳重力測試中，D 有 10 次輸出、9 次通過，E 有 16 次輸出、8 次通過。退回機制增加了輸出次數，也可能放棄有效的修正。
 
 **評估範圍**　這些測試衡量人工擾動下的方向穩定性。由於缺少獨立的重力方向真值，無法據此判斷校正後的點雲是否真正水平。
 
-## 分割與編輯
-
-1. 用 **Rectangle** 或 **Polygon** 選取物件。切換視角後用 **Intersect** 排除背景，再用 **Subtract** 移除誤選的點。
-2. 輸入名稱，按 **Add object**。已加入的物件會暫時隱藏，方便繼續分割。
-3. 按 **Move** 顯示完整場景，以 **Next object** 切換物件。橘色表示目前操作的物件。
-4. 用 X、Y、Z 按鈕平移，或用 **Turn** 每次旋轉 5°。按 **Undo move** 復原，按 **Select** 返回分割模式。
-5. 按 **Export all** 匯出物件、剩餘點雲及完整場景。
-
 ## 主要輸出
 
-以 `main.py` 完整重建時，`runs/<批次>/` 包含原始 `point_cloud.ply`、`prediction.npz` 和 `geocalib_params.npz`。沿用重建時，原始檔留在來源目錄。
-
-| 比較資料夾 `compare/<時間戳記>/` 內的檔案 | 用途 |
+| 比較資料夾 `output_compare/<時間戳記>/` 內的檔案 | 用途 |
 | --- | --- |
 | `A.ply` 至 `E.ply` | 各組輸出。C 或 D 偵測失敗時略過該組 |
 | `A_matrix.npy` 至 `E_matrix.npy` | 由原始點雲轉到各組座標的 4×4 矩陣 |
 | `comparison.png`、`results.csv` | 三視圖、旋轉角度與採用或退回的原因 |
 
-編輯後的完整場景位於所選 PLY 旁的 `manual_split_results/<匯出批次>/scene_edited.ply`。
-
 ## 使用限制
 
-若桌面與地板同時入鏡，請檢查擬合平面是否符合預期。E 組退回 B 時只校正垂直方向，不會將支撐面移到 Z = 0。點雲使用模型單位，尚未換算成公尺。移動物件後，原先被遮擋的區域可能留下空洞。
+若桌面與地板同時入鏡，請檢查擬合平面是否符合預期。E 組退回 B 時只校正垂直方向，不會將支撐面移到 Z = 0。點雲使用模型單位，尚未換算成公尺。
 
 ## 來源與授權
 
