@@ -22,13 +22,11 @@
 
 ## 安裝
 
-完整重建流程需要支援 MPS 的 Mac。建議使用 Python 3.11 和獨立虛擬環境。請先安裝 Git，首次執行需要網路下載模型權重。
+完整重建流程需要支援 MPS 的 Mac。建議使用 Python 3.11。請先安裝 Git，首次執行需要網路下載模型權重。
 
 ```bash
 git clone https://github.com/jenny870604/vggt-pointcloud-tools.git
 cd vggt-pointcloud-tools
-python3.11 -m venv .venv
-source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pip check
 ```
@@ -119,7 +117,7 @@ python evaluate_gravity.py --folder "$SCENE" --angles 1,3,5,10
 | Living Room | 大範圍 | 0/18 | 18/18 | 0/18 | 18/18 | 18/18 |
 | Living Room | 重力偏差 | — | 4/16 | — | 9/16 | 8/16 |
 
-[下載逐組統計 CSV](docs/alignment-results.csv) · Living Room 的場景名稱依基準擬合角度推定。破折號表示未測試。
+各組統計結果請見 `alignment-results.csv`。Living Room 的場景名稱依基準擬合角度推定。破折號表示未測試。
 
 旋轉測試同步旋轉點雲及重力方向，因此 B 的偏差預期接近零。重力測試則固定點雲，分別沿四個方向加入 1°、3°、5°、10° 偏差。客廳重力測試中，D 有 10 次輸出、9 次通過，E 有 16 次輸出、8 次通過。退回機制增加了輸出次數，也可能放棄有效的修正。
 

@@ -22,13 +22,11 @@ The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstru
 
 ## Installation
 
-The full reconstruction workflow targets Macs with MPS support. Install Git and use Python 3.11 in a virtual environment. The first run needs internet access to download model weights.
+The full reconstruction workflow targets Macs with MPS support. Install Git and use Python 3.11. The first run needs internet access to download model weights.
 
 ```bash
 git clone https://github.com/jenny870604/vggt-pointcloud-tools.git
 cd vggt-pointcloud-tools
-python3.11 -m venv .venv
-source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pip check
 ```
@@ -119,7 +117,7 @@ These tests use `--tol 0.012` (the default for `run_all.py` is 0.025) and `--max
 | Living Room | Wide | 0/18 | 18/18 | 0/18 | 18/18 | 18/18 |
 | Living Room | Gravity | — | 4/16 | — | 9/16 | 8/16 |
 
-[Download the results CSV](docs/alignment-results.csv). The Living Room label was inferred from baseline fits. A dash indicates an untested method.
+See `alignment-results.csv` for per-method statistics. The Living Room label was inferred from baseline fits. A dash indicates an untested method.
 
 Rotation trials rotate the cloud and gravity direction together, so B should show near-zero drift. Gravity trials hold the cloud fixed and inject 1°, 3°, 5° and 10° offsets in four directions each. In Living Room, D returned 10 outputs and passed 9 trials. E returned all 16 outputs and passed 8. The fallback improved availability but sometimes discarded a useful correction.
 
