@@ -75,7 +75,7 @@ def load(a):
     if not (0<a.tol<.1 and 0<=a.max_angle<=90 and 0<=a.threshold<=180):
         raise SystemExit('請檢查 tol、max-angle、threshold')
     if a.folder is None:
-        dirs=[p.parent for p in (ROOT/'output_compare').rglob('A.ply')
+        dirs=[p.parent for p in (ROOT/'outputs').rglob('A.ply')
               if (p.parent/'B.ply').is_file()]
         if not dirs:
             raise SystemExit('找不到 A.ply、B.ply，請用 --folder 指定同一組結果資料夾')
@@ -93,7 +93,8 @@ def load(a):
     R=(u@vt).T
     if np.linalg.det(R)<0 or not np.allclose(s@R.T,y[ids],atol=1e-5,rtol=1e-5):
         raise SystemExit('A、B 座標不相符，請確認同一次 run_all 輸出與點順序')
-    out=ROOT/'rotation_results'/datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f')
+    from run_paths import owner, OUTPUTS
+    out=(owner(a.folder) or OUTPUTS/'external')/'experiments'/datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f')
     out.mkdir(parents=True)
     (out/'source.txt').write_text(str(vars(a)),encoding='utf8')
     print('輸出位置',out)

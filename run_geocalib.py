@@ -8,8 +8,14 @@ from geocalib import GeoCalib
 # ==========================
 # 1. 基本設定
 # ==========================
-IMAGE_PATH = "my_images/DSC_1549.jpg"
-OUTPUT_DIR = Path("output_geocalib")
+from run_paths import ROOT, current_run
+OUTPUT_DIR = current_run()
+if not (OUTPUT_DIR / "prediction.npz").is_file():
+    raise FileNotFoundError("請先執行 python run_vggt.py")
+with np.load(OUTPUT_DIR / "prediction.npz", allow_pickle=False) as data:
+    first = str(data["image_names"][0])
+IMAGE_PATH = str(ROOT / "my_images" / Path(first).name)
+print("VGGT 首張影像", IMAGE_PATH)
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -288,4 +294,4 @@ plt.savefig(
 
 print(f"\n圖片已儲存至：{save_path}")
 
-plt.show()
+plt.close("all")

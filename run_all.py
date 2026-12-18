@@ -1,6 +1,7 @@
 """單張 GeoCalib + VGGT。使用第一張照片的校正結果，輸出 Z 朝上的點雲。"""
 from pathlib import Path
 import argparse
+from run_paths import current_run, OUTPUTS
 import numpy as np
 from plyfile import PlyData
 
@@ -91,15 +92,24 @@ def ceiling_normal(raw):
 
 def main():
     p=argparse.ArgumentParser(description="比較 A–E 組，需同一場景的 VGGT PLY 和首張影像的 GeoCalib NPZ")
-    p.add_argument('--ply',type=Path,default=ROOT/'output_vggt/point_cloud.ply')
-    p.add_argument('--params',type=Path,default=ROOT/'output_geocalib/geocalib_params.npz')
-    p.add_argument('--out',type=Path,default=ROOT/'output_compare')
+    p.add_argument('--ply',type=Path,default=None)
+    p.add_argument('--params',type=Path,default=None)
+    p.add_argument('--out',type=Path,default=None)
     p.add_argument('--tol',type=float,default=.012)
     p.add_argument('--max-angle',type=float,default=5.)
     p.add_argument('--flip',choices='x y z xy xz yz xyz'.split(),default='')
     p.add_argument('--office',action='store_true',help='僅限之前的 26 張辦公室，估算天花板傾角')
     p.add_argument('--no-ply',action='store_true',help='只輸出圖片、矩陣與 CSV')
     a=p.parse_args()
+    if (a.ply is None) != (a.params is None):
+        p.error('請同時指定 --ply 和 --params，避免混用場景')
+    if a.ply is None:
+        run=current_run()
+        a.ply=run/'point_cloud.ply'
+        a.params=run/'geocalib_params.npz'
+        a.out=a.out or run/'alignment'
+    else:
+        a.out=a.out or OUTPUTS/'external'/'alignment'
     if not 0<a.tol<.1 or not 0<=a.max_angle<=90:p.error('請檢查 --tol 和 --max-angle')
     for path in (a.ply,a.params):
         if not path.is_file():p.error(f'找不到 {path}，請用 --ply 和 --params 指定檔案')

@@ -3,23 +3,44 @@ import gc
 import time
 
 import numpy as np
-import torch
-import torch.nn.functional as F
 
-from vggt.models.vggt import VGGT
-from vggt.utils.load_fn import load_and_preprocess_images
+from run_paths import current_run
 
 
 ROOT = Path(__file__).resolve().parent
 IMAGE_DIR = ROOT / "my_images"
-OUTPUT_DIR = ROOT / "output_vggt"
+
 
 # 首次先測試 2 張照片與較小尺寸。
 MAX_IMAGES = 26
 LONG_SIDE = 392  # 必須是 patch size 14 的倍數
 
 
+def array(x):
+    if hasattr(x,'detach'): x=x.detach().float().cpu().numpy()
+    return np.asarray(x)
+
+def export_frames(images,points,folder):
+    """images: [N,3,H,W] float 0..1; points: [N,H,W,3] same world scale as PLY."""
+    if images.ndim==5 and images.shape[0]==1:images=images[0]
+    if points.ndim==5 and points.shape[0]==1:points=points[0]
+    if images.ndim!=4 or images.shape[1]!=3 or tuple(points.shape)!=(len(images),images.shape[2],images.shape[3],3):
+        raise ValueError(f'Expected aligned NCHW images and NHW3 points, received {images.shape}, {points.shape}')
+    dest=Path(folder)
+    dest.mkdir(parents=True)
+    for i in range(len(images)):
+        rgb=(array(images[i]).transpose(1,2,0).clip(0,1)*255).round().astype('u1')
+        np.savez(dest/f'frame_{i:03}.npz',rgb=rgb,xyz=array(points[i]).astype('f4'))
+    print('Frames:',dest)
+    return dest
+
+
 def main():
+    import torch
+    import torch.nn.functional as F
+    from vggt.models.vggt import VGGT
+    from vggt.utils.load_fn import load_and_preprocess_images
+    OUTPUT_DIR = current_run(create=True)
     if not torch.backends.mps.is_available():
         raise RuntimeError("MPS 無法使用，請確認目前 Python 環境。")
 
@@ -93,6 +114,9 @@ def main():
         inference_seconds=np.array(elapsed),
     )
 
+    # 保存影像與三維座標的對應關係
+    export_frames(images, points, OUTPUT_DIR / "frames")
+
     valid = (
         np.isfinite(points).all(axis=-1)
         & np.isfinite(confidence)
@@ -100,7 +124,7 @@ def main():
     if not valid.any():
         raise RuntimeError("沒有有效的有限數值點，請貼上執行輸出。")
 
-    # 僅供首次展示：保留有效點中信心分數較高的一半。
+    # 保留信心分數不低於第 10 百分位數的有效點。
     # 這個分數不是機率，也不是準確率。
     threshold = np.quantile(confidence[valid], 0.1)
     keep = valid & (confidence >= threshold)

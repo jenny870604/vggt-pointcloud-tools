@@ -12,13 +12,15 @@ The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstru
 
 | Script | Purpose |
 | --- | --- |
-| `run_vggt.py` | Run VGGT with PyTorch MPS and save the point cloud and image order |
+| `room_ui.py` | Interactive viewer and scale calibration |
+| `run_paths.py` | Per-run output paths |
+| `reconstruction.py` | Run VGGT with PyTorch MPS and save the point cloud and image order |
 | `run_geocalib.py` | Estimate gravity from the first image used for reconstruction |
 | `run_ransac.py` | Fit a plane to the point cloud using RANSAC |
 | `run_all.py` | Compare methods A–E using an existing PLY file and gravity estimate |
-| `rotation_demo.py` | Rotate a cloud and export aligned clouds and previews |
-| `evaluate_stability.py` | Measure recovery across roll and pitch perturbations |
-| `evaluate_gravity.py` | Test B, D and E with a fixed cloud and perturbed gravity |
+| `rotation.py` | Rotate a cloud and export aligned clouds and previews |
+| `evaluate.py stability` | Measure recovery across roll and pitch perturbations |
+| `evaluate.py gravity` | Test B, D and E with a fixed cloud and perturbed gravity |
 
 ## Installation
 
@@ -41,16 +43,36 @@ This project uses three indoor scenes from [ETH3D](https://www.eth3d.net/dataset
 
 ## Quick start
 
-Process one scene at a time. Create `my_images/` in the project root. Add at least two overlapping views of the same scene in JPG, JPEG, or PNG format. Files are sorted by name, so use names such as `001.jpg` and `002.jpg`. Start with `MAX_IMAGES = 5` and `LONG_SIDE = 280` in `run_vggt.py`, then adjust them to fit available memory.
+Process one scene at a time. Create `my_images/` in the project root. Add at least two overlapping views of the same scene in JPG, JPEG, or PNG format. Files are sorted by name, so use names such as `001.jpg` and `002.jpg`. Start with `MAX_IMAGES = 5` and `LONG_SIDE = 280` in `reconstruction.py`, then adjust them to fit available memory.
 
-Run these four commands in order from the project root.
+### Interactive viewer
 
 ```bash
-python run_vggt.py
+python room_ui.py
+```
+
+1. The viewer starts with a synthetic scene. Reconstruct the images in `my_images/` or open an existing `outputs/RUN_ID/` folder. Each run gets a timestamp as its ID.
+2. Opening a run loads its latest A–E comparison. You can also open a specific comparison folder. Select a cloud before calibrating its scale.
+3. Enter the measured dimensions in centimeters. Select points in the cloud and apply them, or open a matching `frames/frame_*.npz` file to select points in an image.
+
+| Calibration | Example input | Selection order |
+| --- | --- | --- |
+| Two points | Desk width of 120 cm | Select both ends of the measured edge |
+| Four points | Desktop measuring 120 × 60 cm | Follow the perimeter, with 1→2 as length and 2→3 as width |
+
+Confirm the scale and pick two points on another object to see the 3D distance, horizontal distance and height difference. Recalibrate after switching clouds. Check accuracy using a separate known length.
+
+### Command line
+
+Run the commands in order. GeoCalib reads the first image filename from `prediction.npz`. Keep the files in `my_images/` unchanged until calibration finishes.
+
+```bash
+python reconstruction.py
 python run_geocalib.py
-python run_ransac.py
 python run_all.py
 ```
+
+For a standalone plane fitting test, run `python run_ransac.py` after reconstruction.
 
 ## Compare five alignment methods
 
@@ -64,46 +86,46 @@ python run_all.py
 | D | GeoCalib + RANSAC + SVD | Apply the same plane fitting procedure to B |
 | E | Adaptive selection | Use D if its plane passes the reliability checks and the additional rotation is at most 5°. Otherwise keep B |
 
-### Optional input paths for step 4
+### Compare an existing reconstruction
 
 If both files are in the same run directory, replace `RUN_ID` with its name. Otherwise, supply the two paths separately.
 
 ```bash
-python run_all.py --ply runs/RUN_ID/point_cloud.ply \
-  --params runs/RUN_ID/geocalib_params.npz \
+python run_all.py --ply outputs/RUN_ID/point_cloud.ply \
+  --params outputs/RUN_ID/geocalib_params.npz \
   --tol 0.025 --max-angle 5
 ```
 
-Run `python run_all.py` without arguments if your inputs are `output_vggt/point_cloud.ply` and `output_geocalib/geocalib_params.npz`. You can reuse these files while tuning the comparison parameters.
+With no arguments, `run_all.py` uses the most recent reconstruction and its matching gravity file. Explicit input pairs default to `outputs/external/alignment/`.
 
-- `--tol` sets the point-to-plane distance tolerance as a fraction of scene scale. The default is 0.025 (2.5%).
+- `--tol` sets the point-to-plane distance tolerance as a fraction of scene scale. The default is 0.012 (1.2%). The example overrides it with 0.025 (2.5%).
 - `--max-angle` sets the largest additional rotation E will accept. The 5° default is experimental and has not been validated against independent gravity measurements.
 - `--no-ply` skips point cloud export while retaining plots, matrices, and the CSV.
 
-Standalone comparisons go to `output_compare/<timestamp>/`. Open `comparison.png` for front, side, and top views. The front view shows only points in front of the original camera. Orange dashed lines mark the fitted plane, which may be a tabletop or another surface.
+Standalone comparisons go to `outputs/RUN_ID/alignment/<timestamp>/`. Open `comparison.png` for front, side, and top views. The front view shows only points in front of the original camera. Orange dashed lines mark the fitted plane, which may be a tabletop or another surface.
 
 `results.csv` records the status of each method, the proposed rotation, and the reason for group E’s decision. **The proposed rotation measures how far RANSAC would turn the scene. Residual tilt measures how far a reference surface remains from horizontal.** If C or D fails, the script records the reason and continues with the other methods.
 
 ## Alignment stability tests
 
-Start with matching `A.ply` and `B.ply` files from one comparison. Preserve point order and keep all three evaluation scripts in the project root. If you used `--no-ply`, rerun the comparison with point cloud export enabled.
+Start with matching `A.ply` and `B.ply` files from one comparison. Preserve point order and keep `rotation.py`, `evaluate.py` and `run_paths.py` in the project root. If you used `--no-ply`, rerun the comparison with point cloud export enabled.
 
-Set `SCENE` to the folder containing both files. Without `--folder`, the scripts select the pair with the most recently modified B.ply under `output_compare/`. Specify the path when switching scenes.
+Set `SCENE` to the folder containing both files. Without `--folder`, the scripts select the pair with the most recently modified B.ply under `outputs/`. Specify the path when switching scenes.
 
 ```bash
 python -m pip install numpy matplotlib plyfile
-SCENE="output_compare/TIMESTAMP"
-python rotation_demo.py --folder "$SCENE" --roll 10 --pitch -5
-python evaluate_stability.py --folder "$SCENE"
-python evaluate_stability.py --folder "$SCENE" --angles="5,0;10,0;15,0;20,0;25,0;30,0;35,0;40,0;45,0;0,5;0,10;0,15;0,20;0,25;0,30;0,35;0,40;0,45"
-python evaluate_gravity.py --folder "$SCENE" --angles 1,3,5,10
+SCENE="outputs/RUN_ID/alignment/TIMESTAMP"
+python rotation.py --folder "$SCENE" --roll 10 --pitch -5
+python evaluate.py stability --folder "$SCENE"
+python evaluate.py stability --folder "$SCENE" --angles="5,0;10,0;15,0;20,0;25,0;30,0;35,0;40,0;45,0;0,5;0,10;0,15;0,20;0,25;0,30;0,35;0,40;0,45"
+python evaluate.py gravity --folder "$SCENE" --angles 1,3,5,10
 ```
 
-Omit `--roll` and `--pitch` to enter angles interactively. Each run writes the source settings, plots and CSV files to a new `rotation_results/<timestamp>/` folder. The demo also exports PLY files for successful methods.
+Omit `--roll` and `--pitch` to enter angles interactively. Each run writes the source settings, plots and CSV files to a new `outputs/RUN_ID/experiments/<timestamp>/` folder. The demo also exports PLY files for successful methods.
 
 ### Results across three scenes
 
-These tests use `--tol 0.012` (the default for `run_all.py` is 0.025) and `--max-angle 5`. After mapping back to the original frame, a trial passes if the vertical direction stays within 2° of that method’s unperturbed direction. Failed fits count against the success rate. Mean errors include valid outputs only. Cells show passes / trials.
+These tests use `--tol 0.012` (the default for `run_all.py` is 0.012) and `--max-angle 5`. After mapping back to the original frame, a trial passes if the vertical direction stays within 2° of that method’s unperturbed direction. Failed fits count against the success rate. Mean errors include valid outputs only. Cells show passes / trials.
 
 | Scene | Test | A | B | C | D | E |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -125,15 +147,32 @@ Rotation trials rotate the cloud and gravity direction together, so B should sho
 
 ## Outputs
 
-| Files in `output_compare/<timestamp>/` | Contents |
+Each `outputs/RUN_ID/` contains `prediction.npz`, `point_cloud.ply` and `frames/`. GeoCalib adds `geocalib_params.npz` and `geocalib_result.png`. Standalone plane tests go in `ransac/`, and rotation and gravity experiments go in `experiments/`.
+
+| Files in `outputs/RUN_ID/alignment/<timestamp>/` | Contents |
 | --- | --- |
 | `A.ply` through `E.ply` | One cloud per successful method. Failed C or D runs omit that cloud |
 | `A_matrix.npy` through `E_matrix.npy` | 4 × 4 transforms from the original cloud to each successful output |
 | `comparison.png` and `results.csv` | Three views, proposed rotations, and selection or fallback reasons |
 
+## Upgrading an existing checkout
+
+Back up local changes. If using the update archive, extract it beside `room_ui.py`. Keep `vggt/`, `LICENSE.txt`, `requirements.txt`, `my_images/` and your existing environment. Keep `run_paths.py` beside the scripts. Once the new commands work, you can remove the old scripts.
+
+| Previous files | New command |
+| --- | --- |
+| `run_vggt.py` + `export_frames.py` | `python reconstruction.py` |
+| `rotation_demo.py` | `python rotation.py --roll 10 --pitch -5` |
+| `evaluate_gravity.py` | `python evaluate.py gravity` |
+| `evaluate_stability.py` | `python evaluate.py stability` |
+
+- Existing outputs stay in place. You can still open old A–E folders. Check that legacy frames and clouds came from the same inference run.
+- If you kept an older `test_room.py`, use `from reconstruction import export_frames` and pass a new destination directory to `export_frames(images, points, folder)`.
+- The ignore rules cover both current and legacy output folders. Git continues tracking files already in the repository. In macOS Finder, press Command + Shift + . to show hidden files.
+
 ## Limitations
 
-When both a floor and a tabletop are visible, check which surface the algorithm selected. If E falls back to B, the scene is oriented vertically without shifting a support plane to Z = 0. Coordinates are in model units.
+When both a floor and a tabletop are visible, check which surface the algorithm selected. If E falls back to B, the scene is oriented vertically without shifting a support plane to Z = 0. PLY coordinates remain in model units. Scale calibration converts displayed measurements to centimeters and leaves the PLY unchanged.
 
 ## Credits and licenses
 

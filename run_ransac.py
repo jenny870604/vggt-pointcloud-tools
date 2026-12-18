@@ -4,7 +4,8 @@ import argparse
 import numpy as np
 from plyfile import PlyData
 
-ROOT = Path(__file__).resolve().parent
+from run_paths import current_run, OUTPUTS
+
 
 def detect_plane(points, tol):
     rng = np.random.default_rng(17)
@@ -57,15 +58,17 @@ def detect_plane(points, tol):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--ply", type=Path, default=ROOT/"output_vggt/point_cloud.ply")
+    p.add_argument("--ply", type=Path, default=None)
     p.add_argument("--out", type=Path)
     p.add_argument("--flip", choices=["x","y","z","xy","xz","yz","xyz"],
                    default=None, help="還原匯出 PLY 時曾乘以 -1 的軸，例如 --flip yz")
     p.add_argument("--no-preview", action="store_true")
     p.add_argument("--tol",type=float,default=.012,help="平面距離容差相對於場景尺寸，預設 0.012")
     a = p.parse_args()
-    src = a.ply
-    out = a.out or src.with_name(src.stem+"_ransac.ply")
+    src = a.ply or current_run()/"point_cloud.ply"
+    base = src.parent if a.ply is None else OUTPUTS/"external"
+    from datetime import datetime
+    out = a.out or base/"ransac"/datetime.now().strftime("%Y%m%d_%H%M%S_%f")/(src.stem+"_ransac.ply")
     if out.suffix.lower() != ".ply" or out.resolve() == src.resolve() or (out.exists() and out.samefile(src)):
         p.error("請指定與原檔不同的 .ply 路徑")
     if not src.is_file():
@@ -118,4 +121,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-
