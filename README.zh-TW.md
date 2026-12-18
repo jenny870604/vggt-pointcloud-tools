@@ -14,7 +14,7 @@
 | --- | --- |
 | `room_ui.py` | 互動檢視與兩點、四點校正 |
 | `run_paths.py` | 管理每次重建的輸出位置 |
-| `reconstruction.py` | 讀取照片，以 MPS 重建並保存點雲和照片順序 |
+| `run_vggt.py` | 讀取照片，以 MPS 重建並保存點雲和照片順序 |
 | `run_geocalib.py` | 從重建時的第一張影像估計重力方向 |
 | `run_ransac.py` | 使用 RANSAC 在點雲中擬合平面 |
 | `run_all.py` | 使用已有的 PLY 與重力參數比較 A～E 組 |
@@ -43,7 +43,7 @@ python -m pip check
 
 ## 快速開始
 
-每次只處理一個場景。在專案根目錄建立 `my_images/`，放入至少兩張有重疊視野的 JPG、JPEG 或 PNG。建議以 `001.jpg`、`002.jpg` 等方式命名。程式按檔名排序，可在 VGGT 推論腳本調整 `MAX_IMAGES` 和 `LONG_SIDE`。建議先用 5 張、長邊 280 測試，再依記憶體容量調整。
+每次只處理一個場景。在專案根目錄建立 `my_images/`，放入至少兩張有重疊視野的 JPG、JPEG 或 PNG。建議以 `001.jpg`、`002.jpg` 等方式命名。程式按檔名排序，可在 `run_vggt.py` 調整 `MAX_IMAGES` 和 `LONG_SIDE`。建議先用 5 張、長邊 280 測試，再依記憶體容量調整。
 
 ### 使用互動介面
 
@@ -67,7 +67,7 @@ python room_ui.py
 依序執行下列指令。GeoCalib 會從 `prediction.npz` 讀取首張影像的檔名，請保留 `my_images/` 的原始內容直到校正完成。
 
 ```bash
-python reconstruction.py
+python run_vggt.py
 python run_geocalib.py
 python run_all.py
 ```
@@ -154,21 +154,6 @@ python evaluate.py gravity --folder "$SCENE" --angles 1,3,5,10
 | `A.ply` 至 `E.ply` | 各組輸出。C 或 D 偵測失敗時略過該組 |
 | `A_matrix.npy` 至 `E_matrix.npy` | 由原始點雲轉到各組座標的 4×4 矩陣 |
 | `comparison.png`、`results.csv` | 三視圖、旋轉角度與採用或退回的原因 |
-
-## 從舊版升級
-
-先備份本機修改。若使用更新包，將檔案放到原本的 `room_ui.py` 同一層，保留 `vggt/`、`LICENSE.txt`、`requirements.txt`、`my_images/` 與既有環境。`run_paths.py` 需和其他腳本放在一起。新版運作正常後，可移除下列舊腳本。
-
-| 舊檔案 | 新指令 |
-| --- | --- |
-| `run_vggt.py` + `export_frames.py` | `python reconstruction.py` |
-| `rotation_demo.py` | `python rotation.py --roll 10 --pitch -5` |
-| `evaluate_gravity.py` | `python evaluate.py gravity` |
-| `evaluate_stability.py` | `python evaluate.py stability` |
-
-- 舊結果不會自動搬移。仍可直接開啟舊 A～E 資料夾。若從舊影像校正，請自行確認影像與點雲來自同一次推論。
-- 若仍保留舊版 `test_room.py`，請改用 `from reconstruction import export_frames`，並在 `export_frames(images, points, folder)` 指定新的影格輸出資料夾。
-- `.gitignore` 已涵蓋新舊輸出目錄。Git 仍會追蹤已納入版本控制的檔案。macOS Finder 可按 Command + Shift + . 顯示隱藏檔案。
 
 ## 使用限制
 

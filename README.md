@@ -14,7 +14,7 @@ The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstru
 | --- | --- |
 | `room_ui.py` | Interactive viewer and scale calibration |
 | `run_paths.py` | Per-run output paths |
-| `reconstruction.py` | Run VGGT with PyTorch MPS and save the point cloud and image order |
+| `run_vggt.py` | Run VGGT with PyTorch MPS and save the point cloud and image order |
 | `run_geocalib.py` | Estimate gravity from the first image used for reconstruction |
 | `run_ransac.py` | Fit a plane to the point cloud using RANSAC |
 | `run_all.py` | Compare methods A–E using an existing PLY file and gravity estimate |
@@ -43,7 +43,7 @@ This project uses three indoor scenes from [ETH3D](https://www.eth3d.net/dataset
 
 ## Quick start
 
-Process one scene at a time. Create `my_images/` in the project root. Add at least two overlapping views of the same scene in JPG, JPEG, or PNG format. Files are sorted by name, so use names such as `001.jpg` and `002.jpg`. Start with `MAX_IMAGES = 5` and `LONG_SIDE = 280` in `reconstruction.py`, then adjust them to fit available memory.
+Process one scene at a time. Create `my_images/` in the project root. Add at least two overlapping views of the same scene in JPG, JPEG, or PNG format. Files are sorted by name, so use names such as `001.jpg` and `002.jpg`. Start with `MAX_IMAGES = 5` and `LONG_SIDE = 280` in `run_vggt.py`, then adjust them to fit available memory.
 
 ### Interactive viewer
 
@@ -67,7 +67,7 @@ Confirm the scale and pick two points on another object to see the 3D distance, 
 Run the commands in order. GeoCalib reads the first image filename from `prediction.npz`. Keep the files in `my_images/` unchanged until calibration finishes.
 
 ```bash
-python reconstruction.py
+python run_vggt.py
 python run_geocalib.py
 python run_all.py
 ```
@@ -154,21 +154,6 @@ Each `outputs/RUN_ID/` contains `prediction.npz`, `point_cloud.ply` and `frames/
 | `A.ply` through `E.ply` | One cloud per successful method. Failed C or D runs omit that cloud |
 | `A_matrix.npy` through `E_matrix.npy` | 4 × 4 transforms from the original cloud to each successful output |
 | `comparison.png` and `results.csv` | Three views, proposed rotations, and selection or fallback reasons |
-
-## Upgrading an existing checkout
-
-Back up local changes. If using the update archive, extract it beside `room_ui.py`. Keep `vggt/`, `LICENSE.txt`, `requirements.txt`, `my_images/` and your existing environment. Keep `run_paths.py` beside the scripts. Once the new commands work, you can remove the old scripts.
-
-| Previous files | New command |
-| --- | --- |
-| `run_vggt.py` + `export_frames.py` | `python reconstruction.py` |
-| `rotation_demo.py` | `python rotation.py --roll 10 --pitch -5` |
-| `evaluate_gravity.py` | `python evaluate.py gravity` |
-| `evaluate_stability.py` | `python evaluate.py stability` |
-
-- Existing outputs stay in place. You can still open old A–E folders. Check that legacy frames and clouds came from the same inference run.
-- If you kept an older `test_room.py`, use `from reconstruction import export_frames` and pass a new destination directory to `export_frames(images, points, folder)`.
-- The ignore rules cover both current and legacy output folders. Git continues tracking files already in the repository. In macOS Finder, press Command + Shift + . to show hidden files.
 
 ## Limitations
 
