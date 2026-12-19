@@ -1,13 +1,14 @@
+# Python 3.11, Apple Silicon
 torch==2.3.1
 torchvision==0.18.1
 numpy==1.26.1
-Pillow
-huggingface_hub
-einops
-safetensors
-
-# Calibration, PLY processing and interactive editing
-geocalib @ git+https://github.com/cvg/GeoCalib.git
+Pillow==11.3.0
+huggingface_hub==0.34.4
+einops==0.8.1
+safetensors==0.5.3
+opencv-python==4.11.0.86
+geocalib @ git+https://github.com/cvg/GeoCalib.git@1dedb29f94fc11b896c5f572005978aeebccd67f
+kornia==0.7.4
 plyfile==1.0.3
-matplotlib>=3.7
-open3d
+matplotlib==3.9.4
+open3d==0.19.0

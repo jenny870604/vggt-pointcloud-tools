@@ -6,6 +6,26 @@ Reconstruct a colored point cloud from overlapping views with VGGT. Compare five
 
 Already have a point cloud and GeoCalib parameters? Skip to [Compare five alignment methods](#compare-five-alignment-methods).
 
+<!-- alignment-overview -->
+## How the five methods differ
+
+**A · Camera frame.** Map image up to +Z. A tilted camera leaves the room tilted, providing a baseline for the other methods.
+
+**B · Gravity.** GeoCalib estimates up from the first frame. Rotating that direction to +Z works even when the floor is hidden. An error in that frame affects the entire cloud.
+
+**C · Plane fitting.** Starting from A, RANSAC searches the lower region for a support plane. SVD refines the normal using the inliers. A large table can still be mistaken for the floor.
+
+**D · Gravity followed by plane fitting.** Start from B so candidate surfaces are already roughly level. A reliable plane can correct a biased gravity estimate. If fitting fails, D has no output.
+
+**E · Conditional correction.** Keep D only when the plane passes the checks and the extra rotation is at most 5° by default. Otherwise use B. The fallback preserves an output but can discard a useful correction.
+
+![Pass counts for all five methods across three scenes](docs/alignment-summary.svg)
+
+With gravity offsets, D passed 41 of 48 trials and E passed 27. The chart pools the three scenes in the results table below, counting failed fits as failures. The Living Room label is inferred. The 2° threshold measures repeatability relative to each method’s own baseline. Absolute accuracy needs an independent vertical reference.
+
+[VGGT source and license notes](docs/vggt-source.md)
+<!-- /alignment-overview -->
+
 ## Project structure
 
 The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstruction on Apple Silicon and [GeoCalib](https://github.com/cvg/GeoCalib) to estimate the vertical direction from the first image. Keep the upstream VGGT package, dependencies, and license files alongside the scripts below.
