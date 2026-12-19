@@ -28,16 +28,16 @@ jobs:
       - name: Test Tkinter viewer
         run: python viewer.py --smoke-test
       - name: Build RoomScale.exe
-        run: python -m PyInstaller --clean --noconfirm --onedir --windowed --noupx --name RoomScale viewer.py
+        run: python -m PyInstaller --clean --noconfirm --onefile --windowed --noupx --name RoomScale viewer.py
       - name: Check packaged viewer
         shell: pwsh
         run: |
-          $app = Start-Process -FilePath ".\dist\RoomScale\RoomScale.exe" -ArgumentList "--smoke-test" -PassThru
+          $app = Start-Process -FilePath ".\dist\RoomScale.exe" -ArgumentList "--smoke-test" -PassThru
           if (-not $app.WaitForExit(90000)) { throw "Viewer startup timed out" }
           if ($app.ExitCode -ne 0) { throw "Viewer exited with code $($app.ExitCode)" }
       - uses: actions/upload-artifact@v7
         with:
           name: RoomScale-Windows-x64
-          path: dist/RoomScale/
+          path: dist/RoomScale.exe
           if-no-files-found: error
           retention-days: 14
