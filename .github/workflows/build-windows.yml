@@ -32,7 +32,7 @@ jobs:
       - name: Check packaged viewer
         shell: pwsh
         run: |
-          $app = Start-Process -FilePath ".\dist\RoomScale.exe" -ArgumentList "--smoke-test" -PassThru
+          $app = Start-Process -FilePath ".\dist\RoomScale\RoomScale.exe" -ArgumentList "--smoke-test" -PassThru
           if (-not $app.WaitForExit(90000)) { throw "Viewer startup timed out" }
           if ($app.ExitCode -ne 0) { throw "Viewer exited with code $($app.ExitCode)" }
       - uses: actions/upload-artifact@v7
