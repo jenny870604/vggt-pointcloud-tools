@@ -7,54 +7,7 @@ from plyfile import PlyData
 from run_paths import current_run, OUTPUTS
 
 
-def detect_plane(points, tol):
-    rng = np.random.default_rng(17)
-    q = points[rng.choice(len(points), min(8000,len(points)), replace=False)]
-    span = np.ptp(np.percentile(q,[2,98],axis=0),axis=0)
-    scale = np.linalg.norm(span)
-    if scale <= 0 or not 0 < tol < .1:
-        raise ValueError("請檢查點雲或 --tol")
-    eps = scale*tol
-    low = q[q[:,2]<=np.percentile(q[:,2],65)]
-    best = 0
-    limit = np.cos(np.radians(25))
-    for _ in range(800):
-        a,b,c = low[rng.choice(len(low),3,replace=False)]
-        n = np.cross(b-a,c-a)
-        if np.linalg.norm(n)<1e-9*scale**2:
-            continue
-        n /= np.linalg.norm(n)
-        if abs(n[2]) < limit:
-            continue
-        if n[2]<0:
-            n = -n
-        d = np.einsum("ij,j->i",q,n)-a@n
-        mask = abs(d)<eps
-        if mask.sum()<30 or np.mean(d < -2*eps)>.18:
-            continue
-        score = mask.sum()-2*(d < -2*eps).sum()
-        if score>best:
-            best, keep = score, mask
-    if best<=0:
-        raise ValueError("找不到可信的下方平面，請檢查原始方向或調整 --tol")
-    for _ in range(4):
-        if keep.mean()<.05 or keep.sum()<30:
-            raise ValueError("平面候選點不足")
-        center = q[keep].mean(0)
-        _,sv,V = np.linalg.svd(q[keep]-center,full_matrices=False)
-        n = V[-1]*np.sign(V[-1,2])
-        offset = center@n
-        dist = q@n-offset
-        keep = abs(dist)<eps
-    if n[2]<limit or sv[1]<=2*sv[2] or keep.mean()<.05 or np.mean(dist < -2*eps)>.18:
-        raise ValueError("平面可靠度不足，請檢查點雲或 --tol")
-    # 最短旋轉，保留原水平朝向
-    a,b,_ = np.cross(n,[0,0,1])
-    K = np.array([[0,0,b],[0,0,-a],[-b,a,0]])
-    B = np.eye(3)+K+K@K/(1+n[2])
-    print(f"擬合平面傾角 {np.degrees(np.arccos(n[2].clip(-1,1))):.2f}°，樣本內點比例 {keep.mean():.1%}，距離門檻 {eps:.5g}")
-    return B, np.array([0.,0.,-offset]), abs(points@n-offset)<eps
-
+from alignment_geometry import fit_support_plane, CAMERA
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -74,7 +27,7 @@ def main():
     if not src.is_file():
         p.error(f"找不到 {src}，請用 --ply 指定點雲")
     # 固定換軸，假設相機的影像上方大致朝上。無需估測重力。
-    R = np.array([[1.,0,0],[0,0,1],[0,-1,0]])
+    R = CAMERA
     signs = np.array([-1. if k in (a.flip or "") else 1. for k in "xyz"])
     transform = R * signs
     ply = PlyData.read(str(src), mmap=False)
@@ -88,7 +41,7 @@ def main():
         p.error("需要至少 30 個有效點，請先清除非有限值")
     initial = sample @ R.T
     try:
-        B, shift, mask = detect_plane(initial, a.tol)
+        B, shift, mask = fit_support_plane(initial, a.tol)
     except ValueError as exc:
         p.error(str(exc))
     M = B @ transform

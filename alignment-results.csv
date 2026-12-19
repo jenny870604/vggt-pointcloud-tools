@@ -1,40 +1,81 @@
-scene,test,method,passed,trials,success_pct
-Office,small,A,0,10,0.0
-Office,small,B,10,10,100.0
-Office,small,C,10,10,100.0
-Office,small,D,10,10,100.0
-Office,small,E,10,10,100.0
-Office,wide,A,0,18,0.0
-Office,wide,B,18,18,100.0
-Office,wide,C,7,18,38.89
-Office,wide,D,18,18,100.0
-Office,wide,E,18,18,100.0
-Office,gravity,B,4,16,25.0
-Office,gravity,D,16,16,100.0
-Office,gravity,E,9,16,56.25
-Lecture Room,wide,A,0,18,0.0
-Lecture Room,wide,B,18,18,100.0
-Lecture Room,wide,C,7,18,38.89
-Lecture Room,wide,D,18,18,100.0
-Lecture Room,wide,E,18,18,100.0
-Lecture Room,small,A,0,10,0.0
-Lecture Room,small,B,10,10,100.0
-Lecture Room,small,C,10,10,100.0
-Lecture Room,small,D,10,10,100.0
-Lecture Room,small,E,10,10,100.0
-Lecture Room,gravity,B,4,16,25.0
-Lecture Room,gravity,D,16,16,100.0
-Lecture Room,gravity,E,10,16,62.5
-Living Room,small,A,0,10,0.0
-Living Room,small,B,10,10,100.0
-Living Room,small,C,0,10,0.0
-Living Room,small,D,10,10,100.0
-Living Room,small,E,10,10,100.0
-Living Room,wide,A,0,18,0.0
-Living Room,wide,B,18,18,100.0
-Living Room,wide,C,0,18,0.0
-Living Room,wide,D,18,18,100.0
-Living Room,wide,E,18,18,100.0
-Living Room,gravity,B,4,16,25.0
-Living Room,gravity,D,9,16,56.25
-Living Room,gravity,E,8,16,50.0
+scene,test,method,passed,trials,success_pct,valid,no_output,mae_deg,max_deg,fallback_to_B
+Lounge,gravity,B,4,16,25.0,16,0,4.75,10.0,
+Lounge,gravity,C0,16,16,100.0,16,0,0.0,0.0,
+Lounge,gravity,C,16,16,100.0,16,0,0.0,0.0,
+Lounge,gravity,D0,6,16,37.5,16,0,2.252504,3.614056,
+Lounge,gravity,D,13,16,81.25,16,0,1.076586,2.787707,
+Lounge,gravity,E,8,16,50.0,16,0,3.998984,11.506885,7
+Lounge,wide,A,0,18,0.0,18,0,25.0,45.0,
+Lounge,wide,B,18,18,100.0,18,0,0.0,0.0,
+Lounge,wide,C0,5,18,27.7778,18,0,12.851656,52.630612,
+Lounge,wide,C,7,18,38.8889,9,9,6.271369,46.98512,
+Lounge,wide,D0,18,18,100.0,18,0,0.0,0.0,
+Lounge,wide,D,18,18,100.0,18,0,0.00676,0.018539,
+Lounge,wide,E,18,18,100.0,18,0,0.00676,0.018539,0
+Lounge,small,A,0,10,0.0,10,0,8.821209,14.106044,
+Lounge,small,B,10,10,100.0,10,0,0.0,0.0,
+Lounge,small,C0,8,10,80.0,10,0,1.546451,3.667266,
+Lounge,small,C,10,10,100.0,10,0,1.223306,1.699056,
+Lounge,small,D0,10,10,100.0,10,0,0.0,0.0,
+Lounge,small,D,10,10,100.0,10,0,0.001252,0.004125,
+Lounge,small,E,10,10,100.0,10,0,0.001252,0.004125,0
+Lecture Room,wide,A,0,18,0.0,18,0,25.0,45.0,
+Lecture Room,wide,B,18,18,100.0,18,0,0.0,0.0,
+Lecture Room,wide,C0,4,18,22.2222,13,5,8.885096,31.566238,
+Lecture Room,wide,C,7,18,38.8889,8,10,2.150812,15.449132,
+Lecture Room,wide,D0,18,18,100.0,18,0,0.0,0.0,
+Lecture Room,wide,D,18,18,100.0,18,0,0.00321,0.012204,
+Lecture Room,wide,E,18,18,100.0,18,0,0.00321,0.012204,0
+Lecture Room,gravity,B,4,16,25.0,16,0,4.75,10.0,
+Lecture Room,gravity,C0,16,16,100.0,16,0,0.0,0.0,
+Lecture Room,gravity,C,16,16,100.0,16,0,0.0,0.0,
+Lecture Room,gravity,D0,10,16,62.5,16,0,2.254221,5.773599,
+Lecture Room,gravity,D,16,16,100.0,16,0,0.025306,0.315216,
+Lecture Room,gravity,E,10,16,62.5,16,0,3.304014,11.782158,6
+Lecture Room,small,A,0,10,0.0,10,0,8.821209,14.106044,
+Lecture Room,small,B,10,10,100.0,10,0,0.0,0.0,
+Lecture Room,small,C0,7,10,70.0,10,0,1.904025,4.893932,
+Lecture Room,small,C,10,10,100.0,10,0,0.016207,0.066045,
+Lecture Room,small,D0,10,10,100.0,10,0,0.0,0.0,
+Lecture Room,small,D,10,10,100.0,10,0,0.001302,0.006512,
+Lecture Room,small,E,10,10,100.0,10,0,0.001302,0.006512,0
+Living Room,gravity,B,4,16,25.0,16,0,4.75,10.0,
+Living Room,gravity,C0,16,16,100.0,16,0,0.0,0.0,
+Living Room,gravity,C,16,16,100.0,16,0,0.0,0.0,
+Living Room,gravity,D0,1,16,6.25,11,5,3.742708,7.338102,
+Living Room,gravity,D,1,16,6.25,11,5,3.49012,5.978675,
+Living Room,gravity,E,1,16,6.25,16,0,5.665015,13.873807,11
+Living Room,wide,A,0,18,0.0,18,0,25.0,45.0,
+Living Room,wide,B,18,18,100.0,18,0,0.0,0.0,
+Living Room,wide,C0,0,18,0.0,5,13,4.929519,6.352157,
+Living Room,wide,C,0,18,0.0,5,13,2.648431,2.687898,
+Living Room,wide,D0,18,18,100.0,18,0,0.0,0.0,
+Living Room,wide,D,18,18,100.0,18,0,0.001508,0.013573,
+Living Room,wide,E,18,18,100.0,18,0,0.001508,0.013573,0
+Living Room,small,A,0,10,0.0,10,0,8.821209,14.106044,
+Living Room,small,B,10,10,100.0,10,0,0.0,0.0,
+Living Room,small,C0,0,10,0.0,7,3,5.515461,6.850994,
+Living Room,small,C,0,10,0.0,7,3,2.6725,2.698196,
+Living Room,small,D0,10,10,100.0,10,0,0.0,0.0,
+Living Room,small,D,10,10,100.0,10,0,0.0,0.0,
+Living Room,small,E,10,10,100.0,10,0,0.0,0.0,0
+Classroom,small,A,0,10,0.0,10,0,8.821209,14.106044,
+Classroom,small,B,10,10,100.0,10,0,0.0,0.0,
+Classroom,small,C0,8,10,80.0,10,0,1.731958,3.557985,
+Classroom,small,C,10,10,100.0,10,0,0.059437,0.144594,
+Classroom,small,D0,10,10,100.0,10,0,0.0,0.0,
+Classroom,small,D,10,10,100.0,10,0,0.0,0.0,
+Classroom,small,E,10,10,100.0,10,0,0.0,0.0,10
+Classroom,wide,A,0,18,0.0,18,0,25.0,45.0,
+Classroom,wide,B,18,18,100.0,18,0,0.0,0.0,
+Classroom,wide,C0,4,18,22.2222,7,11,2.328602,4.462616,
+Classroom,wide,C,7,18,38.8889,7,11,0.038823,0.058007,
+Classroom,wide,D0,18,18,100.0,18,0,0.0,0.0,
+Classroom,wide,D,18,18,100.0,18,0,0.0,0.0,
+Classroom,wide,E,18,18,100.0,18,0,0.0,0.0,18
+Classroom,gravity,B,4,16,25.0,16,0,4.75,10.0,
+Classroom,gravity,C0,16,16,100.0,16,0,0.0,0.0,
+Classroom,gravity,C,16,16,100.0,16,0,0.0,0.0,
+Classroom,gravity,D0,7,16,43.75,16,0,2.141335,3.958513,
+Classroom,gravity,D,16,16,100.0,16,0,0.074563,0.150646,
+Classroom,gravity,E,4,16,25.0,16,0,4.757287,10.0,13

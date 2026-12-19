@@ -2,12 +2,12 @@
 
 **English** · [繁體中文](README.zh-TW.md) · [Alignment stability tests](#alignment-stability-tests)
 
-Reconstruct a colored point cloud from overlapping views with VGGT. Compare five alignment methods using gravity estimates from GeoCalib and planes fitted with RANSAC, then test their stability under controlled perturbations.
+Reconstruct a colored point cloud from overlapping views with VGGT. Compare seven alignment methods using gravity estimates from GeoCalib and planes fitted with RANSAC, then test their stability under controlled perturbations.
 
-Already have a point cloud and GeoCalib parameters? Skip to [Compare five alignment methods](#compare-five-alignment-methods).
+Already have a point cloud and GeoCalib parameters? Skip to [Compare seven alignment methods](#compare-seven-alignment-methods).
 
 <!-- alignment-overview -->
-## How the five methods differ
+## How the seven groups differ
 
 **A · Camera frame.** Map image up to +Z. A tilted camera leaves the room tilted, providing a baseline for the other methods.
 
@@ -19,9 +19,15 @@ Already have a point cloud and GeoCalib parameters? Skip to [Compare five alignm
 
 **E · Conditional correction.** Keep D only when the plane passes the checks and the extra rotation is at most 5° by default. Otherwise use B. The fallback preserves an output but can discard a useful correction.
 
-![Pass counts for all five methods across three scenes](docs/alignment-summary.svg)
+**C0 and D0 · Ablations.** Each pair shares one winning RANSAC hypothesis. C0 and D0 keep the three-point fit. C and D apply four SVD refits with inlier updates. All fits require the second singular value of the final centered inliers to exceed twice the smallest. C0 and C are fixed controls during gravity perturbations.
 
-With gravity offsets, D passed 41 of 48 trials and E passed 27. The chart pools the three scenes in the results table below, counting failed fits as failures. The Living Room label is inferred. The 2° threshold measures repeatability relative to each method’s own baseline. Absolute accuracy needs an independent vertical reference.
+`run_all.py` saves candidate statuses, files and selection in `E_candidates.csv`. E chooses only between B and D.
+
+**Four scenes · Seven methods**
+
+![Pass counts by method across four scenes](docs/alignment-summary.svg)
+
+Under gravity offsets, D passed **46/64** trials, compared with **24/64** for D0 and **23/64** for E. D passed all 16 trials in each classroom but only one in Living Room.
 
 [VGGT source and license notes](docs/vggt-source.md)
 <!-- /alignment-overview -->
@@ -40,7 +46,7 @@ The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstru
 | `run_all.py` | Compare methods A–E using an existing PLY file and gravity estimate |
 | `rotation.py` | Rotate a cloud and export aligned clouds and previews |
 | `evaluate.py stability` | Measure recovery across roll and pitch perturbations |
-| `evaluate.py gravity` | Test B, D and E with a fixed cloud and perturbed gravity |
+| `evaluate.py gravity` | Test B, C0, C, D0, D and E with a fixed cloud and perturbed gravity |
 
 ## Installation
 
@@ -55,11 +61,12 @@ python -m pip check
 
 ## Dataset
 
-This project uses three indoor scenes from [ETH3D](https://www.eth3d.net/datasets).
+Three scenes come from [ETH3D](https://www.eth3d.net/datasets). The fourth is an independently photographed school classroom.
 
-- Lecture Room (`lecture_room`)
-- Living Room (`living_room`)
-- Lounge (`lounge`)
+- Lounge (ETH3D · `lounge`)
+- Lecture Room (ETH3D · `lecture_room`)
+- Living Room (ETH3D · `living_room`)
+- Classroom (self-collected · separate from Lecture Room)
 
 ## Quick start
 
@@ -94,7 +101,7 @@ python run_all.py
 
 For a standalone plane fitting test, run `python run_ransac.py` after reconstruction.
 
-## Compare five alignment methods
+## Compare seven alignment methods
 
 `run_all.py` operates on the point cloud and first-image gravity estimate from the same reconstruction. It skips model inference.
 
@@ -102,7 +109,9 @@ For a standalone plane fitting test, run `python run_ransac.py` after reconstruc
 | --- | --- | --- |
 | A | VGGT baseline | Remap the camera axes so image up becomes +Z |
 | B | GeoCalib | Align the scene using the gravity estimate from the first image |
+| C0 | A + RANSAC | Keep the winning three-point plane without SVD refinement |
 | C | RANSAC + SVD | Find a support plane in the lower part of A and refine its normal with SVD |
+| D0 | B + RANSAC | Keep the winning three-point plane without SVD refinement |
 | D | GeoCalib + RANSAC + SVD | Apply the same plane fitting procedure to B |
 | E | Adaptive selection | Use D if its plane passes the reliability checks and the additional rotation is at most 5°. Otherwise keep B |
 
@@ -128,7 +137,7 @@ Standalone comparisons go to `outputs/RUN_ID/alignment/<timestamp>/`. Open `comp
 
 ## Alignment stability tests
 
-Start with matching `A.ply` and `B.ply` files from one comparison. Preserve point order and keep `rotation.py`, `evaluate.py` and `run_paths.py` in the project root. If you used `--no-ply`, rerun the comparison with point cloud export enabled.
+Start with matching `A.ply` and `B.ply` files from one comparison. Preserve point order and keep `rotation.py`, `evaluate.py`, `alignment_geometry.py` and `run_paths.py` in the project root. If you used `--no-ply`, rerun the comparison with point cloud export enabled.
 
 Set `SCENE` to the folder containing both files. Without `--folder`, the scripts select the pair with the most recently modified B.ply under `outputs/`. Specify the path when switching scenes.
 
@@ -143,27 +152,61 @@ python evaluate.py gravity --folder "$SCENE" --angles 1,3,5,10
 
 Omit `--roll` and `--pitch` to enter angles interactively. Each run writes the source settings, plots and CSV files to a new `outputs/RUN_ID/experiments/<timestamp>/` folder. The demo also exports PLY files for successful methods.
 
-### Results across three scenes
+### Results across four scenes
 
 These tests use `--tol 0.012` (the default for `run_all.py` is 0.012) and `--max-angle 5`. After mapping back to the original frame, a trial passes if the vertical direction stays within 2° of that method’s unperturbed direction. Failed fits count against the success rate. Mean errors include valid outputs only. Cells show passes / trials.
 
-| Scene | Test | A | B | C | D | E |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| Lounge | Small | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
-| Lounge | Wide | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
-| Lounge | Gravity | — | 4/16 | — | 16/16 | 9/16 |
-| Lecture Room | Small | 0/10 | 10/10 | 10/10 | 10/10 | 10/10 |
-| Lecture Room | Wide | 0/18 | 18/18 | 7/18 | 18/18 | 18/18 |
-| Lecture Room | Gravity | — | 4/16 | — | 16/16 | 10/16 |
-| Living Room | Small | 0/10 | 10/10 | 0/10 | 10/10 | 10/10 |
-| Living Room | Wide | 0/18 | 18/18 | 0/18 | 18/18 | 18/18 |
-| Living Room | Gravity | — | 4/16 | — | 9/16 | 8/16 |
+Small rotations use ten angle pairs. The wide sweep tests each axis separately from 5° to 45° in 5° steps. Both rotate the cloud and gravity together, so B should have near-zero drift. Gravity trials keep the cloud fixed and tilt the estimated up vector by 1°, 3°, 5° or 10° in four directions. A was omitted. C0 and C ignore gravity and serve as fixed controls.
 
-See `alignment-results.csv` for per-method statistics. The Living Room label was inferred from baseline fits. A dash indicates an untested method.
+#### Small rotations
 
-Rotation trials rotate the cloud and gravity direction together, so B should show near-zero drift. Gravity trials hold the cloud fixed and inject 1°, 3°, 5° and 10° offsets in four directions each. In Living Room, D returned 10 outputs and passed 9 trials. E returned all 16 outputs and passed 8. The fallback improved availability but sometimes discarded a useful correction.
+| Scene | A | B | C0 | C | D0 | D | E |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lounge | 0/10 | 10/10 | 8/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Lecture Room | 0/10 | 10/10 | 7/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Living Room | 0/10 | 10/10 | 0/10 | 0/10 | 10/10 | 10/10 | 10/10 |
+| Classroom | 0/10 | 10/10 | 8/10 | 10/10 | 10/10 | 10/10 | 10/10 |
+| Total | 0/40 | 40/40 | 23/40 | 30/40 | 40/40 | 40/40 | 40/40 |
 
-**Scope.** These tests measure directional stability under synthetic perturbations. Without an independent gravity reference, they cannot establish absolute leveling accuracy.
+#### Wide rotations
+
+| Scene | A | B | C0 | C | D0 | D | E |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lounge | 0/18 | 18/18 | 5/18 | 7/18 | 18/18 | 18/18 | 18/18 |
+| Lecture Room | 0/18 | 18/18 | 4/18 | 7/18 | 18/18 | 18/18 | 18/18 |
+| Living Room | 0/18 | 18/18 | 0/18 | 0/18 | 18/18 | 18/18 | 18/18 |
+| Classroom | 0/18 | 18/18 | 4/18 | 7/18 | 18/18 | 18/18 | 18/18 |
+| Total | 0/72 | 72/72 | 13/72 | 21/72 | 72/72 | 72/72 | 72/72 |
+
+#### Gravity offsets
+
+| Scene | A | B | C0 | C | D0 | D | E |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lounge | — | 4/16 | 16/16 | 16/16 | 6/16 | 13/16 | 8/16 |
+| Lecture Room | — | 4/16 | 16/16 | 16/16 | 10/16 | 16/16 | 10/16 |
+| Living Room | — | 4/16 | 16/16 | 16/16 | 1/16 | 1/16 | 1/16 |
+| Classroom | — | 4/16 | 16/16 | 16/16 | 7/16 | 16/16 | 4/16 |
+| Total | — | 16/64 | 64/64 | 64/64 | 24/64 | 46/64 | 23/64 |
+
+#### Baseline plane corrections (degrees)
+
+| Scene | C0 | C | D0 | D | E choice |
+| --- | --- | --- | --- | --- | --- |
+| Lounge | 12.7014 | 10.5889 | 2.7758 | 1.6462 | D |
+| Lecture Room | 14.3171 | 12.7064 | 4.7939 | 1.8235 | D |
+| Living Room | 4.833 | 3.8077 | 3.7202 | 3.8792 | D |
+| Classroom | 9.4623 | 8.9183 | 5.3157 | 5.9925 | B |
+
+C0 and C correct A. D0 and D correct B. These angles describe the requested correction, not the remaining tilt.
+
+#### What changed across scenes
+
+- **SVD refinement.** Under gravity offsets, D improved on D0 by 22 passes overall. In Living Room both passed 1/16. D produced no plane in five trials and exceeded 2° in ten others.
+- **Self-collected Classroom.** D proposed 5.9925° before perturbation, so E selected B under the 5° rule. During gravity tests E chose B 13 times and D three times. E passed 4/16 against its B baseline. D passed 16/16 against its own baseline. Switching methods can change the reference comparison.
+
+These trials measure repeatability relative to each method’s original direction. Absolute leveling accuracy requires an independent vertical reference.
+
+[Summary](alignment-results.csv) · [Trials](docs/alignment-trials.csv) · [Baseline corrections](docs/alignment-baselines.csv)
 
 ## Outputs
 

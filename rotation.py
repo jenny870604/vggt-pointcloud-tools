@@ -8,52 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent
-def bed(points, tol):
-    rng = np.random.default_rng(17)
-    q = points[rng.choice(len(points), min(8000,len(points)), replace=False)]
-    span = np.ptp(np.percentile(q,[2,98],axis=0),axis=0)
-    scale = np.linalg.norm(span)
-    if scale <= 0 or not 0 < tol < .1:
-        raise ValueError("請檢查點雲或 --tol")
-    eps = scale*tol
-    low = q[q[:,2]<=np.percentile(q[:,2],65)]
-    best = 0
-    limit = np.cos(np.radians(25))
-    for _ in range(800):
-        a,b,c = low[rng.choice(len(low),3,replace=False)]
-        n = np.cross(b-a,c-a)
-        if np.linalg.norm(n)<1e-9*scale**2:
-            continue
-        n /= np.linalg.norm(n)
-        if abs(n[2]) < limit:
-            continue
-        if n[2]<0:
-            n = -n
-        d = np.einsum("ij,j->i",q,n)-a@n
-        mask = abs(d)<eps
-        if mask.sum()<30 or np.mean(d < -2*eps)>.18:
-            continue
-        score = mask.sum()-2*(d < -2*eps).sum()
-        if score>best:
-            best, keep = score, mask
-    if best<=0:
-        raise ValueError("找不到可信的下方平面，請檢查原始方向或調整 --tol")
-    for _ in range(4):
-        if keep.mean()<.05 or keep.sum()<30:
-            raise ValueError("候選點不足")
-        center = q[keep].mean(0)
-        _,sv,V = np.linalg.svd(q[keep]-center,full_matrices=False)
-        n = V[-1]*np.sign(V[-1,2])
-        offset = center@n
-        dist = q@n-offset
-        keep = abs(dist)<eps
-    if n[2]<limit or sv[1]<2*sv[2] or keep.mean()<.05 or np.mean(dist < -2*eps)>.18:
-        raise ValueError("平面可靠度不足，請檢查點雲或 --tol")
-    # 最短旋轉，保留原水平朝向
-    a,b,_ = np.cross(n,[0,0,1])
-    K = np.array([[0,0,b],[0,0,-a],[-b,a,0]])
-    B = np.eye(3)+K+K@K/(1+n[2])
-    return B, np.array([0.,0.,-offset]), abs(points@n-offset)<eps
+from alignment_geometry import compare
 
 def parser():
     p=argparse.ArgumentParser(description=__doc__)
@@ -111,30 +66,7 @@ def angle(v,w):
     return float(np.degrees(np.arctan2(np.linalg.norm(np.cross(v,w)),v@w)))
 
 def methods(s,up,Q,a):
-    z=Q@up
-    axis=np.cross([0.,1.,0.],z)
-    if np.linalg.norm(axis)<1e-6:
-        axis=np.cross([0.,0.,-1.],z)
-    axis/=np.linalg.norm(axis)
-    G=np.stack([axis,np.cross(z,axis),z])
-    zero=np.zeros(3)
-    def fit(R):
-        try:
-            M,t,_=bed(s@(R@Q).T,a.tol)
-            return M@R,t,'OK',angle(M[2],np.eye(3)[2])
-        except (ValueError,np.linalg.LinAlgError) as e:
-            if "inhomogeneous" in str(e): raise
-            return None,None,str(e),None
-    A=(np.eye(3),zero,'input',None)
-    B=(G,zero,'gravity',None)
-    C,D=fit(A[0]),fit(G)
-    if D[0] is None:
-        E=(G,zero,'B: D failed',None)
-    elif D[3]>a.max_angle:
-        E=(G,zero,'B: over limit',D[3])
-    else:
-        E=(*D[:2],'D',D[3])
-    return dict(zip('ABCDE',[A,B,C,D,E]))
+    return compare(s@Q.T, Q@up, a.tol, a.max_angle, np.eye(3))
 
 def table(path,rows):
     with path.open('w',encoding='utf-8-sig',newline='') as f:
@@ -175,7 +107,7 @@ def demo():
     normals=None
     if all(k in v.dtype.names for k in ('nx','ny','nz')):
         normals=np.column_stack([v[k] for k in ('nx','ny','nz')])
-    fig,axs=plt.subplots(2,5,figsize=(16,7),layout='constrained')
+    fig,axs=plt.subplots(2,len(rows),figsize=(23,7),layout='constrained')
     radius=np.percentile(np.linalg.norm(s-s.mean(0),axis=1),99.7)
     for j,row in enumerate(rows):
         key=row['method']

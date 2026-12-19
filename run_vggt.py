@@ -12,7 +12,7 @@ IMAGE_DIR = ROOT / "my_images"
 
 
 # 首次先測試 2 張照片與較小尺寸。
-MAX_IMAGES = 26
+MAX_IMAGES = 31
 LONG_SIDE = 392  # 必須是 patch size 14 的倍數
 
 

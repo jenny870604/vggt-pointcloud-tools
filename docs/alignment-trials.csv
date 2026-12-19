@@ -1,0 +1,1169 @@
+scene,test,roll_deg,pitch_deg,bias_deg,direction,method,status,drift_deg,passed
+Lounge,gravity,,,1.0,+X,B,gravity,1.0,1
+Lounge,gravity,,,1.0,+X,C0,OK,0.0,1
+Lounge,gravity,,,1.0,+X,C,OK,0.0,1
+Lounge,gravity,,,1.0,+X,D0,OK,2.832044169061778,0
+Lounge,gravity,,,1.0,+X,D,OK,0.21485083456243853,1
+Lounge,gravity,,,1.0,+X,E,D,0.21485083456243853,1
+Lounge,gravity,,,1.0,-X,B,gravity,0.9999999999999998,1
+Lounge,gravity,,,1.0,-X,C0,OK,0.0,1
+Lounge,gravity,,,1.0,-X,C,OK,0.0,1
+Lounge,gravity,,,1.0,-X,D0,OK,0.9715422050959799,1
+Lounge,gravity,,,1.0,-X,D,OK,0.009741631249099193,1
+Lounge,gravity,,,1.0,-X,E,D,0.009741631249099193,1
+Lounge,gravity,,,1.0,+Y,B,gravity,1.0000000000000013,1
+Lounge,gravity,,,1.0,+Y,C0,OK,0.0,1
+Lounge,gravity,,,1.0,+Y,C,OK,0.0,1
+Lounge,gravity,,,1.0,+Y,D0,OK,1.4890538650739062,1
+Lounge,gravity,,,1.0,+Y,D,OK,1.80990922611606,1
+Lounge,gravity,,,1.0,+Y,E,D,1.80990922611606,1
+Lounge,gravity,,,1.0,-Y,B,gravity,0.9999999999999992,1
+Lounge,gravity,,,1.0,-Y,C0,OK,0.0,1
+Lounge,gravity,,,1.0,-Y,C,OK,0.0,1
+Lounge,gravity,,,1.0,-Y,D0,OK,3.5319166988282493,0
+Lounge,gravity,,,1.0,-Y,D,OK,2.461721073226082,0
+Lounge,gravity,,,1.0,-Y,E,D,2.461721073226082,0
+Lounge,gravity,,,3.0,+X,B,gravity,3.0000000000000004,0
+Lounge,gravity,,,3.0,+X,C0,OK,0.0,1
+Lounge,gravity,,,3.0,+X,C,OK,0.0,1
+Lounge,gravity,,,3.0,+X,D0,OK,3.1279409257679,0
+Lounge,gravity,,,3.0,+X,D,OK,1.97280459165513,1
+Lounge,gravity,,,3.0,+X,E,B: over limit,3.9960323321018993,0
+Lounge,gravity,,,3.0,-X,B,gravity,3.0000000000000004,0
+Lounge,gravity,,,3.0,-X,C0,OK,0.0,1
+Lounge,gravity,,,3.0,-X,C,OK,0.0,1
+Lounge,gravity,,,3.0,-X,D0,OK,0.7378994559824791,1
+Lounge,gravity,,,3.0,-X,D,OK,0.09998973421583458,1
+Lounge,gravity,,,3.0,-X,E,D,0.09998973421583458,1
+Lounge,gravity,,,3.0,+Y,B,gravity,3.000000000000001,0
+Lounge,gravity,,,3.0,+Y,C0,OK,0.0,1
+Lounge,gravity,,,3.0,+Y,C,OK,0.0,1
+Lounge,gravity,,,3.0,+Y,D0,OK,3.614056230198629,0
+Lounge,gravity,,,3.0,+Y,D,OK,0.2857859595207089,1
+Lounge,gravity,,,3.0,+Y,E,D,0.2857859595207089,1
+Lounge,gravity,,,3.0,-Y,B,gravity,3.000000000000001,0
+Lounge,gravity,,,3.0,-Y,C0,OK,0.0,1
+Lounge,gravity,,,3.0,-Y,C,OK,0.0,1
+Lounge,gravity,,,3.0,-Y,D0,OK,0.459856212495919,1
+Lounge,gravity,,,3.0,-Y,D,OK,1.0558646751452223,1
+Lounge,gravity,,,3.0,-Y,E,D,1.0558646751452223,1
+Lounge,gravity,,,5.0,+X,B,gravity,5.000000000000001,0
+Lounge,gravity,,,5.0,+X,C0,OK,0.0,1
+Lounge,gravity,,,5.0,+X,C,OK,0.0,1
+Lounge,gravity,,,5.0,+X,D0,OK,1.807034605161572,1
+Lounge,gravity,,,5.0,+X,D,OK,2.221247900168229,0
+Lounge,gravity,,,5.0,+X,E,B: over limit,5.899569433260585,0
+Lounge,gravity,,,5.0,-X,B,gravity,5.0,0
+Lounge,gravity,,,5.0,-X,C0,OK,0.0,1
+Lounge,gravity,,,5.0,-X,C,OK,0.0,1
+Lounge,gravity,,,5.0,-X,D0,OK,1.2000425955673848,1
+Lounge,gravity,,,5.0,-X,D,OK,1.0120449909021467,1
+Lounge,gravity,,,5.0,-X,E,D,1.0120449909021467,1
+Lounge,gravity,,,5.0,+Y,B,gravity,5.000000000000001,0
+Lounge,gravity,,,5.0,+Y,C0,OK,0.0,1
+Lounge,gravity,,,5.0,+Y,C,OK,0.0,1
+Lounge,gravity,,,5.0,+Y,D0,OK,3.136116500831413,0
+Lounge,gravity,,,5.0,+Y,D,OK,1.1023403786743455,1
+Lounge,gravity,,,5.0,+Y,E,B: over limit,6.523837860435667,0
+Lounge,gravity,,,5.0,-Y,B,gravity,5.000000000000002,0
+Lounge,gravity,,,5.0,-Y,C0,OK,0.0,1
+Lounge,gravity,,,5.0,-Y,C,OK,0.0,1
+Lounge,gravity,,,5.0,-Y,D0,OK,2.3919317055883,0
+Lounge,gravity,,,5.0,-Y,D,OK,0.34521446318821475,1
+Lounge,gravity,,,5.0,-Y,E,D,0.34521446318821475,1
+Lounge,gravity,,,10.0,+X,B,gravity,10.000000000000002,0
+Lounge,gravity,,,10.0,+X,C0,OK,0.0,1
+Lounge,gravity,,,10.0,+X,C,OK,0.0,1
+Lounge,gravity,,,10.0,+X,D0,OK,2.461094693451519,0
+Lounge,gravity,,,10.0,+X,D,OK,0.25027915724612554,1
+Lounge,gravity,,,10.0,+X,E,B: over limit,10.811505355800076,0
+Lounge,gravity,,,10.0,-X,B,gravity,10.0,0
+Lounge,gravity,,,10.0,-X,C0,OK,0.0,1
+Lounge,gravity,,,10.0,-X,C,OK,0.0,1
+Lounge,gravity,,,10.0,-X,D0,OK,2.0337732925537573,0
+Lounge,gravity,,,10.0,-X,D,OK,1.0154648970263576,1
+Lounge,gravity,,,10.0,-X,E,B: over limit,9.406718251476846,0
+Lounge,gravity,,,10.0,+Y,B,gravity,10.000000000000002,0
+Lounge,gravity,,,10.0,+Y,C0,OK,0.0,1
+Lounge,gravity,,,10.0,+Y,C,OK,0.0,1
+Lounge,gravity,,,10.0,+Y,D0,OK,2.9931048200033357,0
+Lounge,gravity,,,10.0,+Y,D,OK,2.7877065594543673,0
+Lounge,gravity,,,10.0,+Y,E,B: over limit,11.506885117615722,0
+Lounge,gravity,,,10.0,-Y,B,gravity,10.0,0
+Lounge,gravity,,,10.0,-Y,C0,OK,0.0,1
+Lounge,gravity,,,10.0,-Y,C,OK,0.0,1
+Lounge,gravity,,,10.0,-Y,D0,OK,3.2526551282219547,0
+Lounge,gravity,,,10.0,-Y,D,OK,0.58040601689341,1
+Lounge,gravity,,,10.0,-Y,E,B: over limit,8.544075070645768,0
+Lounge,wide,5.0,0.0,,,A,input,5.0,0
+Lounge,wide,5.0,0.0,,,B,gravity,1.591053653856215e-15,1
+Lounge,wide,5.0,0.0,,,C0,OK,1.0936791071956713,1
+Lounge,wide,5.0,0.0,,,C,OK,1.6795811359600532,1
+Lounge,wide,5.0,0.0,,,D0,OK,1.6039163591912897e-14,1
+Lounge,wide,5.0,0.0,,,D,OK,1.9934296546364962e-15,1
+Lounge,wide,5.0,0.0,,,E,D,1.9934296546364962e-15,1
+Lounge,wide,10.0,0.0,,,A,input,10.0,0
+Lounge,wide,10.0,0.0,,,B,gravity,0.0,1
+Lounge,wide,10.0,0.0,,,C0,OK,1.6443707640589433,1
+Lounge,wide,10.0,0.0,,,C,OK,1.6396403677426838,1
+Lounge,wide,10.0,0.0,,,D0,OK,3.1867606477187685e-15,1
+Lounge,wide,10.0,0.0,,,D,OK,0.0003881466286386846,1
+Lounge,wide,10.0,0.0,,,E,D,0.0003881466286386846,1
+Lounge,wide,15.0,0.0,,,A,input,14.999999999999998,0
+Lounge,wide,15.0,0.0,,,B,gravity,4.773160961568646e-15,1
+Lounge,wide,15.0,0.0,,,C0,OK,6.794480068547847,0
+Lounge,wide,15.0,0.0,,,C,OK,1.4851464281846343,1
+Lounge,wide,15.0,0.0,,,D0,OK,6.062932361539828e-15,1
+Lounge,wide,15.0,0.0,,,D,OK,0.015713317171532796,1
+Lounge,wide,15.0,0.0,,,E,D,0.015713317171532796,1
+Lounge,wide,20.0,0.0,,,A,input,20.0,0
+Lounge,wide,20.0,0.0,,,B,gravity,1.6026532265322788e-15,1
+Lounge,wide,20.0,0.0,,,C0,OK,10.10071885384097,0
+Lounge,wide,20.0,0.0,,,C,平面可靠度不足,,0
+Lounge,wide,20.0,0.0,,,D0,OK,1.023222233051135e-14,1
+Lounge,wide,20.0,0.0,,,D,OK,0.015713317171535353,1
+Lounge,wide,20.0,0.0,,,E,D,0.015713317171535353,1
+Lounge,wide,25.0,0.0,,,A,input,25.0,0
+Lounge,wide,25.0,0.0,,,B,gravity,0.0,1
+Lounge,wide,25.0,0.0,,,C0,OK,13.195231257898069,0
+Lounge,wide,25.0,0.0,,,C,平面可靠度不足,,0
+Lounge,wide,25.0,0.0,,,D0,OK,1.4801117103821493e-14,1
+Lounge,wide,25.0,0.0,,,D,OK,0.015713317171533098,1
+Lounge,wide,25.0,0.0,,,E,D,0.015713317171533098,1
+Lounge,wide,30.0,0.0,,,A,input,29.999999999999996,0
+Lounge,wide,30.0,0.0,,,B,gravity,1.9878466759146975e-16,1
+Lounge,wide,30.0,0.0,,,C0,OK,19.563802652695408,0
+Lounge,wide,30.0,0.0,,,C,平面可靠度不足,,0
+Lounge,wide,30.0,0.0,,,D0,OK,4.355153861040565e-15,1
+Lounge,wide,30.0,0.0,,,D,OK,0.018538942723049238,1
+Lounge,wide,30.0,0.0,,,E,D,0.018538942723049238,1
+Lounge,wide,35.0,0.0,,,A,input,35.0,0
+Lounge,wide,35.0,0.0,,,B,gravity,6.364214615424862e-15,1
+Lounge,wide,35.0,0.0,,,C0,OK,25.33077901022711,0
+Lounge,wide,35.0,0.0,,,C,平面可靠度不足,,0
+Lounge,wide,35.0,0.0,,,D0,OK,8.334893195662403e-15,1
+Lounge,wide,35.0,0.0,,,D,OK,0.018538942723051396,1
+Lounge,wide,35.0,0.0,,,E,D,0.018538942723051396,1
+Lounge,wide,40.0,0.0,,,A,input,40.0,0
+Lounge,wide,40.0,0.0,,,B,gravity,2.049025453082315e-16,1
+Lounge,wide,40.0,0.0,,,C0,OK,42.82636466984018,0
+Lounge,wide,40.0,0.0,,,C,平面可靠度不足,,0
+Lounge,wide,40.0,0.0,,,D0,OK,2.020386037237524e-14,1
+Lounge,wide,40.0,0.0,,,D,OK,0.018538942723050032,1
+Lounge,wide,40.0,0.0,,,E,D,0.018538942723050032,1
+Lounge,wide,45.0,0.0,,,A,input,44.99999999999999,0
+Lounge,wide,45.0,0.0,,,B,gravity,3.182107307712431e-15,1
+Lounge,wide,45.0,0.0,,,C0,OK,52.63061188549193,0
+Lounge,wide,45.0,0.0,,,C,OK,46.985120225977276,0
+Lounge,wide,45.0,0.0,,,D0,OK,7.70146294208095e-15,1
+Lounge,wide,45.0,0.0,,,D,OK,0.018538942723052274,1
+Lounge,wide,45.0,0.0,,,E,D,0.018538942723052274,1
+Lounge,wide,0.0,5.0,,,A,input,5.0,0
+Lounge,wide,0.0,5.0,,,B,gravity,0.0,1
+Lounge,wide,0.0,5.0,,,C0,OK,2.3269641074526244,0
+Lounge,wide,0.0,5.0,,,C,OK,1.3088789986851268,1
+Lounge,wide,0.0,5.0,,,D0,OK,8.196101812329258e-16,1
+Lounge,wide,0.0,5.0,,,D,OK,4.006633066330698e-16,1
+Lounge,wide,0.0,5.0,,,E,D,4.006633066330698e-16,1
+Lounge,wide,0.0,10.0,,,A,input,10.0,0
+Lounge,wide,0.0,10.0,,,B,gravity,1.7049479458649174e-15,1
+Lounge,wide,0.0,10.0,,,C0,OK,0.5748344639126186,1
+Lounge,wide,0.0,10.0,,,C,OK,0.3405675248912032,1
+Lounge,wide,0.0,10.0,,,D0,OK,3.236361519887556e-15,1
+Lounge,wide,0.0,10.0,,,D,OK,4.09805090616463e-16,1
+Lounge,wide,0.0,10.0,,,E,D,4.09805090616463e-16,1
+Lounge,wide,0.0,15.0,,,A,input,14.999999999999998,0
+Lounge,wide,0.0,15.0,,,B,gravity,1.806235199173701e-15,1
+Lounge,wide,0.0,15.0,,,C0,OK,4.524205895241877,0
+Lounge,wide,0.0,15.0,,,C,OK,0.7155357072009033,1
+Lounge,wide,0.0,15.0,,,D0,OK,3.968543097999646e-15,1
+Lounge,wide,0.0,15.0,,,D,OK,8.089949852442132e-16,1
+Lounge,wide,0.0,15.0,,,E,D,8.089949852442132e-16,1
+Lounge,wide,0.0,20.0,,,A,input,20.0,0
+Lounge,wide,0.0,20.0,,,B,gravity,3.2118490797562523e-15,1
+Lounge,wide,0.0,20.0,,,C0,OK,1.6363608681673534,1
+Lounge,wide,0.0,20.0,,,C,OK,2.090509485649064,0
+Lounge,wide,0.0,20.0,,,D0,OK,1.416271005865538e-14,1
+Lounge,wide,0.0,20.0,,,D,OK,7.966901619296921e-16,1
+Lounge,wide,0.0,20.0,,,E,D,7.966901619296921e-16,1
+Lounge,wide,0.0,25.0,,,A,input,25.0,0
+Lounge,wide,0.0,25.0,,,B,gravity,4.006633066330697e-16,1
+Lounge,wide,0.0,25.0,,,C0,OK,0.6330945941447568,1
+Lounge,wide,0.0,25.0,,,C,OK,0.19733832086428998,1
+Lounge,wide,0.0,25.0,,,D0,OK,7.70146294208095e-15,1
+Lounge,wide,0.0,25.0,,,D,OK,1.2091599276231794e-15,1
+Lounge,wide,0.0,25.0,,,E,D,1.2091599276231794e-15,1
+Lounge,wide,0.0,30.0,,,A,input,29.999999999999996,0
+Lounge,wide,0.0,30.0,,,B,gravity,2.4121845730015523e-15,1
+Lounge,wide,0.0,30.0,,,C0,OK,2.1511178477494552,0
+Lounge,wide,0.0,30.0,,,C,平面可靠度不足,,0
+Lounge,wide,0.0,30.0,,,D0,OK,1.6422308707182552e-15,1
+Lounge,wide,0.0,30.0,,,D,OK,1.7807600516558803e-15,1
+Lounge,wide,0.0,30.0,,,E,D,1.7807600516558803e-15,1
+Lounge,wide,0.0,35.0,,,A,input,35.0,0
+Lounge,wide,0.0,35.0,,,B,gravity,1.0050427765898053e-15,1
+Lounge,wide,0.0,35.0,,,C0,OK,7.010298709345381,0
+Lounge,wide,0.0,35.0,,,C,平面可靠度不足,,0
+Lounge,wide,0.0,35.0,,,D0,OK,7.695207131525238e-15,1
+Lounge,wide,0.0,35.0,,,D,OK,4.09805090616463e-16,1
+Lounge,wide,0.0,35.0,,,E,D,4.09805090616463e-16,1
+Lounge,wide,0.0,40.0,,,A,input,40.0,0
+Lounge,wide,0.0,40.0,,,B,gravity,2.7151577077505057e-15,1
+Lounge,wide,0.0,40.0,,,C0,OK,15.305003301670702,0
+Lounge,wide,0.0,40.0,,,C,平面可靠度不足,,0
+Lounge,wide,0.0,40.0,,,D0,OK,1.0207089416092733e-14,1
+Lounge,wide,0.0,40.0,,,D,OK,4.09805090616463e-16,1
+Lounge,wide,0.0,40.0,,,E,D,4.09805090616463e-16,1
+Lounge,wide,0.0,45.0,,,A,input,44.99999999999999,0
+Lounge,wide,0.0,45.0,,,B,gravity,3.402645413843351e-15,1
+Lounge,wide,0.0,45.0,,,C0,OK,23.98789260588995,0
+Lounge,wide,0.0,45.0,,,C,平面可靠度不足,,0
+Lounge,wide,0.0,45.0,,,D0,OK,4.720874289278464e-15,1
+Lounge,wide,0.0,45.0,,,D,OK,2.0100855531796107e-15,1
+Lounge,wide,0.0,45.0,,,E,D,2.0100855531796107e-15,1
+Lounge,small,5,0,,,A,input,5.0,0
+Lounge,small,5,0,,,B,gravity,1.591053653856215e-15,1
+Lounge,small,5,0,,,C0,OK,1.0936791071956713,1
+Lounge,small,5,0,,,C,OK,1.6795811359600532,1
+Lounge,small,5,0,,,D0,OK,1.6039163591912897e-14,1
+Lounge,small,5,0,,,D,OK,1.9934296546364962e-15,1
+Lounge,small,5,0,,,E,D,1.9934296546364962e-15,1
+Lounge,small,-5,0,,,A,input,5.0,0
+Lounge,small,-5,0,,,B,gravity,0.0,1
+Lounge,small,-5,0,,,C0,OK,1.609269104682351,1
+Lounge,small,-5,0,,,C,OK,0.6263568936896283,1
+Lounge,small,-5,0,,,D0,OK,1.2261264054787792e-14,1
+Lounge,small,-5,0,,,D,OK,0.0034978721909937954,1
+Lounge,small,-5,0,,,E,D,0.0034978721909937954,1
+Lounge,small,10,0,,,A,input,10.0,0
+Lounge,small,10,0,,,B,gravity,0.0,1
+Lounge,small,10,0,,,C0,OK,1.6443707640589433,1
+Lounge,small,10,0,,,C,OK,1.6396403677426838,1
+Lounge,small,10,0,,,D0,OK,3.1867606477187685e-15,1
+Lounge,small,10,0,,,D,OK,0.0003881466286386846,1
+Lounge,small,10,0,,,E,D,0.0003881466286386846,1
+Lounge,small,-10,0,,,A,input,10.0,0
+Lounge,small,-10,0,,,B,gravity,2.049025453082315e-16,1
+Lounge,small,-10,0,,,C0,OK,1.3775769613221986,1
+Lounge,small,-10,0,,,C,OK,1.6990556147796299,1
+Lounge,small,-10,0,,,D0,OK,1.2183165071559847e-15,1
+Lounge,small,-10,0,,,D,OK,0.004124969383500429,1
+Lounge,small,-10,0,,,E,D,0.004124969383500429,1
+Lounge,small,0,5,,,A,input,5.0,0
+Lounge,small,0,5,,,B,gravity,0.0,1
+Lounge,small,0,5,,,C0,OK,2.3269641074526244,0
+Lounge,small,0,5,,,C,OK,1.3088789986851268,1
+Lounge,small,0,5,,,D0,OK,8.196101812329258e-16,1
+Lounge,small,0,5,,,D,OK,4.006633066330698e-16,1
+Lounge,small,0,5,,,E,D,4.006633066330698e-16,1
+Lounge,small,0,-5,,,A,input,5.0,0
+Lounge,small,0,-5,,,B,gravity,4.006633066330696e-16,1
+Lounge,small,0,-5,,,C0,OK,1.032983876331241,1
+Lounge,small,0,-5,,,C,OK,1.410600302411346,1
+Lounge,small,0,-5,,,D0,OK,2.5630891423331825e-15,1
+Lounge,small,0,-5,,,D,OK,4.2460423610330457e-16,1
+Lounge,small,0,-5,,,E,D,4.2460423610330457e-16,1
+Lounge,small,0,10,,,A,input,10.0,0
+Lounge,small,0,10,,,B,gravity,1.7049479458649174e-15,1
+Lounge,small,0,10,,,C0,OK,0.5748344639126186,1
+Lounge,small,0,10,,,C,OK,0.3405675248912032,1
+Lounge,small,0,10,,,D0,OK,3.236361519887556e-15,1
+Lounge,small,0,10,,,D,OK,4.09805090616463e-16,1
+Lounge,small,0,10,,,E,D,4.09805090616463e-16,1
+Lounge,small,0,-10,,,A,input,10.0,0
+Lounge,small,0,-10,,,B,gravity,1.2091599276231792e-15,1
+Lounge,small,0,-10,,,C0,OK,3.6672663350125694,0
+Lounge,small,0,-10,,,C,OK,1.2389528317847702,1
+Lounge,small,0,-10,,,D0,OK,1.6399735076296255e-15,1
+Lounge,small,0,-10,,,D,OK,2.2626769026969503e-15,1
+Lounge,small,0,-10,,,E,D,2.2626769026969503e-15,1
+Lounge,small,10,10,,,A,input,14.106044260566367,0
+Lounge,small,10,10,,,B,gravity,1.6026532265322792e-15,1
+Lounge,small,10,10,,,C0,OK,1.1031947395846013,1
+Lounge,small,10,10,,,C,OK,1.1378140481585541,1
+Lounge,small,10,10,,,D0,OK,1.2209085005273204e-14,1
+Lounge,small,10,10,,,D,OK,0.00038814662863952755,1
+Lounge,small,10,10,,,E,D,0.00038814662863952755,1
+Lounge,small,-10,-10,,,A,input,14.106044260566367,0
+Lounge,small,-10,-10,,,B,gravity,1.0050427765898053e-15,1
+Lounge,small,-10,-10,,,C0,OK,1.0343662545810879,1
+Lounge,small,-10,-10,,,C,OK,1.1516146161840626,1
+Lounge,small,-10,-10,,,D0,OK,1.2642865041988474e-14,1
+Lounge,small,-10,-10,,,D,OK,0.004124969383500234,1
+Lounge,small,-10,-10,,,E,D,0.004124969383500234,1
+Lecture Room,wide,5.0,0.0,,,A,input,5.0,0
+Lecture Room,wide,5.0,0.0,,,B,gravity,1.5910536538562158e-15,1
+Lecture Room,wide,5.0,0.0,,,C0,OK,1.4960977620836726,1
+Lecture Room,wide,5.0,0.0,,,C,OK,0.006164383472365931,1
+Lecture Room,wide,5.0,0.0,,,D0,OK,7.331490078454103e-15,1
+Lecture Room,wide,5.0,0.0,,,D,OK,4.098050906164631e-16,1
+Lecture Room,wide,5.0,0.0,,,E,D,4.098050906164631e-16,1
+Lecture Room,wide,10.0,0.0,,,A,input,10.0,0
+Lecture Room,wide,10.0,0.0,,,B,gravity,3.1821073077124316e-15,1
+Lecture Room,wide,10.0,0.0,,,C0,OK,1.8219210868011697,1
+Lecture Room,wide,10.0,0.0,,,C,OK,0.006512029214659101,1
+Lecture Room,wide,10.0,0.0,,,D0,OK,6.8002081877891965e-15,1
+Lecture Room,wide,10.0,0.0,,,D,OK,0.006512029214663745,1
+Lecture Room,wide,10.0,0.0,,,E,D,0.006512029214663745,1
+Lecture Room,wide,15.0,0.0,,,A,input,14.999999999999998,0
+Lecture Room,wide,15.0,0.0,,,B,gravity,0.0,1
+Lecture Room,wide,15.0,0.0,,,C0,OK,5.262277685269242,0
+Lecture Room,wide,15.0,0.0,,,C,平面可靠度不足,,0
+Lecture Room,wide,15.0,0.0,,,D0,OK,6.593690720106124e-15,1
+Lecture Room,wide,15.0,0.0,,,D,OK,0.0065120292146603745,1
+Lecture Room,wide,15.0,0.0,,,E,D,0.0065120292146603745,1
+Lecture Room,wide,20.0,0.0,,,A,input,20.0,0
+Lecture Room,wide,20.0,0.0,,,B,gravity,3.1821073077124316e-15,1
+Lecture Room,wide,20.0,0.0,,,C0,OK,11.221340515818499,0
+Lecture Room,wide,20.0,0.0,,,C,平面可靠度不足,,0
+Lecture Room,wide,20.0,0.0,,,D0,OK,3.2919725258645435e-15,1
+Lecture Room,wide,20.0,0.0,,,D,OK,0.006512029214666747,1
+Lecture Room,wide,20.0,0.0,,,E,D,0.006512029214666747,1
+Lecture Room,wide,25.0,0.0,,,A,input,25.0,0
+Lecture Room,wide,25.0,0.0,,,B,gravity,3.975693351829396e-16,1
+Lecture Room,wide,25.0,0.0,,,C0,OK,16.33886391454698,0
+Lecture Room,wide,25.0,0.0,,,C,OK,15.449132039508187,0
+Lecture Room,wide,25.0,0.0,,,D0,OK,1.0065651603054454e-14,1
+Lecture Room,wide,25.0,0.0,,,D,OK,0.006512029214663651,1
+Lecture Room,wide,25.0,0.0,,,E,D,0.006512029214663651,1
+Lecture Room,wide,30.0,0.0,,,A,input,29.999999999999996,0
+Lecture Room,wide,30.0,0.0,,,B,gravity,4.777298494872637e-15,1
+Lecture Room,wide,30.0,0.0,,,C0,OK,23.563225409508785,0
+Lecture Room,wide,30.0,0.0,,,C,平面可靠度不足,,0
+Lecture Room,wide,30.0,0.0,,,D0,OK,8.196101812329256e-16,1
+Lecture Room,wide,30.0,0.0,,,D,OK,0.006512029214656005,1
+Lecture Room,wide,30.0,0.0,,,E,D,0.006512029214656005,1
+Lecture Room,wide,35.0,0.0,,,A,input,35.0,0
+Lecture Room,wide,35.0,0.0,,,B,gravity,3.975693351829396e-16,1
+Lecture Room,wide,35.0,0.0,,,C0,平面可靠度不足,,0
+Lecture Room,wide,35.0,0.0,,,C,候選點不足,,0
+Lecture Room,wide,35.0,0.0,,,D0,OK,6.954623004952044e-15,1
+Lecture Room,wide,35.0,0.0,,,D,OK,0.00651202921466356,1
+Lecture Room,wide,35.0,0.0,,,E,D,0.00651202921466356,1
+Lecture Room,wide,40.0,0.0,,,A,input,40.0,0
+Lecture Room,wide,40.0,0.0,,,B,gravity,4.777298494872639e-15,1
+Lecture Room,wide,40.0,0.0,,,C0,OK,31.56623811206218,0
+Lecture Room,wide,40.0,0.0,,,C,平面可靠度不足,,0
+Lecture Room,wide,40.0,0.0,,,D0,OK,4.942707908721511e-15,1
+Lecture Room,wide,40.0,0.0,,,D,OK,0.006512029214663561,1
+Lecture Room,wide,40.0,0.0,,,E,D,0.006512029214663561,1
+Lecture Room,wide,45.0,0.0,,,A,input,44.99999999999999,0
+Lecture Room,wide,45.0,0.0,,,B,gravity,3.206847095524616e-15,1
+Lecture Room,wide,45.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Lecture Room,wide,45.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Lecture Room,wide,45.0,0.0,,,D0,OK,3.995522369360265e-15,1
+Lecture Room,wide,45.0,0.0,,,D,OK,0.012203581296162745,1
+Lecture Room,wide,45.0,0.0,,,E,D,0.012203581296162745,1
+Lecture Room,wide,0.0,5.0,,,A,input,5.0,0
+Lecture Room,wide,0.0,5.0,,,B,gravity,1.590277340731758e-15,1
+Lecture Room,wide,0.0,5.0,,,C0,OK,4.893931563553915,0
+Lecture Room,wide,0.0,5.0,,,C,OK,0.006512029214672581,1
+Lecture Room,wide,0.0,5.0,,,D0,OK,3.18210730771243e-15,1
+Lecture Room,wide,0.0,5.0,,,D,OK,1.6422308707182556e-15,1
+Lecture Room,wide,0.0,5.0,,,E,D,1.6422308707182556e-15,1
+Lecture Room,wide,0.0,10.0,,,A,input,10.0,0
+Lecture Room,wide,0.0,10.0,,,B,gravity,8.089949852442132e-16,1
+Lecture Room,wide,0.0,10.0,,,C0,OK,2.3649397036077326,0
+Lecture Room,wide,0.0,10.0,,,C,OK,0.011938719629730338,1
+Lecture Room,wide,0.0,10.0,,,D0,OK,2.0490254530823144e-15,1
+Lecture Room,wide,0.0,10.0,,,D,OK,1.642230870718256e-15,1
+Lecture Room,wide,0.0,10.0,,,E,D,1.642230870718256e-15,1
+Lecture Room,wide,0.0,15.0,,,A,input,14.999999999999998,0
+Lecture Room,wide,0.0,15.0,,,B,gravity,1.6399735076296259e-15,1
+Lecture Room,wide,0.0,15.0,,,C0,OK,0.422689844184407,1
+Lecture Room,wide,0.0,15.0,,,C,OK,0.011938719629740385,1
+Lecture Room,wide,0.0,15.0,,,D0,OK,3.206847095524615e-15,1
+Lecture Room,wide,0.0,15.0,,,D,OK,1.642230870718256e-15,1
+Lecture Room,wide,0.0,15.0,,,E,D,1.642230870718256e-15,1
+Lecture Room,wide,0.0,20.0,,,A,input,20.0,0
+Lecture Room,wide,0.0,20.0,,,B,gravity,2.9015923207434626e-15,1
+Lecture Room,wide,0.0,20.0,,,C0,OK,1.8560692170466753,1
+Lecture Room,wide,0.0,20.0,,,C,OK,1.2056945585758378e-13,1
+Lecture Room,wide,0.0,20.0,,,D0,OK,4.87022435599101e-15,1
+Lecture Room,wide,0.0,20.0,,,D,OK,3.2799470152592526e-15,1
+Lecture Room,wide,0.0,20.0,,,E,D,3.2799470152592526e-15,1
+Lecture Room,wide,0.0,25.0,,,A,input,25.0,0
+Lecture Room,wide,0.0,25.0,,,B,gravity,2.8943484487399987e-15,1
+Lecture Room,wide,0.0,25.0,,,C0,OK,5.3744322511868265,0
+Lecture Room,wide,0.0,25.0,,,C,OK,1.7142993606662624,1
+Lecture Room,wide,0.0,25.0,,,D0,OK,5.856562016429397e-15,1
+Lecture Room,wide,0.0,25.0,,,D,OK,1.7890620083232284e-15,1
+Lecture Room,wide,0.0,25.0,,,E,D,1.7890620083232284e-15,1
+Lecture Room,wide,0.0,30.0,,,A,input,29.999999999999996,0
+Lecture Room,wide,0.0,30.0,,,B,gravity,1.6399735076296255e-15,1
+Lecture Room,wide,0.0,30.0,,,C0,OK,9.324218215686813,0
+Lecture Room,wide,0.0,30.0,,,C,平面可靠度不足,,0
+Lecture Room,wide,0.0,30.0,,,D0,OK,6.667440444288386e-15,1
+Lecture Room,wide,0.0,30.0,,,D,OK,2.9282810082146994e-15,1
+Lecture Room,wide,0.0,30.0,,,E,D,2.9282810082146994e-15,1
+Lecture Room,wide,0.0,35.0,,,A,input,35.0,0
+Lecture Room,wide,0.0,35.0,,,B,gravity,2.43663301431197e-15,1
+Lecture Room,wide,0.0,35.0,,,C0,平面可靠度不足,,0
+Lecture Room,wide,0.0,35.0,,,C,候選點不足,,0
+Lecture Room,wide,0.0,35.0,,,D0,OK,1.3115269449550813e-14,1
+Lecture Room,wide,0.0,35.0,,,D,OK,3.5615201033117615e-15,1
+Lecture Room,wide,0.0,35.0,,,E,D,3.5615201033117615e-15,1
+Lecture Room,wide,0.0,40.0,,,A,input,40.0,0
+Lecture Room,wide,0.0,40.0,,,B,gravity,3.975693351829397e-16,1
+Lecture Room,wide,0.0,40.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Lecture Room,wide,0.0,40.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Lecture Room,wide,0.0,40.0,,,D0,OK,4.942707908721512e-15,1
+Lecture Room,wide,0.0,40.0,,,D,OK,3.2919725258645435e-15,1
+Lecture Room,wide,0.0,40.0,,,E,D,3.2919725258645435e-15,1
+Lecture Room,wide,0.0,45.0,,,A,input,44.99999999999999,0
+Lecture Room,wide,0.0,45.0,,,B,gravity,4.7294983298774595e-15,1
+Lecture Room,wide,0.0,45.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Lecture Room,wide,0.0,45.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Lecture Room,wide,0.0,45.0,,,D0,OK,1.0682710970187991e-14,1
+Lecture Room,wide,0.0,45.0,,,D,OK,4.25533857875328e-15,1
+Lecture Room,wide,0.0,45.0,,,E,D,4.25533857875328e-15,1
+Lecture Room,gravity,,,1.0,+X,B,gravity,0.9999999999999997,1
+Lecture Room,gravity,,,1.0,+X,C0,OK,0.0,1
+Lecture Room,gravity,,,1.0,+X,C,OK,0.0,1
+Lecture Room,gravity,,,1.0,+X,D0,OK,0.8322092386318359,1
+Lecture Room,gravity,,,1.0,+X,D,OK,0.01715582810742203,1
+Lecture Room,gravity,,,1.0,+X,E,D,0.01715582810742203,1
+Lecture Room,gravity,,,1.0,-X,B,gravity,0.9999999999999997,1
+Lecture Room,gravity,,,1.0,-X,C0,OK,0.0,1
+Lecture Room,gravity,,,1.0,-X,C,OK,0.0,1
+Lecture Room,gravity,,,1.0,-X,D0,OK,1.2927507647967587,1
+Lecture Room,gravity,,,1.0,-X,D,OK,1.642230870718256e-15,1
+Lecture Room,gravity,,,1.0,-X,E,D,1.642230870718256e-15,1
+Lecture Room,gravity,,,1.0,+Y,B,gravity,0.9999999999999998,1
+Lecture Room,gravity,,,1.0,+Y,C0,OK,0.0,1
+Lecture Room,gravity,,,1.0,+Y,C,OK,0.0,1
+Lecture Room,gravity,,,1.0,+Y,D0,OK,0.23413995530310097,1
+Lecture Room,gravity,,,1.0,+Y,D,OK,0.006512029214662196,1
+Lecture Room,gravity,,,1.0,+Y,E,D,0.006512029214662196,1
+Lecture Room,gravity,,,1.0,-Y,B,gravity,0.9999999999999982,1
+Lecture Room,gravity,,,1.0,-Y,C0,OK,0.0,1
+Lecture Room,gravity,,,1.0,-Y,C,OK,0.0,1
+Lecture Room,gravity,,,1.0,-Y,D0,OK,6.557634724775405e-15,1
+Lecture Room,gravity,,,1.0,-Y,D,OK,3.2053064530645584e-15,1
+Lecture Room,gravity,,,1.0,-Y,E,D,3.2053064530645584e-15,1
+Lecture Room,gravity,,,3.0,+X,B,gravity,2.9999999999999996,0
+Lecture Room,gravity,,,3.0,+X,C0,OK,0.0,1
+Lecture Room,gravity,,,3.0,+X,C,OK,0.0,1
+Lecture Room,gravity,,,3.0,+X,D0,OK,0.9391745407795216,1
+Lecture Room,gravity,,,3.0,+X,D,OK,4.098050906164629e-16,1
+Lecture Room,gravity,,,3.0,+X,E,D,4.098050906164629e-16,1
+Lecture Room,gravity,,,3.0,-X,B,gravity,3.0,0
+Lecture Room,gravity,,,3.0,-X,C0,OK,0.0,1
+Lecture Room,gravity,,,3.0,-X,C,OK,0.0,1
+Lecture Room,gravity,,,3.0,-X,D0,OK,1.9061271543896987,1
+Lecture Room,gravity,,,3.0,-X,D,OK,0.017155828107425306,1
+Lecture Room,gravity,,,3.0,-X,E,D,0.017155828107425306,1
+Lecture Room,gravity,,,3.0,+Y,B,gravity,2.9999999999999996,0
+Lecture Room,gravity,,,3.0,+Y,C0,OK,0.0,1
+Lecture Room,gravity,,,3.0,+Y,C,OK,0.0,1
+Lecture Room,gravity,,,3.0,+Y,D0,OK,4.437426524508233,0
+Lecture Room,gravity,,,3.0,+Y,D,OK,1.5902773407317584e-15,1
+Lecture Room,gravity,,,3.0,+Y,E,D,1.5902773407317584e-15,1
+Lecture Room,gravity,,,3.0,-Y,B,gravity,2.9999999999999996,0
+Lecture Room,gravity,,,3.0,-Y,C0,OK,0.0,1
+Lecture Room,gravity,,,3.0,-Y,C,OK,0.0,1
+Lecture Room,gravity,,,3.0,-Y,D0,OK,3.338100537625369,0
+Lecture Room,gravity,,,3.0,-Y,D,OK,1.5902773407317588e-15,1
+Lecture Room,gravity,,,3.0,-Y,E,D,1.5902773407317588e-15,1
+Lecture Room,gravity,,,5.0,+X,B,gravity,4.999999999999998,0
+Lecture Room,gravity,,,5.0,+X,C0,OK,0.0,1
+Lecture Room,gravity,,,5.0,+X,C,OK,0.0,1
+Lecture Room,gravity,,,5.0,+X,D0,OK,5.002086281536799,0
+Lecture Room,gravity,,,5.0,+X,D,OK,0.012203581296159578,1
+Lecture Room,gravity,,,5.0,+X,E,B: over limit,5.701363038482786,0
+Lecture Room,gravity,,,5.0,-X,B,gravity,4.999999999999998,0
+Lecture Room,gravity,,,5.0,-X,C0,OK,0.0,1
+Lecture Room,gravity,,,5.0,-X,C,OK,0.0,1
+Lecture Room,gravity,,,5.0,-X,D0,OK,0.9853009734243872,1
+Lecture Room,gravity,,,5.0,-X,D,OK,0.006512029214658182,1
+Lecture Room,gravity,,,5.0,-X,E,D,0.006512029214658182,1
+Lecture Room,gravity,,,5.0,+Y,B,gravity,4.999999999999998,0
+Lecture Room,gravity,,,5.0,+Y,C0,OK,0.0,1
+Lecture Room,gravity,,,5.0,+Y,C,OK,0.0,1
+Lecture Room,gravity,,,5.0,+Y,D0,OK,4.473668049014716,0
+Lecture Room,gravity,,,5.0,+Y,D,OK,4.78840040058254e-15,1
+Lecture Room,gravity,,,5.0,+Y,E,B: over limit,6.787688841073092,0
+Lecture Room,gravity,,,5.0,-Y,B,gravity,4.999999999999999,0
+Lecture Room,gravity,,,5.0,-Y,C0,OK,0.0,1
+Lecture Room,gravity,,,5.0,-Y,C,OK,0.0,1
+Lecture Room,gravity,,,5.0,-Y,D0,OK,1.0106058753743876,1
+Lecture Room,gravity,,,5.0,-Y,D,OK,3.1821073077124316e-15,1
+Lecture Room,gravity,,,5.0,-Y,E,D,3.1821073077124316e-15,1
+Lecture Room,gravity,,,10.0,+X,B,gravity,9.999999999999998,0
+Lecture Room,gravity,,,10.0,+X,C0,OK,0.0,1
+Lecture Room,gravity,,,10.0,+X,C,OK,0.0,1
+Lecture Room,gravity,,,10.0,+X,D0,OK,1.6168232001664224,1
+Lecture Room,gravity,,,10.0,+X,D,OK,0.006512029214662364,1
+Lecture Room,gravity,,,10.0,+X,E,B: over limit,10.567390220473028,0
+Lecture Room,gravity,,,10.0,-X,B,gravity,9.999999999999998,0
+Lecture Room,gravity,,,10.0,-X,C0,OK,0.0,1
+Lecture Room,gravity,,,10.0,-X,C,OK,0.0,1
+Lecture Room,gravity,,,10.0,-X,D0,OK,1.3315993141967952,1
+Lecture Room,gravity,,,10.0,-X,D,OK,0.02362658295162892,1
+Lecture Room,gravity,,,10.0,-X,E,B: over limit,9.742522055732227,0
+Lecture Room,gravity,,,10.0,+Y,B,gravity,10.0,0
+Lecture Room,gravity,,,10.0,+Y,C0,OK,0.0,1
+Lecture Room,gravity,,,10.0,+Y,C,OK,0.0,1
+Lecture Room,gravity,,,10.0,+Y,D0,OK,5.773599302521796,0
+Lecture Room,gravity,,,10.0,+Y,D,OK,5.172222726741224e-15,1
+Lecture Room,gravity,,,10.0,+Y,E,B: over limit,11.78215841840264,0
+Lecture Room,gravity,,,10.0,-Y,B,gravity,9.999999999999998,0
+Lecture Room,gravity,,,10.0,-Y,C0,OK,0.0,1
+Lecture Room,gravity,,,10.0,-Y,C,OK,0.0,1
+Lecture Room,gravity,,,10.0,-Y,D0,OK,2.8939233402954336,0
+Lecture Room,gravity,,,10.0,-Y,D,OK,0.3152163582654075,1
+Lecture Room,gravity,,,10.0,-Y,E,B: over limit,8.235760251985205,0
+Lecture Room,small,5,0,,,A,input,5.0,0
+Lecture Room,small,5,0,,,B,gravity,1.5910536538562158e-15,1
+Lecture Room,small,5,0,,,C0,OK,1.4960977620836726,1
+Lecture Room,small,5,0,,,C,OK,0.006164383472365931,1
+Lecture Room,small,5,0,,,D0,OK,7.331490078454103e-15,1
+Lecture Room,small,5,0,,,D,OK,4.098050906164631e-16,1
+Lecture Room,small,5,0,,,E,D,4.098050906164631e-16,1
+Lecture Room,small,-5,0,,,A,input,5.0,0
+Lecture Room,small,-5,0,,,B,gravity,0.0,1
+Lecture Room,small,-5,0,,,C0,OK,0.2176398151223797,1
+Lecture Room,small,-5,0,,,C,OK,0.006512029214673669,1
+Lecture Room,small,-5,0,,,D0,OK,0.0,1
+Lecture Room,small,-5,0,,,D,OK,4.8366397104927175e-15,1
+Lecture Room,small,-5,0,,,E,D,4.8366397104927175e-15,1
+Lecture Room,small,10,0,,,A,input,10.0,0
+Lecture Room,small,10,0,,,B,gravity,3.1821073077124316e-15,1
+Lecture Room,small,10,0,,,C0,OK,1.8219210868011697,1
+Lecture Room,small,10,0,,,C,OK,0.006512029214659101,1
+Lecture Room,small,10,0,,,D0,OK,6.8002081877891965e-15,1
+Lecture Room,small,10,0,,,D,OK,0.006512029214663745,1
+Lecture Room,small,10,0,,,E,D,0.006512029214663745,1
+Lecture Room,small,-10,0,,,A,input,10.0,0
+Lecture Room,small,-10,0,,,B,gravity,3.975693351829396e-16,1
+Lecture Room,small,-10,0,,,C0,OK,1.4847890861039221,1
+Lecture Room,small,-10,0,,,C,OK,0.01193871962973061,1
+Lecture Room,small,-10,0,,,D0,OK,7.13689557899809e-15,1
+Lecture Room,small,-10,0,,,D,OK,3.4026454138433503e-15,1
+Lecture Room,small,-10,0,,,E,D,3.4026454138433503e-15,1
+Lecture Room,small,0,5,,,A,input,5.0,0
+Lecture Room,small,0,5,,,B,gravity,1.590277340731758e-15,1
+Lecture Room,small,0,5,,,C0,OK,4.893931563553915,0
+Lecture Room,small,0,5,,,C,OK,0.006512029214672581,1
+Lecture Room,small,0,5,,,D0,OK,3.18210730771243e-15,1
+Lecture Room,small,0,5,,,D,OK,1.6422308707182556e-15,1
+Lecture Room,small,0,5,,,E,D,1.6422308707182556e-15,1
+Lecture Room,small,0,-5,,,A,input,5.0,0
+Lecture Room,small,0,-5,,,B,gravity,4.006633066330698e-16,1
+Lecture Room,small,0,-5,,,C0,OK,1.2068147857453493,1
+Lecture Room,small,0,-5,,,C,OK,0.02817861385649843,1
+Lecture Room,small,0,-5,,,D0,OK,6.6674404442883876e-15,1
+Lecture Room,small,0,-5,,,D,OK,3.402645413843351e-15,1
+Lecture Room,small,0,-5,,,E,D,3.402645413843351e-15,1
+Lecture Room,small,0,10,,,A,input,10.0,0
+Lecture Room,small,0,10,,,B,gravity,8.089949852442132e-16,1
+Lecture Room,small,0,10,,,C0,OK,2.3649397036077326,0
+Lecture Room,small,0,10,,,C,OK,0.011938719629730338,1
+Lecture Room,small,0,10,,,D0,OK,2.0490254530823144e-15,1
+Lecture Room,small,0,10,,,D,OK,1.642230870718256e-15,1
+Lecture Room,small,0,10,,,E,D,1.642230870718256e-15,1
+Lecture Room,small,0,-10,,,A,input,10.0,0
+Lecture Room,small,0,-10,,,B,gravity,4.098050906164629e-16,1
+Lecture Room,small,0,-10,,,C0,OK,0.6322031558256203,1
+Lecture Room,small,0,-10,,,C,OK,0.012102285066665766,1
+Lecture Room,small,0,-10,,,D0,OK,7.13689557899809e-15,1
+Lecture Room,small,0,-10,,,D,OK,1.7890620083232284e-15,1
+Lecture Room,small,0,-10,,,E,D,1.7890620083232284e-15,1
+Lecture Room,small,10,10,,,A,input,14.106044260566367,0
+Lecture Room,small,10,10,,,B,gravity,3.2298685475317884e-15,1
+Lecture Room,small,10,10,,,C0,OK,4.617685001314643,0
+Lecture Room,small,10,10,,,C,OK,0.06604540155499541,1
+Lecture Room,small,10,10,,,D0,OK,3.206847095524615e-15,1
+Lecture Room,small,10,10,,,D,OK,0.006512029214662011,1
+Lecture Room,small,10,10,,,E,D,0.006512029214662011,1
+Lecture Room,small,-10,-10,,,A,input,14.106044260566367,0
+Lecture Room,small,-10,-10,,,B,gravity,1.784223894749523e-15,1
+Lecture Room,small,-10,-10,,,C0,OK,0.3042292635321663,1
+Lecture Room,small,-10,-10,,,C,OK,0.006164383472362014,1
+Lecture Room,small,-10,-10,,,D0,OK,4.0066330663306975e-15,1
+Lecture Room,small,-10,-10,,,D,OK,3.211464588334542e-15,1
+Lecture Room,small,-10,-10,,,E,D,3.211464588334542e-15,1
+Living Room,gravity,,,1.0,+X,B,gravity,1.0000000000000004,1
+Living Room,gravity,,,1.0,+X,C0,OK,0.0,1
+Living Room,gravity,,,1.0,+X,C,OK,0.0,1
+Living Room,gravity,,,1.0,+X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,gravity,,,1.0,+X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,gravity,,,1.0,+X,E,B: D failed,2.8817268185794513,0
+Living Room,gravity,,,1.0,-X,B,gravity,1.0000000000000002,1
+Living Room,gravity,,,1.0,-X,C0,OK,0.0,1
+Living Room,gravity,,,1.0,-X,C,OK,0.0,1
+Living Room,gravity,,,1.0,-X,D0,OK,3.7290325026087587,0
+Living Room,gravity,,,1.0,-X,D,OK,3.4594505266079842,0
+Living Room,gravity,,,1.0,-X,E,D,3.4594505266079842,0
+Living Room,gravity,,,1.0,+Y,B,gravity,1.0000000000000002,1
+Living Room,gravity,,,1.0,+Y,C0,OK,0.0,1
+Living Room,gravity,,,1.0,+Y,C,OK,0.0,1
+Living Room,gravity,,,1.0,+Y,D0,平面可靠度不足,,0
+Living Room,gravity,,,1.0,+Y,D,候選點不足,,0
+Living Room,gravity,,,1.0,+Y,E,B: D failed,4.065130488123835,0
+Living Room,gravity,,,1.0,-Y,B,gravity,1.0,1
+Living Room,gravity,,,1.0,-Y,C0,OK,0.0,1
+Living Room,gravity,,,1.0,-Y,C,OK,0.0,1
+Living Room,gravity,,,1.0,-Y,D0,平面可靠度不足,,0
+Living Room,gravity,,,1.0,-Y,D,候選點不足,,0
+Living Room,gravity,,,1.0,-Y,E,B: D failed,3.945557453684481,0
+Living Room,gravity,,,3.0,+X,B,gravity,3.0000000000000004,0
+Living Room,gravity,,,3.0,+X,C0,OK,0.0,1
+Living Room,gravity,,,3.0,+X,C,OK,0.0,1
+Living Room,gravity,,,3.0,+X,D0,平面可靠度不足,,0
+Living Room,gravity,,,3.0,+X,D,候選點不足,,0
+Living Room,gravity,,,3.0,+X,E,B: D failed,0.9040236218918332,1
+Living Room,gravity,,,3.0,-X,B,gravity,3.0000000000000004,0
+Living Room,gravity,,,3.0,-X,C0,OK,0.0,1
+Living Room,gravity,,,3.0,-X,C,OK,0.0,1
+Living Room,gravity,,,3.0,-X,D0,OK,1.7382355341233222,1
+Living Room,gravity,,,3.0,-X,D,OK,3.4594505266079842,0
+Living Room,gravity,,,3.0,-X,E,D,3.4594505266079842,0
+Living Room,gravity,,,3.0,+Y,B,gravity,3.0000000000000004,0
+Living Room,gravity,,,3.0,+Y,C0,OK,0.0,1
+Living Room,gravity,,,3.0,+Y,C,OK,0.0,1
+Living Room,gravity,,,3.0,+Y,D0,平面可靠度不足,,0
+Living Room,gravity,,,3.0,+Y,D,候選點不足,,0
+Living Room,gravity,,,3.0,+Y,E,B: D failed,5.046876681463444,0
+Living Room,gravity,,,3.0,-Y,B,gravity,3.0,0
+Living Room,gravity,,,3.0,-Y,C0,OK,0.0,1
+Living Room,gravity,,,3.0,-Y,C,OK,0.0,1
+Living Room,gravity,,,3.0,-Y,D0,OK,3.154488067921639,0
+Living Room,gravity,,,3.0,-Y,D,OK,3.460936953994198,0
+Living Room,gravity,,,3.0,-Y,E,D,3.460936953994198,0
+Living Room,gravity,,,5.0,+X,B,gravity,5.000000000000001,0
+Living Room,gravity,,,5.0,+X,C0,OK,0.0,1
+Living Room,gravity,,,5.0,+X,C,OK,0.0,1
+Living Room,gravity,,,5.0,+X,D0,OK,4.419604253666493,0
+Living Room,gravity,,,5.0,+X,D,OK,3.4609369539941977,0
+Living Room,gravity,,,5.0,+X,E,D,3.4609369539941977,0
+Living Room,gravity,,,5.0,-X,B,gravity,5.0,0
+Living Room,gravity,,,5.0,-X,C0,OK,0.0,1
+Living Room,gravity,,,5.0,-X,C,OK,0.0,1
+Living Room,gravity,,,5.0,-X,D0,OK,2.542805496002953,0
+Living Room,gravity,,,5.0,-X,D,OK,1.2368389837659828,1
+Living Room,gravity,,,5.0,-X,E,B: over limit,8.874984052829545,0
+Living Room,gravity,,,5.0,+Y,B,gravity,5.000000000000001,0
+Living Room,gravity,,,5.0,+Y,C0,OK,0.0,1
+Living Room,gravity,,,5.0,+Y,C,OK,0.0,1
+Living Room,gravity,,,5.0,+Y,D0,OK,5.212631025422978,0
+Living Room,gravity,,,5.0,+Y,D,OK,3.5081834054625354,0
+Living Room,gravity,,,5.0,+Y,E,D,3.5081834054625354,0
+Living Room,gravity,,,5.0,-Y,B,gravity,5.0,0
+Living Room,gravity,,,5.0,-Y,C0,OK,0.0,1
+Living Room,gravity,,,5.0,-Y,C,OK,0.0,1
+Living Room,gravity,,,5.0,-Y,D0,OK,4.0436533701517,0
+Living Room,gravity,,,5.0,-Y,D,OK,3.4497336307734825,0
+Living Room,gravity,,,5.0,-Y,E,B: over limit,6.133118389008716,0
+Living Room,gravity,,,10.0,+X,B,gravity,9.999999999999998,0
+Living Room,gravity,,,10.0,+X,C0,OK,0.0,1
+Living Room,gravity,,,10.0,+X,C,OK,0.0,1
+Living Room,gravity,,,10.0,+X,D0,OK,2.436366814921717,0
+Living Room,gravity,,,10.0,+X,D,OK,3.459450526607994,0
+Living Room,gravity,,,10.0,+X,E,B: over limit,6.132868385021108,0
+Living Room,gravity,,,10.0,-X,B,gravity,10.0,0
+Living Room,gravity,,,10.0,-X,C0,OK,0.0,1
+Living Room,gravity,,,10.0,-X,C,OK,0.0,1
+Living Room,gravity,,,10.0,-X,D0,OK,7.338102146280352,0
+Living Room,gravity,,,10.0,-X,D,OK,5.978675109071626,0
+Living Room,gravity,,,10.0,-X,E,B: over limit,13.873806718238328,0
+Living Room,gravity,,,10.0,+Y,B,gravity,10.000000000000002,0
+Living Room,gravity,,,10.0,+Y,C0,OK,0.0,1
+Living Room,gravity,,,10.0,+Y,C,OK,0.0,1
+Living Room,gravity,,,10.0,+Y,D0,OK,3.117140120444832,0
+Living Room,gravity,,,10.0,+Y,D,OK,3.459450526607988,0
+Living Room,gravity,,,10.0,+Y,E,B: over limit,10.940045263670743,0
+Living Room,gravity,,,10.0,-Y,B,gravity,10.000000000000002,0
+Living Room,gravity,,,10.0,-Y,C0,OK,0.0,1
+Living Room,gravity,,,10.0,-Y,C,OK,0.0,1
+Living Room,gravity,,,10.0,-Y,D0,OK,3.4377260061378143,0
+Living Room,gravity,,,10.0,-Y,D,OK,3.4582096309001944,0
+Living Room,gravity,,,10.0,-Y,E,B: over limit,10.49314188608455,0
+Living Room,wide,5.0,0.0,,,A,input,5.0,0
+Living Room,wide,5.0,0.0,,,B,gravity,1.1929708550723792e-15,1
+Living Room,wide,5.0,0.0,,,C0,OK,4.178972214260506,0
+Living Room,wide,5.0,0.0,,,C,OK,2.6603319092918745,0
+Living Room,wide,5.0,0.0,,,D0,OK,3.227730711644462e-15,1
+Living Room,wide,5.0,0.0,,,D,OK,5.6251692588636025e-15,1
+Living Room,wide,5.0,0.0,,,E,D,5.6251692588636025e-15,1
+Living Room,wide,10.0,0.0,,,A,input,10.0,0
+Living Room,wide,10.0,0.0,,,B,gravity,7.955328903716687e-16,1
+Living Room,wide,10.0,0.0,,,C0,OK,5.470737404519147,0
+Living Room,wide,10.0,0.0,,,C,OK,2.687898110787451,0
+Living Room,wide,10.0,0.0,,,D0,OK,2.8956963944912095e-15,1
+Living Room,wide,10.0,0.0,,,D,OK,1.0122933539016998e-14,1
+Living Room,wide,10.0,0.0,,,E,D,1.0122933539016998e-14,1
+Living Room,wide,15.0,0.0,,,A,input,14.999999999999998,0
+Living Room,wide,15.0,0.0,,,B,gravity,1.1927171051540412e-15,1
+Living Room,wide,15.0,0.0,,,C0,平面可靠度不足,,0
+Living Room,wide,15.0,0.0,,,C,候選點不足,,0
+Living Room,wide,15.0,0.0,,,D0,OK,2.8019858593021917e-14,1
+Living Room,wide,15.0,0.0,,,D,OK,5.912851942396154e-15,1
+Living Room,wide,15.0,0.0,,,E,D,5.912851942396154e-15,1
+Living Room,wide,20.0,0.0,,,A,input,20.0,0
+Living Room,wide,20.0,0.0,,,B,gravity,2.4896567560302873e-17,1
+Living Room,wide,20.0,0.0,,,C0,OK,6.352157337477013,0
+Living Room,wide,20.0,0.0,,,C,OK,2.63331157957818,0
+Living Room,wide,20.0,0.0,,,D0,OK,2.6439067952225835e-14,1
+Living Room,wide,20.0,0.0,,,D,OK,1.1244958915987363e-15,1
+Living Room,wide,20.0,0.0,,,E,D,1.1244958915987363e-15,1
+Living Room,wide,25.0,0.0,,,A,input,25.0,0
+Living Room,wide,25.0,0.0,,,B,gravity,1.1927120498263775e-15,1
+Living Room,wide,25.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,25.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,25.0,0.0,,,D0,OK,2.2686096281607205e-14,1
+Living Room,wide,25.0,0.0,,,D,OK,2.3917490422918828e-15,1
+Living Room,wide,25.0,0.0,,,E,D,2.3917490422918828e-15,1
+Living Room,wide,30.0,0.0,,,A,input,29.999999999999996,0
+Living Room,wide,30.0,0.0,,,B,gravity,3.9834508096484596e-16,1
+Living Room,wide,30.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,30.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,30.0,0.0,,,D0,OK,2.908284269083452e-14,1
+Living Room,wide,30.0,0.0,,,D,OK,1.778157741261212e-15,1
+Living Room,wide,30.0,0.0,,,E,D,1.778157741261212e-15,1
+Living Room,wide,35.0,0.0,,,A,input,35.0,0
+Living Room,wide,35.0,0.0,,,B,gravity,7.951401869710887e-16,1
+Living Room,wide,35.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,35.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,35.0,0.0,,,D0,OK,1.1136125133348991e-14,1
+Living Room,wide,35.0,0.0,,,D,OK,3.920646482790369e-15,1
+Living Room,wide,35.0,0.0,,,E,D,3.920646482790369e-15,1
+Living Room,wide,40.0,0.0,,,A,input,40.0,0
+Living Room,wide,40.0,0.0,,,B,gravity,4.373366642269384e-15,1
+Living Room,wide,40.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,40.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,40.0,0.0,,,D0,OK,2.7094439699734545e-14,1
+Living Room,wide,40.0,0.0,,,D,OK,0.013573477224066615,1
+Living Room,wide,40.0,0.0,,,E,D,0.013573477224066615,1
+Living Room,wide,45.0,0.0,,,A,input,44.99999999999999,0
+Living Room,wide,45.0,0.0,,,B,gravity,7.951401869710887e-16,1
+Living Room,wide,45.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,45.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,45.0,0.0,,,D0,OK,3.177862611803762e-14,1
+Living Room,wide,45.0,0.0,,,D,OK,0.01357347722407145,1
+Living Room,wide,45.0,0.0,,,E,D,0.01357347722407145,1
+Living Room,wide,0.0,5.0,,,A,input,5.0,0
+Living Room,wide,0.0,5.0,,,B,gravity,9.341723328322798e-16,1
+Living Room,wide,0.0,5.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,5.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,5.0,,,D0,OK,2.764338464984688e-14,1
+Living Room,wide,0.0,5.0,,,D,OK,1.1950352428945378e-15,1
+Living Room,wide,0.0,5.0,,,E,D,1.1950352428945378e-15,1
+Living Room,wide,0.0,10.0,,,A,input,10.0,0
+Living Room,wide,0.0,10.0,,,B,gravity,4.973715903555347e-16,1
+Living Room,wide,0.0,10.0,,,C0,OK,5.649003500369216,0
+Living Room,wide,0.0,10.0,,,C,OK,2.6522128806225704,0
+Living Room,wide,0.0,10.0,,,D0,OK,5.172282413235912e-15,1
+Living Room,wide,0.0,10.0,,,D,OK,7.955268269281075e-16,1
+Living Room,wide,0.0,10.0,,,E,D,7.955268269281075e-16,1
+Living Room,wide,0.0,15.0,,,A,input,14.999999999999998,0
+Living Room,wide,0.0,15.0,,,B,gravity,8.205174863028773e-16,1
+Living Room,wide,0.0,15.0,,,C0,平面可靠度不足,,0
+Living Room,wide,0.0,15.0,,,C,候選點不足,,0
+Living Room,wide,0.0,15.0,,,D0,OK,2.7828376855392455e-14,1
+Living Room,wide,0.0,15.0,,,D,OK,1.5920235129245544e-15,1
+Living Room,wide,0.0,15.0,,,E,D,1.5920235129245544e-15,1
+Living Room,wide,0.0,20.0,,,A,input,20.0,0
+Living Room,wide,0.0,20.0,,,B,gravity,1.3051897850302028e-15,1
+Living Room,wide,0.0,20.0,,,C0,OK,2.996723195536441,0
+Living Room,wide,0.0,20.0,,,C,OK,2.6084027079877905,0
+Living Room,wide,0.0,20.0,,,D0,OK,5.188834688883354e-15,1
+Living Room,wide,0.0,20.0,,,D,OK,3.9834508096484596e-16,1
+Living Room,wide,0.0,20.0,,,E,D,3.9834508096484596e-16,1
+Living Room,wide,0.0,25.0,,,A,input,25.0,0
+Living Room,wide,0.0,25.0,,,B,gravity,1.889747006426272e-15,1
+Living Room,wide,0.0,25.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,25.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,25.0,,,D0,OK,7.951629357021183e-16,1
+Living Room,wide,0.0,25.0,,,D,OK,1.5920235129245544e-15,1
+Living Room,wide,0.0,25.0,,,E,D,1.5920235129245544e-15,1
+Living Room,wide,0.0,30.0,,,A,input,29.999999999999996,0
+Living Room,wide,0.0,30.0,,,B,gravity,3.1087176923609378e-15,1
+Living Room,wide,0.0,30.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,30.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,30.0,,,D0,OK,3.067376892339229e-14,1
+Living Room,wide,0.0,30.0,,,D,OK,2.3874857867678137e-15,1
+Living Room,wide,0.0,30.0,,,E,D,2.3874857867678137e-15,1
+Living Room,wide,0.0,35.0,,,A,input,35.0,0
+Living Room,wide,0.0,35.0,,,B,gravity,1.210906957674497e-15,1
+Living Room,wide,0.0,35.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,35.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,35.0,,,D0,OK,2.970956778145007e-14,1
+Living Room,wide,0.0,35.0,,,D,OK,2.3874857867678137e-15,1
+Living Room,wide,0.0,35.0,,,E,D,2.3874857867678137e-15,1
+Living Room,wide,0.0,40.0,,,A,input,40.0,0
+Living Room,wide,0.0,40.0,,,B,gravity,7.95685977008679e-16,1
+Living Room,wide,0.0,40.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,40.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,40.0,,,D0,OK,2.5785781336658204e-14,1
+Living Room,wide,0.0,40.0,,,D,OK,2.3874857867678133e-15,1
+Living Room,wide,0.0,40.0,,,E,D,2.3874857867678133e-15,1
+Living Room,wide,0.0,45.0,,,A,input,44.99999999999999,0
+Living Room,wide,0.0,45.0,,,B,gravity,3.627243411657171e-15,1
+Living Room,wide,0.0,45.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,45.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,wide,0.0,45.0,,,D0,OK,2.858056101293222e-14,1
+Living Room,wide,0.0,45.0,,,D,OK,3.2068470955246144e-15,1
+Living Room,wide,0.0,45.0,,,E,D,3.2068470955246144e-15,1
+Living Room,small,5,0,,,A,input,5.0,0
+Living Room,small,5,0,,,B,gravity,1.1929708550723792e-15,1
+Living Room,small,5,0,,,C0,OK,4.178972214260506,0
+Living Room,small,5,0,,,C,OK,2.6603319092918745,0
+Living Room,small,5,0,,,D0,OK,3.227730711644462e-15,1
+Living Room,small,5,0,,,D,OK,5.6251692588636025e-15,1
+Living Room,small,5,0,,,E,D,5.6251692588636025e-15,1
+Living Room,small,-5,0,,,A,input,5.0,0
+Living Room,small,-5,0,,,B,gravity,0.0,1
+Living Room,small,-5,0,,,C0,平面可靠度不足,,0
+Living Room,small,-5,0,,,C,候選點不足,,0
+Living Room,small,-5,0,,,D0,OK,3.381076041904825e-15,1
+Living Room,small,-5,0,,,D,OK,1.4368983010738168e-15,1
+Living Room,small,-5,0,,,E,D,1.4368983010738168e-15,1
+Living Room,small,10,0,,,A,input,10.0,0
+Living Room,small,10,0,,,B,gravity,7.955328903716687e-16,1
+Living Room,small,10,0,,,C0,OK,5.470737404519147,0
+Living Room,small,10,0,,,C,OK,2.687898110787451,0
+Living Room,small,10,0,,,D0,OK,2.8956963944912095e-15,1
+Living Room,small,10,0,,,D,OK,1.0122933539016998e-14,1
+Living Room,small,10,0,,,E,D,1.0122933539016998e-14,1
+Living Room,small,-10,0,,,A,input,10.0,0
+Living Room,small,-10,0,,,B,gravity,3.983481082597096e-16,1
+Living Room,small,-10,0,,,C0,OK,5.297782619606631,0
+Living Room,small,-10,0,,,C,OK,2.6603319092918727,0
+Living Room,small,-10,0,,,D0,OK,3.04446549317802e-14,1
+Living Room,small,-10,0,,,D,OK,4.9865466690840484e-15,1
+Living Room,small,-10,0,,,E,D,4.9865466690840484e-15,1
+Living Room,small,0,5,,,A,input,5.0,0
+Living Room,small,0,5,,,B,gravity,9.341723328322798e-16,1
+Living Room,small,0,5,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,small,0,5,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Living Room,small,0,5,,,D0,OK,2.764338464984688e-14,1
+Living Room,small,0,5,,,D,OK,1.1950352428945378e-15,1
+Living Room,small,0,5,,,E,D,1.1950352428945378e-15,1
+Living Room,small,0,-5,,,A,input,5.0,0
+Living Room,small,0,-5,,,B,gravity,1.98936270447196e-16,1
+Living Room,small,0,-5,,,C0,平面可靠度不足,,0
+Living Room,small,0,-5,,,C,候選點不足,,0
+Living Room,small,0,-5,,,D0,OK,2.8321956805862143e-14,1
+Living Room,small,0,-5,,,D,OK,7.955268269281075e-16,1
+Living Room,small,0,-5,,,E,D,7.955268269281075e-16,1
+Living Room,small,0,10,,,A,input,10.0,0
+Living Room,small,0,10,,,B,gravity,4.973715903555347e-16,1
+Living Room,small,0,10,,,C0,OK,5.649003500369216,0
+Living Room,small,0,10,,,C,OK,2.6522128806225704,0
+Living Room,small,0,10,,,D0,OK,5.172282413235912e-15,1
+Living Room,small,0,10,,,D,OK,7.955268269281075e-16,1
+Living Room,small,0,10,,,E,D,7.955268269281075e-16,1
+Living Room,small,0,-10,,,A,input,10.0,0
+Living Room,small,0,-10,,,B,gravity,1.4916128004902015e-16,1
+Living Room,small,0,-10,,,C0,OK,6.563490525194136,0
+Living Room,small,0,-10,,,C,OK,2.698196236556047,0
+Living Room,small,0,-10,,,D0,OK,3.35552644269152e-15,1
+Living Room,small,0,-10,,,D,OK,8.889920592384517e-16,1
+Living Room,small,0,-10,,,E,D,8.889920592384517e-16,1
+Living Room,small,10,10,,,A,input,14.106044260566367,0
+Living Room,small,10,10,,,B,gravity,1.5373410343743718e-15,1
+Living Room,small,10,10,,,C0,OK,4.597247197058785,0
+Living Room,small,10,10,,,C,OK,2.6606336426870847,0
+Living Room,small,10,10,,,D0,OK,7.232908010425373e-15,1
+Living Room,small,10,10,,,D,OK,6.844553316567754e-15,1
+Living Room,small,10,10,,,E,D,6.844553316567754e-15,1
+Living Room,small,-10,-10,,,A,input,14.106044260566367,0
+Living Room,small,-10,-10,,,B,gravity,3.1996072389688843e-15,1
+Living Room,small,-10,-10,,,C0,OK,6.850993619522465,0
+Living Room,small,-10,-10,,,C,OK,2.687898110787453,0
+Living Room,small,-10,-10,,,D0,OK,6.003206398070058e-14,1
+Living Room,small,-10,-10,,,D,OK,5.7381859392251534e-15,1
+Living Room,small,-10,-10,,,E,D,5.7381859392251534e-15,1
+Classroom,small,5,0,,,A,input,5.0,0
+Classroom,small,5,0,,,B,gravity,7.951629357021183e-16,1
+Classroom,small,5,0,,,C0,OK,1.5372427381594822,1
+Classroom,small,5,0,,,C,OK,0.052401899878886014,1
+Classroom,small,5,0,,,D0,OK,5.94020343032945e-14,1
+Classroom,small,5,0,,,D,OK,2.1224394511781554e-15,1
+Classroom,small,5,0,,,E,B: over limit,7.951629357021183e-16,1
+Classroom,small,-5,0,,,A,input,5.0,0
+Classroom,small,-5,0,,,B,gravity,4.098050906164629e-16,1
+Classroom,small,-5,0,,,C0,OK,0.7428456089755346,1
+Classroom,small,-5,0,,,C,OK,0.050756420363098104,1
+Classroom,small,-5,0,,,D0,OK,2.5089084141580904e-14,1
+Classroom,small,-5,0,,,D,OK,1.993429654636496e-15,1
+Classroom,small,-5,0,,,E,B: over limit,4.098050906164629e-16,1
+Classroom,small,10,0,,,A,input,10.0,0
+Classroom,small,10,0,,,B,gravity,0.0,1
+Classroom,small,10,0,,,C0,OK,3.5579847717040405,0
+Classroom,small,10,0,,,C,OK,0.032256845280219944,1
+Classroom,small,10,0,,,D0,OK,2.6622306647427743e-14,1
+Classroom,small,10,0,,,D,OK,5.984210939041177e-16,1
+Classroom,small,10,0,,,E,B: over limit,0.0,1
+Classroom,small,-10,0,,,A,input,10.0,0
+Classroom,small,-10,0,,,B,gravity,4.098521702984628e-16,1
+Classroom,small,-10,0,,,C0,OK,1.7350332132676753,1
+Classroom,small,-10,0,,,C,OK,0.03218946451701511,1
+Classroom,small,-10,0,,,D0,OK,2.3712571732000292e-14,1
+Classroom,small,-10,0,,,D,OK,3.1809429090733194e-15,1
+Classroom,small,-10,0,,,E,B: over limit,4.098521702984628e-16,1
+Classroom,small,0,5,,,A,input,5.0,0
+Classroom,small,0,5,,,B,gravity,9.379945803662049e-16,1
+Classroom,small,0,5,,,C0,OK,1.3510552085732423,1
+Classroom,small,0,5,,,C,OK,0.05800747645417196,1
+Classroom,small,0,5,,,D0,OK,5.370684323304238e-14,1
+Classroom,small,0,5,,,D,OK,6.389195577907078e-15,1
+Classroom,small,0,5,,,E,B: over limit,9.379945803662049e-16,1
+Classroom,small,0,-5,,,A,input,5.0,0
+Classroom,small,0,-5,,,B,gravity,1.9917254048242303e-16,1
+Classroom,small,0,-5,,,C0,OK,3.1250721188164845,0
+Classroom,small,0,-5,,,C,OK,0.14459419803269286,1
+Classroom,small,0,-5,,,D0,OK,3.4608840221396796e-14,1
+Classroom,small,0,-5,,,D,OK,3.18210730771243e-15,1
+Classroom,small,0,-5,,,E,B: over limit,1.9917254048242303e-16,1
+Classroom,small,0,10,,,A,input,10.0,0
+Classroom,small,0,10,,,B,gravity,6.366942590762144e-16,1
+Classroom,small,0,10,,,C0,OK,1.6947021690093942,1
+Classroom,small,0,10,,,C,OK,0.04267593060765501,1
+Classroom,small,0,10,,,D0,OK,3.27029476842638e-14,1
+Classroom,small,0,10,,,D,OK,6.438291382723699e-15,1
+Classroom,small,0,10,,,E,B: over limit,6.366942590762144e-16,1
+Classroom,small,0,-10,,,A,input,10.0,0
+Classroom,small,0,-10,,,B,gravity,8.95587286847482e-16,1
+Classroom,small,0,-10,,,C0,OK,1.3522886028289924,1
+Classroom,small,0,-10,,,C,OK,0.12436150967896627,1
+Classroom,small,0,-10,,,D0,OK,0.0,1
+Classroom,small,0,-10,,,D,OK,5.0298806189079754e-15,1
+Classroom,small,0,-10,,,E,B: over limit,8.95587286847482e-16,1
+Classroom,small,10,10,,,A,input,14.106044260566367,0
+Classroom,small,10,10,,,B,gravity,4.2461559629583675e-15,1
+Classroom,small,10,10,,,C0,OK,0.893575657576323,1
+Classroom,small,10,10,,,C,OK,0.03225684528021439,1
+Classroom,small,10,10,,,D0,OK,6.6829796972979925e-15,1
+Classroom,small,10,10,,,D,OK,7.975112286907686e-15,1
+Classroom,small,10,10,,,E,B: over limit,4.2461559629583675e-15,1
+Classroom,small,-10,-10,,,A,input,14.106044260566367,0
+Classroom,small,-10,-10,,,B,gravity,1.760283286512185e-15,1
+Classroom,small,-10,-10,,,C0,OK,1.3297756065939408,1
+Classroom,small,-10,-10,,,C,OK,0.02487023148074142,1
+Classroom,small,-10,-10,,,D0,OK,2.461721585901019e-14,1
+Classroom,small,-10,-10,,,D,OK,1.6392203624658516e-15,1
+Classroom,small,-10,-10,,,E,B: over limit,1.760283286512185e-15,1
+Classroom,wide,5.0,0.0,,,A,input,5.0,0
+Classroom,wide,5.0,0.0,,,B,gravity,7.951629357021183e-16,1
+Classroom,wide,5.0,0.0,,,C0,OK,1.5372427381594822,1
+Classroom,wide,5.0,0.0,,,C,OK,0.052401899878886014,1
+Classroom,wide,5.0,0.0,,,D0,OK,5.94020343032945e-14,1
+Classroom,wide,5.0,0.0,,,D,OK,2.1224394511781554e-15,1
+Classroom,wide,5.0,0.0,,,E,B: over limit,7.951629357021183e-16,1
+Classroom,wide,10.0,0.0,,,A,input,10.0,0
+Classroom,wide,10.0,0.0,,,B,gravity,0.0,1
+Classroom,wide,10.0,0.0,,,C0,OK,3.5579847717040405,0
+Classroom,wide,10.0,0.0,,,C,OK,0.032256845280219944,1
+Classroom,wide,10.0,0.0,,,D0,OK,2.6622306647427743e-14,1
+Classroom,wide,10.0,0.0,,,D,OK,5.984210939041177e-16,1
+Classroom,wide,10.0,0.0,,,E,B: over limit,0.0,1
+Classroom,wide,15.0,0.0,,,A,input,14.999999999999998,0
+Classroom,wide,15.0,0.0,,,B,gravity,2.385545424688461e-15,1
+Classroom,wide,15.0,0.0,,,C0,OK,0.829158787236217,1
+Classroom,wide,15.0,0.0,,,C,OK,0.018521247699651727,1
+Classroom,wide,15.0,0.0,,,D0,OK,3.2298685475317876e-15,1
+Classroom,wide,15.0,0.0,,,D,OK,1.6399735076296255e-15,1
+Classroom,wide,15.0,0.0,,,E,B: over limit,2.385545424688461e-15,1
+Classroom,wide,20.0,0.0,,,A,input,20.0,0
+Classroom,wide,20.0,0.0,,,B,gravity,1.9904171788324202e-15,1
+Classroom,wide,20.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,20.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,20.0,0.0,,,D0,OK,3.427637976614393e-14,1
+Classroom,wide,20.0,0.0,,,D,OK,6.3742962387555484e-15,1
+Classroom,wide,20.0,0.0,,,E,B: over limit,1.9904171788324202e-15,1
+Classroom,wide,25.0,0.0,,,A,input,25.0,0
+Classroom,wide,25.0,0.0,,,B,gravity,1.5934287600250623e-15,1
+Classroom,wide,25.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,25.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,25.0,0.0,,,D0,OK,1.3638225480021616e-14,1
+Classroom,wide,25.0,0.0,,,D,OK,8.013420232451462e-15,1
+Classroom,wide,25.0,0.0,,,E,B: over limit,1.5934287600250623e-15,1
+Classroom,wide,30.0,0.0,,,A,input,29.999999999999996,0
+Classroom,wide,30.0,0.0,,,B,gravity,2.7831586673584108e-15,1
+Classroom,wide,30.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,30.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,30.0,0.0,,,D0,OK,1.9268338924607183e-14,1
+Classroom,wide,30.0,0.0,,,D,OK,3.2788173623877017e-15,1
+Classroom,wide,30.0,0.0,,,E,B: over limit,2.7831586673584108e-15,1
+Classroom,wide,35.0,0.0,,,A,input,35.0,0
+Classroom,wide,35.0,0.0,,,B,gravity,5.9638635617211525e-15,1
+Classroom,wide,35.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,35.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,35.0,0.0,,,D0,OK,7.95697555829337e-15,1
+Classroom,wide,35.0,0.0,,,D,OK,1.1135934111063834e-14,1
+Classroom,wide,35.0,0.0,,,E,B: over limit,5.9638635617211525e-15,1
+Classroom,wide,40.0,0.0,,,A,input,40.0,0
+Classroom,wide,40.0,0.0,,,B,gravity,2.7831586673584108e-15,1
+Classroom,wide,40.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,40.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,40.0,0.0,,,D0,OK,3.345508159098034e-14,1
+Classroom,wide,40.0,0.0,,,D,OK,1.2738611781909577e-14,1
+Classroom,wide,40.0,0.0,,,E,B: over limit,2.7831586673584108e-15,1
+Classroom,wide,45.0,0.0,,,A,input,44.99999999999999,0
+Classroom,wide,45.0,0.0,,,B,gravity,3.5783181370326915e-15,1
+Classroom,wide,45.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,45.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,45.0,0.0,,,D0,OK,3.3431893559958956e-14,1
+Classroom,wide,45.0,0.0,,,D,OK,4.78762668441118e-15,1
+Classroom,wide,45.0,0.0,,,E,B: over limit,3.5783181370326915e-15,1
+Classroom,wide,0.0,5.0,,,A,input,5.0,0
+Classroom,wide,0.0,5.0,,,B,gravity,9.379945803662049e-16,1
+Classroom,wide,0.0,5.0,,,C0,OK,1.3510552085732423,1
+Classroom,wide,0.0,5.0,,,C,OK,0.05800747645417196,1
+Classroom,wide,0.0,5.0,,,D0,OK,5.370684323304238e-14,1
+Classroom,wide,0.0,5.0,,,D,OK,6.389195577907078e-15,1
+Classroom,wide,0.0,5.0,,,E,B: over limit,9.379945803662049e-16,1
+Classroom,wide,0.0,10.0,,,A,input,10.0,0
+Classroom,wide,0.0,10.0,,,B,gravity,6.366942590762144e-16,1
+Classroom,wide,0.0,10.0,,,C0,OK,1.6947021690093942,1
+Classroom,wide,0.0,10.0,,,C,OK,0.04267593060765501,1
+Classroom,wide,0.0,10.0,,,D0,OK,3.27029476842638e-14,1
+Classroom,wide,0.0,10.0,,,D,OK,6.438291382723699e-15,1
+Classroom,wide,0.0,10.0,,,E,B: over limit,6.366942590762144e-16,1
+Classroom,wide,0.0,15.0,,,A,input,14.999999999999998,0
+Classroom,wide,0.0,15.0,,,B,gravity,1.791174573694964e-15,1
+Classroom,wide,0.0,15.0,,,C0,OK,4.462616321948354,0
+Classroom,wide,0.0,15.0,,,C,OK,0.04221265541235753,1
+Classroom,wide,0.0,15.0,,,D0,OK,5.6550045479102485e-14,1
+Classroom,wide,0.0,15.0,,,D,OK,1.8812477251069876e-15,1
+Classroom,wide,0.0,15.0,,,E,B: over limit,1.791174573694964e-15,1
+Classroom,wide,0.0,20.0,,,A,input,20.0,0
+Classroom,wide,0.0,20.0,,,B,gravity,4.979313512060575e-16,1
+Classroom,wide,0.0,20.0,,,C0,OK,2.8674568356285746,0
+Classroom,wide,0.0,20.0,,,C,OK,0.025683079749913136,1
+Classroom,wide,0.0,20.0,,,D0,OK,2.2835375170478244e-14,1
+Classroom,wide,0.0,20.0,,,D,OK,3.239412533075035e-15,1
+Classroom,wide,0.0,20.0,,,E,B: over limit,4.979313512060575e-16,1
+Classroom,wide,0.0,25.0,,,A,input,25.0,0
+Classroom,wide,0.0,25.0,,,B,gravity,2.716017428431436e-15,1
+Classroom,wide,0.0,25.0,,,C0,平面可靠度不足,,0
+Classroom,wide,0.0,25.0,,,C,候選點不足,,0
+Classroom,wide,0.0,25.0,,,D0,OK,3.577188640133534e-14,1
+Classroom,wide,0.0,25.0,,,D,OK,3.188310251820909e-15,1
+Classroom,wide,0.0,25.0,,,E,B: over limit,2.716017428431436e-15,1
+Classroom,wide,0.0,30.0,,,A,input,29.999999999999996,0
+Classroom,wide,0.0,30.0,,,B,gravity,3.1846529454773934e-15,1
+Classroom,wide,0.0,30.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,30.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,30.0,,,D0,OK,2.2042701074913008e-14,1
+Classroom,wide,0.0,30.0,,,D,OK,2.26267690269695e-15,1
+Classroom,wide,0.0,30.0,,,E,B: over limit,3.1846529454773934e-15,1
+Classroom,wide,0.0,35.0,,,A,input,35.0,0
+Classroom,wide,0.0,35.0,,,B,gravity,2.686761860542446e-15,1
+Classroom,wide,0.0,35.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,35.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,35.0,,,D0,OK,2.686830513457823e-14,1
+Classroom,wide,0.0,35.0,,,D,OK,2.1224394511781554e-15,1
+Classroom,wide,0.0,35.0,,,E,B: over limit,2.686761860542446e-15,1
+Classroom,wide,0.0,40.0,,,A,input,40.0,0
+Classroom,wide,0.0,40.0,,,B,gravity,7.672587650507222e-15,1
+Classroom,wide,0.0,40.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,40.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,40.0,,,D0,OK,2.4242154933852205e-14,1
+Classroom,wide,0.0,40.0,,,D,OK,7.879154475076122e-15,1
+Classroom,wide,0.0,40.0,,,E,B: over limit,7.672587650507222e-15,1
+Classroom,wide,0.0,45.0,,,A,input,44.99999999999999,0
+Classroom,wide,0.0,45.0,,,B,gravity,4.57782105721823e-15,1
+Classroom,wide,0.0,45.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,45.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,45.0,,,D0,OK,4.938838970400936e-14,1
+Classroom,wide,0.0,45.0,,,D,OK,0.0,1
+Classroom,wide,0.0,45.0,,,E,B: over limit,4.57782105721823e-15,1
+Classroom,gravity,,,1.0,+X,B,gravity,0.9999999999999997,1
+Classroom,gravity,,,1.0,+X,C0,OK,0.0,1
+Classroom,gravity,,,1.0,+X,C,OK,0.0,1
+Classroom,gravity,,,1.0,+X,D0,OK,3.6783064572713733,0
+Classroom,gravity,,,1.0,+X,D,OK,0.15064573445650892,1
+Classroom,gravity,,,1.0,+X,E,B: over limit,0.9999999999999997,1
+Classroom,gravity,,,1.0,-X,B,gravity,0.9999999999999998,1
+Classroom,gravity,,,1.0,-X,C0,OK,0.0,1
+Classroom,gravity,,,1.0,-X,C,OK,0.0,1
+Classroom,gravity,,,1.0,-X,D0,OK,2.015207435096607,0
+Classroom,gravity,,,1.0,-X,D,OK,0.020672415671440132,1
+Classroom,gravity,,,1.0,-X,E,B: over limit,0.9999999999999998,1
+Classroom,gravity,,,1.0,+Y,B,gravity,0.9999999999999994,1
+Classroom,gravity,,,1.0,+Y,C0,OK,0.0,1
+Classroom,gravity,,,1.0,+Y,C,OK,0.0,1
+Classroom,gravity,,,1.0,+Y,D0,OK,1.0870330811268976,1
+Classroom,gravity,,,1.0,+Y,D,OK,0.092316020202367,1
+Classroom,gravity,,,1.0,+Y,E,B: over limit,0.9999999999999994,1
+Classroom,gravity,,,1.0,-Y,B,gravity,0.9999999999999998,1
+Classroom,gravity,,,1.0,-Y,C0,OK,0.0,1
+Classroom,gravity,,,1.0,-Y,C,OK,0.0,1
+Classroom,gravity,,,1.0,-Y,D0,OK,2.0745934672613573,0
+Classroom,gravity,,,1.0,-Y,D,OK,0.12523236834085202,1
+Classroom,gravity,,,1.0,-Y,E,B: over limit,0.9999999999999998,1
+Classroom,gravity,,,3.0,+X,B,gravity,2.999999999999999,0
+Classroom,gravity,,,3.0,+X,C0,OK,0.0,1
+Classroom,gravity,,,3.0,+X,C,OK,0.0,1
+Classroom,gravity,,,3.0,+X,D0,OK,1.217045968235377,1
+Classroom,gravity,,,3.0,+X,D,OK,0.0698501881423194,1
+Classroom,gravity,,,3.0,+X,E,B: over limit,2.999999999999999,0
+Classroom,gravity,,,3.0,-X,B,gravity,3.0,0
+Classroom,gravity,,,3.0,-X,C0,OK,0.0,1
+Classroom,gravity,,,3.0,-X,C,OK,0.0,1
+Classroom,gravity,,,3.0,-X,D0,OK,1.9082439077491151,1
+Classroom,gravity,,,3.0,-X,D,OK,0.11085142583224677,1
+Classroom,gravity,,,3.0,-X,E,B: over limit,3.0,0
+Classroom,gravity,,,3.0,+Y,B,gravity,3.0,0
+Classroom,gravity,,,3.0,+Y,C0,OK,0.0,1
+Classroom,gravity,,,3.0,+Y,C,OK,0.0,1
+Classroom,gravity,,,3.0,+Y,D0,OK,1.5218548114966068,1
+Classroom,gravity,,,3.0,+Y,D,OK,0.07030201887874178,1
+Classroom,gravity,,,3.0,+Y,E,B: over limit,3.0,0
+Classroom,gravity,,,3.0,-Y,B,gravity,3.0,0
+Classroom,gravity,,,3.0,-Y,C0,OK,0.0,1
+Classroom,gravity,,,3.0,-Y,C,OK,0.0,1
+Classroom,gravity,,,3.0,-Y,D0,OK,1.081827653834464,1
+Classroom,gravity,,,3.0,-Y,D,OK,0.023392947262046732,1
+Classroom,gravity,,,3.0,-Y,E,D,6.014761080968315,0
+Classroom,gravity,,,5.0,+X,B,gravity,4.999999999999998,0
+Classroom,gravity,,,5.0,+X,C0,OK,0.0,1
+Classroom,gravity,,,5.0,+X,C,OK,0.0,1
+Classroom,gravity,,,5.0,+X,D0,OK,1.9314307364060586,1
+Classroom,gravity,,,5.0,+X,D,OK,0.12439904794853461,1
+Classroom,gravity,,,5.0,+X,E,B: over limit,4.999999999999998,0
+Classroom,gravity,,,5.0,-X,B,gravity,4.999999999999999,0
+Classroom,gravity,,,5.0,-X,C0,OK,0.0,1
+Classroom,gravity,,,5.0,-X,C,OK,0.0,1
+Classroom,gravity,,,5.0,-X,D0,OK,3.0034346065361746,0
+Classroom,gravity,,,5.0,-X,D,OK,0.04955023214867943,1
+Classroom,gravity,,,5.0,-X,E,B: over limit,4.999999999999999,0
+Classroom,gravity,,,5.0,+Y,B,gravity,5.0,0
+Classroom,gravity,,,5.0,+Y,C0,OK,0.0,1
+Classroom,gravity,,,5.0,+Y,C,OK,0.0,1
+Classroom,gravity,,,5.0,+Y,D0,OK,3.9585127762484262,0
+Classroom,gravity,,,5.0,+Y,D,OK,0.037194343806240315,1
+Classroom,gravity,,,5.0,+Y,E,B: over limit,5.0,0
+Classroom,gravity,,,5.0,-Y,B,gravity,5.0,0
+Classroom,gravity,,,5.0,-Y,C0,OK,0.0,1
+Classroom,gravity,,,5.0,-Y,C,OK,0.0,1
+Classroom,gravity,,,5.0,-Y,D0,OK,2.2973642293839323,0
+Classroom,gravity,,,5.0,-Y,D,OK,0.10314535227809875,1
+Classroom,gravity,,,5.0,-Y,E,D,6.093986096407949,0
+Classroom,gravity,,,10.0,+X,B,gravity,9.999999999999998,0
+Classroom,gravity,,,10.0,+X,C0,OK,0.0,1
+Classroom,gravity,,,10.0,+X,C,OK,0.0,1
+Classroom,gravity,,,10.0,+X,D0,OK,2.351856925405496,0
+Classroom,gravity,,,10.0,+X,D,OK,0.0888684384349121,1
+Classroom,gravity,,,10.0,+X,E,B: over limit,9.999999999999998,0
+Classroom,gravity,,,10.0,-X,B,gravity,10.0,0
+Classroom,gravity,,,10.0,-X,C0,OK,0.0,1
+Classroom,gravity,,,10.0,-X,C,OK,0.0,1
+Classroom,gravity,,,10.0,-X,D0,OK,2.380251985171889,0
+Classroom,gravity,,,10.0,-X,D,OK,0.01607214459241578,1
+Classroom,gravity,,,10.0,-X,E,B: over limit,10.0,0
+Classroom,gravity,,,10.0,+Y,B,gravity,9.999999999999996,0
+Classroom,gravity,,,10.0,+Y,C0,OK,0.0,1
+Classroom,gravity,,,10.0,+Y,C,OK,0.0,1
+Classroom,gravity,,,10.0,+Y,D0,OK,2.66092973147278,0
+Classroom,gravity,,,10.0,+Y,D,OK,0.08854801970221966,1
+Classroom,gravity,,,10.0,+Y,E,B: over limit,9.999999999999996,0
+Classroom,gravity,,,10.0,-Y,B,gravity,9.999999999999998,0
+Classroom,gravity,,,10.0,-Y,C0,OK,0.0,1
+Classroom,gravity,,,10.0,-Y,C,OK,0.0,1
+Classroom,gravity,,,10.0,-Y,D0,OK,1.0934582412537308,1
+Classroom,gravity,,,10.0,-Y,D,OK,0.02197286631487323,1
+Classroom,gravity,,,10.0,-Y,E,D,6.007849648039801,0

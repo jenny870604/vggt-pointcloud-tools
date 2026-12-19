@@ -10,7 +10,7 @@ from PIL import Image, ImageTk
 from plyfile import PlyData, PlyElement
 
 ROOT = Path(__file__).resolve().parent
-METHODS = dict(A="VGGT", B="GeoCalib", C="RANSAC + SVD", D="GeoCalib + RANSAC", E="自動選擇 B / D")
+METHODS = dict(A="VGGT", B="GeoCalib", C0="RANSAC", C="RANSAC + SVD", D0="GeoCalib + RANSAC", D="GeoCalib + RANSAC + SVD", E="自動選擇 B / D")
 
 def read(path):
     v = PlyData.read(str(path))['vertex'].data

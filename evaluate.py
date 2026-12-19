@@ -28,7 +28,7 @@ def stability(argv):
     table(out/'details.csv',rows)
     summary=[]
     fig,(ax,bx)=plt.subplots(2,1,figsize=(10,7),layout='constrained')
-    for k,color,marker in zip('ABCDE',['#526477','#09847d','#ec8023','#7149a2','#be3156'],'os^Dx'):
+    for k,color,marker in zip(base,['#526477','#09847d','#996012','#ec8023','#3580ce','#7149a2','#be3156'],'osv^+Dx'):
         group=[r for r in rows if r['method']==k]
         errs=np.array([r['error_deg'] for r in group],dtype=float)
         valid=errs[np.isfinite(errs)]
@@ -79,7 +79,7 @@ def gravity(argv):
             noisy=np.cos(rad)*up+np.sin(rad)*direction
             assert abs(angle(up,noisy)-degree)<1e-7
             res=methods(s,noisy,eye,a)
-            for k in 'BDE':
+            for k in ('B','C0','C','D0','D','E'):
                 R,_,msg,delta=res[k]
                 ref=base[k][0]
                 err=None if ref is None or R is None else angle(ref[2],R[2])
@@ -91,7 +91,7 @@ def gravity(argv):
     table(out/'gravity_details.csv',rows)
     stats=[]
     fig,axes=plt.subplots(1,2,figsize=(11,4.5),layout='constrained')
-    for k,color,marker in zip('BDE',['#17786d','#6548a0','#bd3b43'],'osx'):
+    for k,color,marker in zip(('B','C0','C','D0','D','E'),['#17786d','#996012','#ec8023','#3580ce','#6548a0','#bd3b43'],'ov^+sx'):
         values=[];rates=[]
         for degree in levels+[None]:
             g=[r for r in rows if r['method']==k and (degree is None or r['bias_deg']==degree)]
