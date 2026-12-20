@@ -1,71 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438"><rect width="960" height="438" rx="14" fill="#f6f8fa"/><g font-family="Arial,sans-serif" fill="#16304a">
-<text x="26" y="38" font-size="25">Directional stability across four scenes</text>
-<text x="105" y="78" font-size="19">Small rotations</text>
-<text x="30" y="113" font-size="17">A</text>
-<rect x="105" y="98" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="105" y="98" width="0.0" height="17" rx="4" fill="#416999"/>
-<text x="290" y="113" font-size="17">0/40</text>
-<text x="30" y="155" font-size="17">B</text>
-<rect x="105" y="140" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="105" y="140" width="175.0" height="17" rx="4" fill="#416999"/>
-<text x="290" y="155" font-size="17">40/40</text>
-<text x="30" y="197" font-size="17">C0</text>
-<rect x="105" y="182" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="105" y="182" width="65.625" height="17" rx="4" fill="#416999"/>
-<text x="290" y="197" font-size="17">15/40</text>
-<text x="30" y="239" font-size="17">C</text>
-<rect x="105" y="224" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="105" y="224" width="87.500" height="17" rx="4" fill="#416999"/>
-<text x="290" y="239" font-size="17">20/40</text>
-<text x="30" y="281" font-size="17">D0</text>
-<rect x="105" y="266" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="105" y="266" width="175.0" height="17" rx="4" fill="#416999"/>
-<text x="290" y="281" font-size="17">40/40</text>
-<text x="30" y="323" font-size="17">D</text>
-<rect x="105" y="308" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="105" y="308" width="175.0" height="17" rx="4" fill="#087f72"/>
-<text x="290" y="323" font-size="17">40/40</text>
-<text x="30" y="365" font-size="17">E</text>
-<rect x="105" y="350" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="105" y="350" width="175.0" height="17" rx="4" fill="#416999"/>
-<text x="290" y="365" font-size="17">40/40</text>
-<text x="387" y="78" font-size="19">Wide rotations</text>
-<rect x="387" y="98" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="387" y="98" width="0.0" height="17" rx="4" fill="#416999"/>
-<text x="572" y="113" font-size="17">0/72</text>
-<rect x="387" y="140" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="387" y="140" width="175.0" height="17" rx="4" fill="#416999"/>
-<text x="572" y="155" font-size="17">72/72</text>
-<rect x="387" y="182" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="387" y="182" width="21.875" height="17" rx="4" fill="#416999"/>
-<text x="572" y="197" font-size="17">9/72</text>
-<rect x="387" y="224" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="387" y="224" width="34.028" height="17" rx="4" fill="#416999"/>
-<text x="572" y="239" font-size="17">14/72</text>
-<rect x="387" y="266" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="387" y="266" width="175.0" height="17" rx="4" fill="#416999"/>
-<text x="572" y="281" font-size="17">72/72</text>
-<rect x="387" y="308" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="387" y="308" width="175.0" height="17" rx="4" fill="#087f72"/>
-<text x="572" y="323" font-size="17">72/72</text>
-<rect x="387" y="350" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="387" y="350" width="175.0" height="17" rx="4" fill="#416999"/>
-<text x="572" y="365" font-size="17">72/72</text>
-<text x="669" y="78" font-size="19">Gravity offsets</text>
-<text x="669" y="113" font-size="15">Untested</text>
-<rect x="669" y="140" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="669" y="140" width="43.75" height="17" rx="4" fill="#416999"/>
-<text x="854" y="155" font-size="17">16/64</text>
-<text x="669" y="197" font-size="15">Fixed control · 64/64</text>
-<text x="669" y="239" font-size="15">Fixed control · 64/64</text>
-<rect x="669" y="266" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="669" y="266" width="49.219" height="17" rx="4" fill="#416999"/>
-<text x="854" y="281" font-size="17">18/64</text>
-<rect x="669" y="308" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="669" y="308" width="90.234" height="17" rx="4" fill="#087f72"/>
-<text x="854" y="323" font-size="17">33/64</text>
-<rect x="669" y="350" width="175" height="17" rx="4" fill="#dfe7ef"/>
-<rect x="669" y="350" width="60.156" height="17" rx="4" fill="#416999"/>
-<text x="854" y="365" font-size="17">22/64</text>
-<text x="26" y="413" font-size="16">Passes / trials   ·   Drift ≤ 2° from each method’s baseline   ·   Missing fits count as failures</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 484" width="960" height="484" font-family="Arial, sans-serif"><title>Alignment stability across five scenes</title><rect width="960" height="484" rx="16" fill="#f6f9fc"/>
+<text x="26" y="41" text-anchor="start" font-size="27" font-weight="700" fill="#173451">Alignment stability</text>
+<text x="26" y="68" text-anchor="start" font-size="16" font-weight="500" fill="#173451">5 scenes   /   Passes within 2° of each method’s baseline   /   Failed fits count as misses</text>
+<text x="190" y="108" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">Small · joint</text>
+<text x="402" y="108" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">Wide · joint</text>
+<text x="614" y="108" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">Gravity only</text>
+<text x="826" y="108" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">Cloud only</text>
+<text x="46" y="147" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">A</text>
+<rect x="89" y="122" width="202" height="37" rx="6" fill="#edf2f7"/>
+<text x="190" y="147" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">0/50</text>
+<rect x="301" y="122" width="202" height="37" rx="6" fill="#edf2f7"/>
+<text x="402" y="147" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">0/90</text>
+<rect x="513" y="122" width="202" height="37" rx="6" fill="#e3eaf2"/>
+<text x="614" y="147" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">—</text>
+<rect x="725" y="122" width="202" height="37" rx="6" fill="#edf2f7"/>
+<text x="826" y="147" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">20/220</text>
+<text x="46" y="189" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">B</text>
+<rect x="89" y="164" width="202" height="37" rx="6" fill="#08625f"/>
+<text x="190" y="189" text-anchor="middle" font-size="17" font-weight="600" fill="white">50/50</text>
+<rect x="301" y="164" width="202" height="37" rx="6" fill="#08625f"/>
+<text x="402" y="189" text-anchor="middle" font-size="17" font-weight="600" fill="white">90/90</text>
+<rect x="513" y="164" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="614" y="189" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">20/80</text>
+<rect x="725" y="164" width="202" height="37" rx="6" fill="#edf2f7"/>
+<text x="826" y="189" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">20/220</text>
+<text x="46" y="231" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">C0</text>
+<rect x="89" y="206" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="190" y="231" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">18/50</text>
+<rect x="301" y="206" width="202" height="37" rx="6" fill="#edf2f7"/>
+<text x="402" y="231" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">9/90</text>
+<rect x="513" y="206" width="202" height="37" rx="6" fill="#fae9c7"/>
+<text x="614" y="231" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">80/80 *</text>
+<rect x="725" y="206" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="826" y="231" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">45/220</text>
+<text x="46" y="273" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">C</text>
+<rect x="89" y="248" width="202" height="37" rx="6" fill="#94d8cd"/>
+<text x="190" y="273" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">27/50</text>
+<rect x="301" y="248" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="402" y="273" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">17/90</text>
+<rect x="513" y="248" width="202" height="37" rx="6" fill="#fae9c7"/>
+<text x="614" y="273" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">80/80 *</text>
+<rect x="725" y="248" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="826" y="273" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">71/220</text>
+<text x="46" y="315" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">D0</text>
+<rect x="89" y="290" width="202" height="37" rx="6" fill="#08625f"/>
+<text x="190" y="315" text-anchor="middle" font-size="17" font-weight="600" fill="white">50/50</text>
+<rect x="301" y="290" width="202" height="37" rx="6" fill="#08625f"/>
+<text x="402" y="315" text-anchor="middle" font-size="17" font-weight="600" fill="white">90/90</text>
+<rect x="513" y="290" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="614" y="315" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">22/80</text>
+<rect x="725" y="290" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="826" y="315" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">35/220</text>
+<text x="46" y="357" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">D</text>
+<rect x="89" y="332" width="202" height="37" rx="6" fill="#08625f"/>
+<text x="190" y="357" text-anchor="middle" font-size="17" font-weight="600" fill="white">50/50</text>
+<rect x="301" y="332" width="202" height="37" rx="6" fill="#08625f"/>
+<text x="402" y="357" text-anchor="middle" font-size="17" font-weight="600" fill="white">90/90</text>
+<rect x="513" y="332" width="202" height="37" rx="6" fill="#94d8cd"/>
+<text x="614" y="357" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">44/80</text>
+<rect x="725" y="332" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="826" y="357" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">71/220</text>
+<text x="46" y="399" text-anchor="middle" font-size="18" font-weight="700" fill="#173451">E</text>
+<rect x="89" y="374" width="202" height="37" rx="6" fill="#08625f"/>
+<text x="190" y="399" text-anchor="middle" font-size="17" font-weight="600" fill="white">50/50</text>
+<rect x="301" y="374" width="202" height="37" rx="6" fill="#08625f"/>
+<text x="402" y="399" text-anchor="middle" font-size="17" font-weight="600" fill="white">90/90</text>
+<rect x="513" y="374" width="202" height="37" rx="6" fill="#d3ebe9"/>
+<text x="614" y="399" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">26/80</text>
+<rect x="725" y="374" width="202" height="37" rx="6" fill="#edf2f7"/>
+<text x="826" y="399" text-anchor="middle" font-size="17" font-weight="600" fill="#173451">26/220</text>
+<text x="26" y="441" text-anchor="start" font-size="15" font-weight="500" fill="#173451">* Fixed controls only for gravity perturbations.   —  Not tested.   Darker teal indicates a higher pass rate.</text>
+<text x="26" y="465" text-anchor="start" font-size="15" font-weight="500" fill="#173451">Gravity only: 4 angles × 4 directions per scene.    Cloud only: 11 angles × 4 directions per scene.</text>
+</svg>

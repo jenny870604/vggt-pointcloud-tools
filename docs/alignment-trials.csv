@@ -1167,3 +1167,603 @@ Classroom,gravity,,,10.0,-Y,C,OK,0.0,1
 Classroom,gravity,,,10.0,-Y,D0,平面可靠度不足,,0
 Classroom,gravity,,,10.0,-Y,D,候選點不足,,0
 Classroom,gravity,,,10.0,-Y,E,B: D failed,11.108767915300554,0
+Stairs,wide,5.0,0.0,,,A,input,5.0,0
+Stairs,wide,5.0,0.0,,,B,gravity,1.6026532265322784e-15,1
+Stairs,wide,5.0,0.0,,,C0,OK,3.4145535076551545,0
+Stairs,wide,5.0,0.0,,,C,OK,1.0789521684983785,1
+Stairs,wide,5.0,0.0,,,D0,OK,8.006482805618652e-15,1
+Stairs,wide,5.0,0.0,,,D,OK,1.5912476729599008e-15,1
+Stairs,wide,5.0,0.0,,,E,B: over limit,1.6026532265322784e-15,1
+Stairs,wide,10.0,0.0,,,A,input,10.0,0
+Stairs,wide,10.0,0.0,,,B,gravity,3.2053064530645576e-15,1
+Stairs,wide,10.0,0.0,,,C0,OK,2.114152497655395,0
+Stairs,wide,10.0,0.0,,,C,OK,1.4938669543354424,1
+Stairs,wide,10.0,0.0,,,D0,OK,1.6893480804902035e-14,1
+Stairs,wide,10.0,0.0,,,D,OK,5.746303976299472e-15,1
+Stairs,wide,10.0,0.0,,,E,B: over limit,3.2053064530645576e-15,1
+Stairs,wide,15.0,0.0,,,A,input,14.999999999999998,0
+Stairs,wide,15.0,0.0,,,B,gravity,1.6026532265322788e-15,1
+Stairs,wide,15.0,0.0,,,C0,OK,18.267057198694094,0
+Stairs,wide,15.0,0.0,,,C,OK,20.44737804250654,0
+Stairs,wide,15.0,0.0,,,D0,OK,1.4956482299563724e-14,1
+Stairs,wide,15.0,0.0,,,D,OK,0.014799678249832283,1
+Stairs,wide,15.0,0.0,,,E,B: over limit,1.6026532265322788e-15,1
+Stairs,wide,20.0,0.0,,,A,input,20.0,0
+Stairs,wide,20.0,0.0,,,B,gravity,3.3322382393093935e-15,1
+Stairs,wide,20.0,0.0,,,C0,OK,8.793157604183824,0
+Stairs,wide,20.0,0.0,,,C,平面可靠度不足,,0
+Stairs,wide,20.0,0.0,,,D0,OK,1.6179899704884259e-15,1
+Stairs,wide,20.0,0.0,,,D,OK,0.014799678249834722,1
+Stairs,wide,20.0,0.0,,,E,B: over limit,3.3322382393093935e-15,1
+Stairs,wide,25.0,0.0,,,A,input,25.0,0
+Stairs,wide,25.0,0.0,,,B,gravity,1.777984118476904e-15,1
+Stairs,wide,25.0,0.0,,,C0,OK,16.889955794677313,0
+Stairs,wide,25.0,0.0,,,C,OK,19.025717816490378,0
+Stairs,wide,25.0,0.0,,,D0,OK,2.0272137981039193e-15,1
+Stairs,wide,25.0,0.0,,,D,OK,0.014799678249825489,1
+Stairs,wide,25.0,0.0,,,E,B: over limit,1.777984118476904e-15,1
+Stairs,wide,30.0,0.0,,,A,input,29.999999999999996,0
+Stairs,wide,30.0,0.0,,,B,gravity,3.2053064530645576e-15,1
+Stairs,wide,30.0,0.0,,,C0,OK,21.926107129516577,0
+Stairs,wide,30.0,0.0,,,C,OK,24.132687867211647,0
+Stairs,wide,30.0,0.0,,,D0,OK,2.137489852530326e-14,1
+Stairs,wide,30.0,0.0,,,D,OK,0.014799678249831449,1
+Stairs,wide,30.0,0.0,,,E,B: over limit,3.2053064530645576e-15,1
+Stairs,wide,35.0,0.0,,,A,input,35.0,0
+Stairs,wide,35.0,0.0,,,B,gravity,8.196101812329258e-16,1
+Stairs,wide,35.0,0.0,,,C0,OK,29.30730839458644,0
+Stairs,wide,35.0,0.0,,,C,平面可靠度不足,,0
+Stairs,wide,35.0,0.0,,,D0,OK,2.950127883888529e-15,1
+Stairs,wide,35.0,0.0,,,D,OK,0.014799678249831685,1
+Stairs,wide,35.0,0.0,,,E,B: over limit,8.196101812329258e-16,1
+Stairs,wide,40.0,0.0,,,A,input,40.0,0
+Stairs,wide,40.0,0.0,,,B,gravity,3.284461741436511e-15,1
+Stairs,wide,40.0,0.0,,,C0,OK,69.80846159754228,0
+Stairs,wide,40.0,0.0,,,C,OK,76.3486899928322,0
+Stairs,wide,40.0,0.0,,,D0,OK,1.7802329574328624e-14,1
+Stairs,wide,40.0,0.0,,,D,OK,0.01479967824982424,1
+Stairs,wide,40.0,0.0,,,E,B: over limit,3.284461741436511e-15,1
+Stairs,wide,45.0,0.0,,,A,input,44.99999999999999,0
+Stairs,wide,45.0,0.0,,,B,gravity,6.438291382723699e-15,1
+Stairs,wide,45.0,0.0,,,C0,OK,77.33995527437186,0
+Stairs,wide,45.0,0.0,,,C,OK,80.18763536526633,0
+Stairs,wide,45.0,0.0,,,D0,OK,2.872438446696738e-14,1
+Stairs,wide,45.0,0.0,,,D,OK,0.014799678249831595,1
+Stairs,wide,45.0,0.0,,,E,B: over limit,6.438291382723699e-15,1
+Stairs,wide,0.0,5.0,,,A,input,5.0,0
+Stairs,wide,0.0,5.0,,,B,gravity,0.0,1
+Stairs,wide,0.0,5.0,,,C0,OK,2.5753519179026587,0
+Stairs,wide,0.0,5.0,,,C,OK,2.0934283076638645,0
+Stairs,wide,0.0,5.0,,,D0,OK,1.2294152718493886e-15,1
+Stairs,wide,0.0,5.0,,,D,OK,3.2064860738638944e-15,1
+Stairs,wide,0.0,5.0,,,E,B: over limit,0.0,1
+Stairs,wide,0.0,10.0,,,A,input,10.0,0
+Stairs,wide,0.0,10.0,,,B,gravity,1.7779841184769035e-15,1
+Stairs,wide,0.0,10.0,,,C0,OK,3.730195423511908,0
+Stairs,wide,0.0,10.0,,,C,OK,0.6410749823743334,1
+Stairs,wide,0.0,10.0,,,D0,OK,2.5937400270312476e-15,1
+Stairs,wide,0.0,10.0,,,D,OK,3.495728844386785e-15,1
+Stairs,wide,0.0,10.0,,,E,B: over limit,1.7779841184769035e-15,1
+Stairs,wide,0.0,15.0,,,A,input,14.999999999999998,0
+Stairs,wide,0.0,15.0,,,B,gravity,3.3322382393093943e-15,1
+Stairs,wide,0.0,15.0,,,C0,OK,5.478349286434329,0
+Stairs,wide,0.0,15.0,,,C,OK,2.370660803869973,0
+Stairs,wide,0.0,15.0,,,D0,OK,1.2294152718493886e-15,1
+Stairs,wide,0.0,15.0,,,D,OK,3.6828849903084275e-15,1
+Stairs,wide,0.0,15.0,,,E,B: over limit,3.3322382393093943e-15,1
+Stairs,wide,0.0,20.0,,,A,input,20.0,0
+Stairs,wide,0.0,20.0,,,B,gravity,2.8943484487399987e-15,1
+Stairs,wide,0.0,20.0,,,C0,OK,5.584013471845459,0
+Stairs,wide,0.0,20.0,,,C,OK,5.7632727841032505,0
+Stairs,wide,0.0,20.0,,,D0,OK,4.355153861040566e-15,1
+Stairs,wide,0.0,20.0,,,D,OK,3.3386245916306084e-15,1
+Stairs,wide,0.0,20.0,,,E,B: over limit,2.8943484487399987e-15,1
+Stairs,wide,0.0,25.0,,,A,input,25.0,0
+Stairs,wide,0.0,25.0,,,B,gravity,2.514449254034009e-15,1
+Stairs,wide,0.0,25.0,,,C0,OK,5.364387720301661,0
+Stairs,wide,0.0,25.0,,,C,平面可靠度不足,,0
+Stairs,wide,0.0,25.0,,,D0,OK,4.300369870662655e-15,1
+Stairs,wide,0.0,25.0,,,D,OK,5.666234821857372e-16,1
+Stairs,wide,0.0,25.0,,,E,B: over limit,2.514449254034009e-15,1
+Stairs,wide,0.0,30.0,,,A,input,29.999999999999996,0
+Stairs,wide,0.0,30.0,,,B,gravity,8.196101812329258e-16,1
+Stairs,wide,0.0,30.0,,,C0,OK,17.72784240012256,0
+Stairs,wide,0.0,30.0,,,C,平面可靠度不足,,0
+Stairs,wide,0.0,30.0,,,D0,OK,6.4910119098683125e-15,1
+Stairs,wide,0.0,30.0,,,D,OK,6.463093500927334e-15,1
+Stairs,wide,0.0,30.0,,,E,B: over limit,8.196101812329258e-16,1
+Stairs,wide,0.0,35.0,,,A,input,35.0,0
+Stairs,wide,0.0,35.0,,,B,gravity,3.643783144938182e-15,1
+Stairs,wide,0.0,35.0,,,C0,OK,41.99758450589798,0
+Stairs,wide,0.0,35.0,,,C,OK,42.379838518042064,0
+Stairs,wide,0.0,35.0,,,D0,OK,2.9239596171743634e-14,1
+Stairs,wide,0.0,35.0,,,D,OK,2.766100658374574e-15,1
+Stairs,wide,0.0,35.0,,,E,B: over limit,3.643783144938182e-15,1
+Stairs,wide,0.0,40.0,,,A,input,40.0,0
+Stairs,wide,0.0,40.0,,,B,gravity,1.6026532265322788e-15,1
+Stairs,wide,0.0,40.0,,,C0,OK,60.9467194486077,0
+Stairs,wide,0.0,40.0,,,C,平面可靠度不足,,0
+Stairs,wide,0.0,40.0,,,D0,OK,2.0572292381254915e-14,1
+Stairs,wide,0.0,40.0,,,D,OK,2.0826488995683714e-16,1
+Stairs,wide,0.0,40.0,,,E,B: over limit,1.6026532265322788e-15,1
+Stairs,wide,0.0,45.0,,,A,input,44.99999999999999,0
+Stairs,wide,0.0,45.0,,,B,gravity,2.2577598156046617e-15,1
+Stairs,wide,0.0,45.0,,,C0,OK,49.38008104211698,0
+Stairs,wide,0.0,45.0,,,C,OK,57.43615093056321,0
+Stairs,wide,0.0,45.0,,,D0,OK,1.5426317798562693e-14,1
+Stairs,wide,0.0,45.0,,,D,OK,2.89586796678502e-15,1
+Stairs,wide,0.0,45.0,,,E,B: over limit,2.2577598156046617e-15,1
+Stairs,cloud,,,1.0,+X,A,input,0.9696554856210365,1
+Stairs,cloud,,,1.0,+X,B,gravity,1.0000000000000004,1
+Stairs,cloud,,,1.0,+X,C0,OK,1.0841804754338817,1
+Stairs,cloud,,,1.0,+X,C,OK,0.40702618589654443,1
+Stairs,cloud,,,1.0,+X,D0,OK,5.8903393484006585,0
+Stairs,cloud,,,1.0,+X,D,OK,2.3764953522547887,0
+Stairs,cloud,,,1.0,+X,E,B: over limit,1.0000000000000004,1
+Stairs,cloud,,,1.0,-X,A,input,0.9696554856210365,1
+Stairs,cloud,,,1.0,-X,B,gravity,1.0000000000000004,1
+Stairs,cloud,,,1.0,-X,C0,OK,3.965140787468873,0
+Stairs,cloud,,,1.0,-X,C,OK,1.3089026394524033,1
+Stairs,cloud,,,1.0,-X,D0,OK,3.214721916771814,0
+Stairs,cloud,,,1.0,-X,D,OK,1.6775421761616922,1
+Stairs,cloud,,,1.0,-X,E,B: over limit,1.0000000000000004,1
+Stairs,cloud,,,1.0,+Y,A,input,0.9917892177681388,1
+Stairs,cloud,,,1.0,+Y,B,gravity,0.9999999999999998,1
+Stairs,cloud,,,1.0,+Y,C0,OK,2.691239148784293,0
+Stairs,cloud,,,1.0,+Y,C,OK,0.014122210000637538,1
+Stairs,cloud,,,1.0,+Y,D0,OK,2.9030199279301514,0
+Stairs,cloud,,,1.0,+Y,D,OK,1.7676743601978298,1
+Stairs,cloud,,,1.0,+Y,E,B: over limit,0.9999999999999998,1
+Stairs,cloud,,,1.0,-Y,A,input,0.9917892177681388,1
+Stairs,cloud,,,1.0,-Y,B,gravity,1.000000000000003,1
+Stairs,cloud,,,1.0,-Y,C0,OK,2.9909998841289847,0
+Stairs,cloud,,,1.0,-Y,C,OK,2.5053849166456783,0
+Stairs,cloud,,,1.0,-Y,D0,OK,3.3357748947859744,0
+Stairs,cloud,,,1.0,-Y,D,OK,1.8412346734520724,1
+Stairs,cloud,,,1.0,-Y,E,B: over limit,1.000000000000003,1
+Stairs,cloud,,,3.0,+X,A,input,2.9089487982727644,0
+Stairs,cloud,,,3.0,+X,B,gravity,3.0000000000000027,0
+Stairs,cloud,,,3.0,+X,C0,OK,1.5801222004311541,1
+Stairs,cloud,,,3.0,+X,C,OK,0.3516206969491918,1
+Stairs,cloud,,,3.0,+X,D0,OK,0.7687021388604828,1
+Stairs,cloud,,,3.0,+X,D,OK,0.8256436349176216,1
+Stairs,cloud,,,3.0,+X,E,B: over limit,3.0000000000000027,0
+Stairs,cloud,,,3.0,-X,A,input,2.908948798272765,0
+Stairs,cloud,,,3.0,-X,B,gravity,3.0000000000000004,0
+Stairs,cloud,,,3.0,-X,C0,OK,4.290557166253191,0
+Stairs,cloud,,,3.0,-X,C,OK,0.35610096588970735,1
+Stairs,cloud,,,3.0,-X,D0,OK,1.1528333747665525,1
+Stairs,cloud,,,3.0,-X,D,OK,0.12327501099501074,1
+Stairs,cloud,,,3.0,-X,E,D,6.708588049001326,0
+Stairs,cloud,,,3.0,+Y,A,input,2.9753627110949274,0
+Stairs,cloud,,,3.0,+Y,B,gravity,3.000000000000001,0
+Stairs,cloud,,,3.0,+Y,C0,OK,3.9620342228394616,0
+Stairs,cloud,,,3.0,+Y,C,OK,1.3177657660353128,1
+Stairs,cloud,,,3.0,+Y,D0,OK,4.5627672504856704,0
+Stairs,cloud,,,3.0,+Y,D,OK,2.15409055208726,0
+Stairs,cloud,,,3.0,+Y,E,B: over limit,3.000000000000001,0
+Stairs,cloud,,,3.0,-Y,A,input,2.9753627110949274,0
+Stairs,cloud,,,3.0,-Y,B,gravity,3.0000000000000013,0
+Stairs,cloud,,,3.0,-Y,C0,OK,4.202187898172042,0
+Stairs,cloud,,,3.0,-Y,C,OK,1.3425613974350072,1
+Stairs,cloud,,,3.0,-Y,D0,OK,6.237674593429973,0
+Stairs,cloud,,,3.0,-Y,D,OK,7.8333359807041925,0
+Stairs,cloud,,,3.0,-Y,E,B: over limit,3.0000000000000013,0
+Stairs,cloud,,,5.0,+X,A,input,4.848189094986005,0
+Stairs,cloud,,,5.0,+X,B,gravity,5.000000000000001,0
+Stairs,cloud,,,5.0,+X,C0,OK,2.5662980608713744,0
+Stairs,cloud,,,5.0,+X,C,OK,0.11365006346696425,1
+Stairs,cloud,,,5.0,+X,D0,OK,2.916626371736132,0
+Stairs,cloud,,,5.0,+X,D,OK,1.3961836512215688,1
+Stairs,cloud,,,5.0,+X,E,B: over limit,5.000000000000001,0
+Stairs,cloud,,,5.0,-X,A,input,4.848189094986005,0
+Stairs,cloud,,,5.0,-X,B,gravity,5.000000000000001,0
+Stairs,cloud,,,5.0,-X,C0,OK,5.058334424762459,0
+Stairs,cloud,,,5.0,-X,C,OK,2.6077128428089473,0
+Stairs,cloud,,,5.0,-X,D0,OK,2.2327598791251932,0
+Stairs,cloud,,,5.0,-X,D,OK,1.449622964915458,1
+Stairs,cloud,,,5.0,-X,E,D,6.376706059808621,0
+Stairs,cloud,,,5.0,+Y,A,input,4.958921365962056,0
+Stairs,cloud,,,5.0,+Y,B,gravity,5.0,0
+Stairs,cloud,,,5.0,+Y,C0,OK,5.628786610795164,0
+Stairs,cloud,,,5.0,+Y,C,OK,0.7963525832586379,1
+Stairs,cloud,,,5.0,+Y,D0,OK,5.401899804985774,0
+Stairs,cloud,,,5.0,+Y,D,OK,2.4857514985527556,0
+Stairs,cloud,,,5.0,+Y,E,B: over limit,5.0,0
+Stairs,cloud,,,5.0,-Y,A,input,4.958921365962056,0
+Stairs,cloud,,,5.0,-Y,B,gravity,4.9999999999999964,0
+Stairs,cloud,,,5.0,-Y,C0,OK,1.5395535545741215,1
+Stairs,cloud,,,5.0,-Y,C,OK,0.3469511212891048,1
+Stairs,cloud,,,5.0,-Y,D0,OK,1.4350127517986566,1
+Stairs,cloud,,,5.0,-Y,D,OK,0.8373240550651904,1
+Stairs,cloud,,,5.0,-Y,E,B: over limit,4.9999999999999964,0
+Stairs,cloud,,,10.0,+X,A,input,9.695824550655965,0
+Stairs,cloud,,,10.0,+X,B,gravity,10.0,0
+Stairs,cloud,,,10.0,+X,C0,OK,1.4100979423159319,1
+Stairs,cloud,,,10.0,+X,C,OK,0.15869963575644017,1
+Stairs,cloud,,,10.0,+X,D0,OK,6.202303412620728,0
+Stairs,cloud,,,10.0,+X,D,OK,3.4752210228145812,0
+Stairs,cloud,,,10.0,+X,E,B: over limit,10.0,0
+Stairs,cloud,,,10.0,-X,A,input,9.695824550655967,0
+Stairs,cloud,,,10.0,-X,B,gravity,10.0,0
+Stairs,cloud,,,10.0,-X,C0,OK,8.293297961703493,0
+Stairs,cloud,,,10.0,-X,C,OK,2.8272557952987425,0
+Stairs,cloud,,,10.0,-X,D0,OK,2.776953083278288,0
+Stairs,cloud,,,10.0,-X,D,OK,1.6813223799310808,1
+Stairs,cloud,,,10.0,-X,E,D,6.425820237574887,0
+Stairs,cloud,,,10.0,+Y,A,input,9.91768775514313,0
+Stairs,cloud,,,10.0,+Y,B,gravity,10.0,0
+Stairs,cloud,,,10.0,+Y,C0,OK,3.6799824705010695,0
+Stairs,cloud,,,10.0,+Y,C,OK,2.5469790998828064,0
+Stairs,cloud,,,10.0,+Y,D0,OK,1.3662858539141496,1
+Stairs,cloud,,,10.0,+Y,D,OK,1.3259024846093852,1
+Stairs,cloud,,,10.0,+Y,E,B: over limit,10.0,0
+Stairs,cloud,,,10.0,-Y,A,input,9.91768775514313,0
+Stairs,cloud,,,10.0,-Y,B,gravity,10.0,0
+Stairs,cloud,,,10.0,-Y,C0,OK,2.1261470735478207,0
+Stairs,cloud,,,10.0,-Y,C,OK,0.006721032403228001,1
+Stairs,cloud,,,10.0,-Y,D0,OK,2.057283585893173,0
+Stairs,cloud,,,10.0,-Y,D,OK,1.2887547119813152,1
+Stairs,cloud,,,10.0,-Y,E,B: over limit,10.0,0
+Stairs,cloud,,,15.0,+X,A,input,14.542344812780863,0
+Stairs,cloud,,,15.0,+X,B,gravity,14.999999999999996,0
+Stairs,cloud,,,15.0,+X,C0,OK,0.8467791389412306,1
+Stairs,cloud,,,15.0,+X,C,OK,0.21424922824814963,1
+Stairs,cloud,,,15.0,+X,D0,OK,1.6170597993815783,1
+Stairs,cloud,,,15.0,+X,D,OK,0.689064738340929,1
+Stairs,cloud,,,15.0,+X,E,B: over limit,14.999999999999996,0
+Stairs,cloud,,,15.0,-X,A,input,14.542344812780863,0
+Stairs,cloud,,,15.0,-X,B,gravity,14.999999999999998,0
+Stairs,cloud,,,15.0,-X,C0,OK,6.00534958415631,0
+Stairs,cloud,,,15.0,-X,C,平面可靠度不足,,0
+Stairs,cloud,,,15.0,-X,D0,OK,2.1807015054305268,0
+Stairs,cloud,,,15.0,-X,D,OK,2.013592407570639,0
+Stairs,cloud,,,15.0,-X,E,B: over limit,14.999999999999998,0
+Stairs,cloud,,,15.0,+Y,A,input,14.87614185793785,0
+Stairs,cloud,,,15.0,+Y,B,gravity,14.999999999999998,0
+Stairs,cloud,,,15.0,+Y,C0,OK,12.802099984280236,0
+Stairs,cloud,,,15.0,+Y,C,OK,13.668635972153147,0
+Stairs,cloud,,,15.0,+Y,D0,OK,2.680621795559084,0
+Stairs,cloud,,,15.0,+Y,D,OK,2.208177672629809,0
+Stairs,cloud,,,15.0,+Y,E,B: over limit,14.999999999999998,0
+Stairs,cloud,,,15.0,-Y,A,input,14.87614185793785,0
+Stairs,cloud,,,15.0,-Y,B,gravity,14.999999999999996,0
+Stairs,cloud,,,15.0,-Y,C0,OK,5.480923562428544,0
+Stairs,cloud,,,15.0,-Y,C,OK,4.636139316349205,0
+Stairs,cloud,,,15.0,-Y,D0,OK,2.6078642887415318,0
+Stairs,cloud,,,15.0,-Y,D,OK,0.6540407694566005,1
+Stairs,cloud,,,15.0,-Y,E,B: over limit,14.999999999999996,0
+Stairs,cloud,,,20.0,+X,A,input,19.38717226199272,0
+Stairs,cloud,,,20.0,+X,B,gravity,20.0,0
+Stairs,cloud,,,20.0,+X,C0,OK,2.5344573869587017,0
+Stairs,cloud,,,20.0,+X,C,OK,0.75365061298193,1
+Stairs,cloud,,,20.0,+X,D0,OK,6.621483587276503,0
+Stairs,cloud,,,20.0,+X,D,平面可靠度不足,,0
+Stairs,cloud,,,20.0,+X,E,B: D failed,20.0,0
+Stairs,cloud,,,20.0,-X,A,input,19.38717226199272,0
+Stairs,cloud,,,20.0,-X,B,gravity,19.999999999999996,0
+Stairs,cloud,,,20.0,-X,C0,OK,4.576689391254063,0
+Stairs,cloud,,,20.0,-X,C,OK,4.612386881978673,0
+Stairs,cloud,,,20.0,-X,D0,OK,2.383173523360552,0
+Stairs,cloud,,,20.0,-X,D,OK,1.5801999758290601,1
+Stairs,cloud,,,20.0,-X,E,B: over limit,19.999999999999996,0
+Stairs,cloud,,,20.0,+Y,A,input,19.83412162458332,0
+Stairs,cloud,,,20.0,+Y,B,gravity,20.0,0
+Stairs,cloud,,,20.0,+Y,C0,OK,15.568518430004604,0
+Stairs,cloud,,,20.0,+Y,C,OK,16.140378781927634,0
+Stairs,cloud,,,20.0,+Y,D0,OK,3.550244933292352,0
+Stairs,cloud,,,20.0,+Y,D,OK,0.5637073614780427,1
+Stairs,cloud,,,20.0,+Y,E,B: over limit,20.0,0
+Stairs,cloud,,,20.0,-Y,A,input,19.83412162458332,0
+Stairs,cloud,,,20.0,-Y,B,gravity,20.0,0
+Stairs,cloud,,,20.0,-Y,C0,OK,2.080224677530587,0
+Stairs,cloud,,,20.0,-Y,C,OK,1.4675670998032784,1
+Stairs,cloud,,,20.0,-Y,D0,OK,2.059950906077889,0
+Stairs,cloud,,,20.0,-Y,D,OK,1.3235578620085338,1
+Stairs,cloud,,,20.0,-Y,E,B: over limit,20.0,0
+Stairs,cloud,,,25.0,+X,A,input,24.229704581200494,0
+Stairs,cloud,,,25.0,+X,B,gravity,25.000000000000004,0
+Stairs,cloud,,,25.0,+X,C0,OK,19.525606341584737,0
+Stairs,cloud,,,25.0,+X,C,OK,21.821532532406984,0
+Stairs,cloud,,,25.0,+X,D0,OK,11.414282845468977,0
+Stairs,cloud,,,25.0,+X,D,平面可靠度不足,,0
+Stairs,cloud,,,25.0,+X,E,B: D failed,25.000000000000004,0
+Stairs,cloud,,,25.0,-X,A,input,24.229704581200497,0
+Stairs,cloud,,,25.0,-X,B,gravity,25.000000000000007,0
+Stairs,cloud,,,25.0,-X,C0,OK,8.553257211827296,0
+Stairs,cloud,,,25.0,-X,C,OK,10.247249780535313,0
+Stairs,cloud,,,25.0,-X,D0,OK,4.276140530179919,0
+Stairs,cloud,,,25.0,-X,D,OK,1.5841736370487625,1
+Stairs,cloud,,,25.0,-X,E,B: over limit,25.000000000000007,0
+Stairs,cloud,,,25.0,+Y,A,input,24.791457704725335,0
+Stairs,cloud,,,25.0,+Y,B,gravity,25.0,0
+Stairs,cloud,,,25.0,+Y,C0,OK,19.55996918340593,0
+Stairs,cloud,,,25.0,+Y,C,OK,20.707259440152637,0
+Stairs,cloud,,,25.0,+Y,D0,OK,4.209399558813532,0
+Stairs,cloud,,,25.0,+Y,D,OK,4.714876249214262,0
+Stairs,cloud,,,25.0,+Y,E,B: over limit,25.0,0
+Stairs,cloud,,,25.0,-Y,A,input,24.791457704725335,0
+Stairs,cloud,,,25.0,-Y,B,gravity,24.999999999999996,0
+Stairs,cloud,,,25.0,-Y,C0,OK,1.964252736566174,1
+Stairs,cloud,,,25.0,-Y,C,OK,0.06338477167199409,1
+Stairs,cloud,,,25.0,-Y,D0,OK,4.051467839470837,0
+Stairs,cloud,,,25.0,-Y,D,OK,1.8711103062090997,1
+Stairs,cloud,,,25.0,-Y,E,B: over limit,24.999999999999996,0
+Stairs,cloud,,,30.0,+X,A,input,29.069305369267415,0
+Stairs,cloud,,,30.0,+X,B,gravity,29.999999999999993,0
+Stairs,cloud,,,30.0,+X,C0,OK,11.01575225821675,0
+Stairs,cloud,,,30.0,+X,C,平面可靠度不足,,0
+Stairs,cloud,,,30.0,+X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,30.0,+X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,30.0,+X,E,B: D failed,29.999999999999993,0
+Stairs,cloud,,,30.0,-X,A,input,29.069305369267422,0
+Stairs,cloud,,,30.0,-X,B,gravity,29.999999999999993,0
+Stairs,cloud,,,30.0,-X,C0,OK,9.94275251772852,0
+Stairs,cloud,,,30.0,-X,C,平面可靠度不足,,0
+Stairs,cloud,,,30.0,-X,D0,OK,1.5882810344619571,1
+Stairs,cloud,,,30.0,-X,D,OK,1.3133799607632728,1
+Stairs,cloud,,,30.0,-X,E,B: over limit,29.999999999999993,0
+Stairs,cloud,,,30.0,+Y,A,input,29.74797064678367,0
+Stairs,cloud,,,30.0,+Y,B,gravity,29.999999999999993,0
+Stairs,cloud,,,30.0,+Y,C0,OK,60.85070578417228,0
+Stairs,cloud,,,30.0,+Y,C,平面可靠度不足,,0
+Stairs,cloud,,,30.0,+Y,D0,OK,8.754927738449684,0
+Stairs,cloud,,,30.0,+Y,D,OK,11.409448471002275,0
+Stairs,cloud,,,30.0,+Y,E,B: over limit,29.999999999999993,0
+Stairs,cloud,,,30.0,-Y,A,input,29.74797064678367,0
+Stairs,cloud,,,30.0,-Y,B,gravity,29.999999999999993,0
+Stairs,cloud,,,30.0,-Y,C0,OK,1.8645621685119653,1
+Stairs,cloud,,,30.0,-Y,C,OK,0.7455945119230418,1
+Stairs,cloud,,,30.0,-Y,D0,OK,8.775558630484545,0
+Stairs,cloud,,,30.0,-Y,D,平面可靠度不足,,0
+Stairs,cloud,,,30.0,-Y,E,B: D failed,29.999999999999993,0
+Stairs,cloud,,,35.0,+X,A,input,33.905293690800626,0
+Stairs,cloud,,,35.0,+X,B,gravity,35.0,0
+Stairs,cloud,,,35.0,+X,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,35.0,+X,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,35.0,+X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,35.0,+X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,35.0,+X,E,B: D failed,35.0,0
+Stairs,cloud,,,35.0,-X,A,input,33.905293690800626,0
+Stairs,cloud,,,35.0,-X,B,gravity,35.0,0
+Stairs,cloud,,,35.0,-X,C0,OK,31.05966039528139,0
+Stairs,cloud,,,35.0,-X,C,OK,28.089611889298798,0
+Stairs,cloud,,,35.0,-X,D0,OK,3.477321176398171,0
+Stairs,cloud,,,35.0,-X,D,平面可靠度不足,,0
+Stairs,cloud,,,35.0,-X,E,B: D failed,35.0,0
+Stairs,cloud,,,35.0,+Y,A,input,34.70346775635744,0
+Stairs,cloud,,,35.0,+Y,B,gravity,34.99999999999999,0
+Stairs,cloud,,,35.0,+Y,C0,OK,61.97612867899071,0
+Stairs,cloud,,,35.0,+Y,C,OK,71.25263561284959,0
+Stairs,cloud,,,35.0,+Y,D0,OK,13.426462882293956,0
+Stairs,cloud,,,35.0,+Y,D,平面可靠度不足,,0
+Stairs,cloud,,,35.0,+Y,E,B: D failed,34.99999999999999,0
+Stairs,cloud,,,35.0,-Y,A,input,34.70346775635744,0
+Stairs,cloud,,,35.0,-Y,B,gravity,34.99999999999999,0
+Stairs,cloud,,,35.0,-Y,C0,OK,2.7048716959535852,0
+Stairs,cloud,,,35.0,-Y,C,OK,2.146659934085317,0
+Stairs,cloud,,,35.0,-Y,D0,OK,13.743917882550285,0
+Stairs,cloud,,,35.0,-Y,D,平面可靠度不足,,0
+Stairs,cloud,,,35.0,-Y,E,B: D failed,34.99999999999999,0
+Stairs,cloud,,,40.0,+X,A,input,38.73693219572107,0
+Stairs,cloud,,,40.0,+X,B,gravity,39.99999999999999,0
+Stairs,cloud,,,40.0,+X,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,40.0,+X,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,40.0,+X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,40.0,+X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,40.0,+X,E,B: D failed,39.99999999999999,0
+Stairs,cloud,,,40.0,-X,A,input,38.73693219572107,0
+Stairs,cloud,,,40.0,-X,B,gravity,39.99999999999999,0
+Stairs,cloud,,,40.0,-X,C0,OK,53.08663004466879,0
+Stairs,cloud,,,40.0,-X,C,平面可靠度不足,,0
+Stairs,cloud,,,40.0,-X,D0,OK,16.19913644052089,0
+Stairs,cloud,,,40.0,-X,D,OK,18.80940272286059,0
+Stairs,cloud,,,40.0,-X,E,B: over limit,39.99999999999999,0
+Stairs,cloud,,,40.0,+Y,A,input,39.657739492905655,0
+Stairs,cloud,,,40.0,+Y,B,gravity,40.0,0
+Stairs,cloud,,,40.0,+Y,C0,OK,71.95815677177195,0
+Stairs,cloud,,,40.0,+Y,C,平面可靠度不足,,0
+Stairs,cloud,,,40.0,+Y,D0,OK,20.261977727908224,0
+Stairs,cloud,,,40.0,+Y,D,OK,19.976255705766654,0
+Stairs,cloud,,,40.0,+Y,E,B: over limit,40.0,0
+Stairs,cloud,,,40.0,-Y,A,input,39.657739492905655,0
+Stairs,cloud,,,40.0,-Y,B,gravity,40.00000000000001,0
+Stairs,cloud,,,40.0,-Y,C0,OK,4.4260530152389626,0
+Stairs,cloud,,,40.0,-Y,C,OK,0.7874325632740022,1
+Stairs,cloud,,,40.0,-Y,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,40.0,-Y,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,40.0,-Y,E,B: D failed,40.00000000000001,0
+Stairs,cloud,,,45.0,+X,A,input,43.56341336424112,0
+Stairs,cloud,,,45.0,+X,B,gravity,45.0,0
+Stairs,cloud,,,45.0,+X,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,45.0,+X,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,45.0,+X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,45.0,+X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,45.0,+X,E,B: D failed,45.0,0
+Stairs,cloud,,,45.0,-X,A,input,43.563413364241114,0
+Stairs,cloud,,,45.0,-X,B,gravity,44.999999999999986,0
+Stairs,cloud,,,45.0,-X,C0,OK,40.203342683693585,0
+Stairs,cloud,,,45.0,-X,C,OK,39.58901753616108,0
+Stairs,cloud,,,45.0,-X,D0,OK,41.72126247126646,0
+Stairs,cloud,,,45.0,-X,D,OK,45.8566198883667,0
+Stairs,cloud,,,45.0,-X,E,B: over limit,44.999999999999986,0
+Stairs,cloud,,,45.0,+Y,A,input,44.61055525576954,0
+Stairs,cloud,,,45.0,+Y,B,gravity,44.99999999999999,0
+Stairs,cloud,,,45.0,+Y,C0,OK,79.37251949945886,0
+Stairs,cloud,,,45.0,+Y,C,OK,83.61595289193679,0
+Stairs,cloud,,,45.0,+Y,D0,OK,61.78974482705962,0
+Stairs,cloud,,,45.0,+Y,D,平面可靠度不足,,0
+Stairs,cloud,,,45.0,+Y,E,B: D failed,44.99999999999999,0
+Stairs,cloud,,,45.0,-Y,A,input,44.61055525576954,0
+Stairs,cloud,,,45.0,-Y,B,gravity,44.99999999999999,0
+Stairs,cloud,,,45.0,-Y,C0,OK,9.790846962032527,0
+Stairs,cloud,,,45.0,-Y,C,OK,4.4553255360614585,0
+Stairs,cloud,,,45.0,-Y,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,45.0,-Y,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Stairs,cloud,,,45.0,-Y,E,B: D failed,44.99999999999999,0
+Stairs,small,5,0,,,A,input,5.0,0
+Stairs,small,5,0,,,B,gravity,1.6026532265322784e-15,1
+Stairs,small,5,0,,,C0,OK,3.4145535076551545,0
+Stairs,small,5,0,,,C,OK,1.0789521684983785,1
+Stairs,small,5,0,,,D0,OK,8.006482805618652e-15,1
+Stairs,small,5,0,,,D,OK,1.5912476729599008e-15,1
+Stairs,small,5,0,,,E,B: over limit,1.6026532265322784e-15,1
+Stairs,small,-5,0,,,A,input,5.0,0
+Stairs,small,-5,0,,,B,gravity,0.0,1
+Stairs,small,-5,0,,,C0,OK,0.24856498038353295,1
+Stairs,small,-5,0,,,C,OK,0.15264348143244,1
+Stairs,small,-5,0,,,D0,OK,2.5696522687642896e-14,1
+Stairs,small,-5,0,,,D,OK,3.56015462685109e-15,1
+Stairs,small,-5,0,,,E,B: over limit,0.0,1
+Stairs,small,10,0,,,A,input,10.0,0
+Stairs,small,10,0,,,B,gravity,3.2053064530645576e-15,1
+Stairs,small,10,0,,,C0,OK,2.114152497655395,0
+Stairs,small,10,0,,,C,OK,1.4938669543354424,1
+Stairs,small,10,0,,,D0,OK,1.6893480804902035e-14,1
+Stairs,small,10,0,,,D,OK,5.746303976299472e-15,1
+Stairs,small,10,0,,,E,B: over limit,3.2053064530645576e-15,1
+Stairs,small,-10,0,,,A,input,10.0,0
+Stairs,small,-10,0,,,B,gravity,8.196101812329258e-16,1
+Stairs,small,-10,0,,,C0,OK,0.7285413432952179,1
+Stairs,small,-10,0,,,C,OK,0.4957804071590572,1
+Stairs,small,-10,0,,,D0,OK,2.1131333768146658e-14,1
+Stairs,small,-10,0,,,D,OK,0.014799678249832133,1
+Stairs,small,-10,0,,,E,B: over limit,8.196101812329258e-16,1
+Stairs,small,0,5,,,A,input,5.0,0
+Stairs,small,0,5,,,B,gravity,0.0,1
+Stairs,small,0,5,,,C0,OK,2.5753519179026587,0
+Stairs,small,0,5,,,C,OK,2.0934283076638645,0
+Stairs,small,0,5,,,D0,OK,1.2294152718493886e-15,1
+Stairs,small,0,5,,,D,OK,3.2064860738638944e-15,1
+Stairs,small,0,5,,,E,B: over limit,0.0,1
+Stairs,small,0,-5,,,A,input,5.0,0
+Stairs,small,0,-5,,,B,gravity,0.0,1
+Stairs,small,0,-5,,,C0,OK,3.143868406846695,0
+Stairs,small,0,-5,,,C,OK,2.450223678332421,0
+Stairs,small,0,-5,,,D0,OK,2.1217877249698114e-14,1
+Stairs,small,0,-5,,,D,OK,3.1960470024630613e-15,1
+Stairs,small,0,-5,,,E,B: over limit,0.0,1
+Stairs,small,0,10,,,A,input,10.0,0
+Stairs,small,0,10,,,B,gravity,1.7779841184769035e-15,1
+Stairs,small,0,10,,,C0,OK,3.730195423511908,0
+Stairs,small,0,10,,,C,OK,0.6410749823743334,1
+Stairs,small,0,10,,,D0,OK,2.5937400270312476e-15,1
+Stairs,small,0,10,,,D,OK,3.495728844386785e-15,1
+Stairs,small,0,10,,,E,B: over limit,1.7779841184769035e-15,1
+Stairs,small,0,-10,,,A,input,10.0,0
+Stairs,small,0,-10,,,B,gravity,8.196101812329258e-16,1
+Stairs,small,0,-10,,,C0,OK,1.765349276515051,1
+Stairs,small,0,-10,,,C,OK,0.2032788118129132,1
+Stairs,small,0,-10,,,D0,OK,1.7807600516558803e-15,1
+Stairs,small,0,-10,,,D,OK,4.803350484335237e-15,1
+Stairs,small,0,-10,,,E,B: over limit,8.196101812329258e-16,1
+Stairs,small,10,10,,,A,input,14.106044260566367,0
+Stairs,small,10,10,,,B,gravity,5.337655203745768e-15,1
+Stairs,small,10,10,,,C0,OK,3.1222244051347654,0
+Stairs,small,10,10,,,C,平面可靠度不足,,0
+Stairs,small,10,10,,,D0,OK,5.53750006752994e-15,1
+Stairs,small,10,10,,,D,OK,5.1593142614870855e-15,1
+Stairs,small,10,10,,,E,B: over limit,5.337655203745768e-15,1
+Stairs,small,-10,-10,,,A,input,14.106044260566367,0
+Stairs,small,-10,-10,,,B,gravity,1.8218915724690907e-15,1
+Stairs,small,-10,-10,,,C0,OK,7.956323071100499,0
+Stairs,small,-10,-10,,,C,OK,1.7408921848513401,1
+Stairs,small,-10,-10,,,D0,OK,1.9415879645861115e-14,1
+Stairs,small,-10,-10,,,D,OK,0.014799678249831976,1
+Stairs,small,-10,-10,,,E,B: over limit,1.8218915724690907e-15,1
+Stairs,gravity,,,1.0,+X,B,gravity,1.0000000000000004,1
+Stairs,gravity,,,1.0,+X,C0,OK,0.0,1
+Stairs,gravity,,,1.0,+X,C,OK,0.0,1
+Stairs,gravity,,,1.0,+X,D0,OK,5.890339348400639,0
+Stairs,gravity,,,1.0,+X,D,OK,2.3764953522547785,0
+Stairs,gravity,,,1.0,+X,E,B: over limit,1.0000000000000004,1
+Stairs,gravity,,,1.0,-X,B,gravity,1.0000000000000004,1
+Stairs,gravity,,,1.0,-X,C0,OK,0.0,1
+Stairs,gravity,,,1.0,-X,C,OK,0.0,1
+Stairs,gravity,,,1.0,-X,D0,OK,3.2147219167718126,0
+Stairs,gravity,,,1.0,-X,D,OK,1.6775421761616944,1
+Stairs,gravity,,,1.0,-X,E,B: over limit,1.0000000000000004,1
+Stairs,gravity,,,1.0,+Y,B,gravity,1.000000000000001,1
+Stairs,gravity,,,1.0,+Y,C0,OK,0.0,1
+Stairs,gravity,,,1.0,+Y,C,OK,0.0,1
+Stairs,gravity,,,1.0,+Y,D0,OK,2.9030199279301154,0
+Stairs,gravity,,,1.0,+Y,D,OK,1.7676743601978264,1
+Stairs,gravity,,,1.0,+Y,E,B: over limit,1.000000000000001,1
+Stairs,gravity,,,1.0,-Y,B,gravity,1.000000000000003,1
+Stairs,gravity,,,1.0,-Y,C0,OK,0.0,1
+Stairs,gravity,,,1.0,-Y,C,OK,0.0,1
+Stairs,gravity,,,1.0,-Y,D0,OK,3.3357748947859736,0
+Stairs,gravity,,,1.0,-Y,D,OK,1.8412346734520724,1
+Stairs,gravity,,,1.0,-Y,E,B: over limit,1.000000000000003,1
+Stairs,gravity,,,3.0,+X,B,gravity,3.000000000000001,0
+Stairs,gravity,,,3.0,+X,C0,OK,0.0,1
+Stairs,gravity,,,3.0,+X,C,OK,0.0,1
+Stairs,gravity,,,3.0,+X,D0,OK,0.7687021388604448,1
+Stairs,gravity,,,3.0,+X,D,OK,0.8256436349176234,1
+Stairs,gravity,,,3.0,+X,E,B: over limit,3.000000000000001,0
+Stairs,gravity,,,3.0,-X,B,gravity,3.0000000000000004,0
+Stairs,gravity,,,3.0,-X,C0,OK,0.0,1
+Stairs,gravity,,,3.0,-X,C,OK,0.0,1
+Stairs,gravity,,,3.0,-X,D0,OK,1.1528333747665545,1
+Stairs,gravity,,,3.0,-X,D,OK,0.12327501099501215,1
+Stairs,gravity,,,3.0,-X,E,D,6.708588049001324,0
+Stairs,gravity,,,3.0,+Y,B,gravity,3.000000000000001,0
+Stairs,gravity,,,3.0,+Y,C0,OK,0.0,1
+Stairs,gravity,,,3.0,+Y,C,OK,0.0,1
+Stairs,gravity,,,3.0,+Y,D0,OK,4.562767250485664,0
+Stairs,gravity,,,3.0,+Y,D,OK,2.1540905520872653,0
+Stairs,gravity,,,3.0,+Y,E,B: over limit,3.000000000000001,0
+Stairs,gravity,,,3.0,-Y,B,gravity,2.9999999999999996,0
+Stairs,gravity,,,3.0,-Y,C0,OK,0.0,1
+Stairs,gravity,,,3.0,-Y,C,OK,0.0,1
+Stairs,gravity,,,3.0,-Y,D0,OK,6.23767459342998,0
+Stairs,gravity,,,3.0,-Y,D,OK,7.833335980704197,0
+Stairs,gravity,,,3.0,-Y,E,B: over limit,2.9999999999999996,0
+Stairs,gravity,,,5.0,+X,B,gravity,5.000000000000001,0
+Stairs,gravity,,,5.0,+X,C0,OK,0.0,1
+Stairs,gravity,,,5.0,+X,C,OK,0.0,1
+Stairs,gravity,,,5.0,+X,D0,OK,2.9166263717361356,0
+Stairs,gravity,,,5.0,+X,D,OK,1.3961836512215733,1
+Stairs,gravity,,,5.0,+X,E,B: over limit,5.000000000000001,0
+Stairs,gravity,,,5.0,-X,B,gravity,4.999999999999999,0
+Stairs,gravity,,,5.0,-X,C0,OK,0.0,1
+Stairs,gravity,,,5.0,-X,C,OK,0.0,1
+Stairs,gravity,,,5.0,-X,D0,OK,2.2327598791251986,0
+Stairs,gravity,,,5.0,-X,D,OK,1.4470235354585834,1
+Stairs,gravity,,,5.0,-X,E,D,6.385484018554802,0
+Stairs,gravity,,,5.0,+Y,B,gravity,5.0,0
+Stairs,gravity,,,5.0,+Y,C0,OK,0.0,1
+Stairs,gravity,,,5.0,+Y,C,OK,0.0,1
+Stairs,gravity,,,5.0,+Y,D0,OK,5.401899804985776,0
+Stairs,gravity,,,5.0,+Y,D,OK,2.4857514985527605,0
+Stairs,gravity,,,5.0,+Y,E,B: over limit,5.0,0
+Stairs,gravity,,,5.0,-Y,B,gravity,5.000000000000003,0
+Stairs,gravity,,,5.0,-Y,C0,OK,0.0,1
+Stairs,gravity,,,5.0,-Y,C,OK,0.0,1
+Stairs,gravity,,,5.0,-Y,D0,OK,1.4350127517987397,1
+Stairs,gravity,,,5.0,-Y,D,OK,0.8373240550651894,1
+Stairs,gravity,,,5.0,-Y,E,B: over limit,5.000000000000003,0
+Stairs,gravity,,,10.0,+X,B,gravity,10.0,0
+Stairs,gravity,,,10.0,+X,C0,OK,0.0,1
+Stairs,gravity,,,10.0,+X,C,OK,0.0,1
+Stairs,gravity,,,10.0,+X,D0,OK,6.202303412620734,0
+Stairs,gravity,,,10.0,+X,D,OK,3.4679519813756428,0
+Stairs,gravity,,,10.0,+X,E,B: over limit,10.0,0
+Stairs,gravity,,,10.0,-X,B,gravity,10.0,0
+Stairs,gravity,,,10.0,-X,C0,OK,0.0,1
+Stairs,gravity,,,10.0,-X,C,OK,0.0,1
+Stairs,gravity,,,10.0,-X,D0,OK,2.776953083278397,0
+Stairs,gravity,,,10.0,-X,D,OK,1.6813223799310795,1
+Stairs,gravity,,,10.0,-X,E,D,6.425820237574885,0
+Stairs,gravity,,,10.0,+Y,B,gravity,9.999999999999998,0
+Stairs,gravity,,,10.0,+Y,C0,OK,0.0,1
+Stairs,gravity,,,10.0,+Y,C,OK,0.0,1
+Stairs,gravity,,,10.0,+Y,D0,OK,1.3662858539141545,1
+Stairs,gravity,,,10.0,+Y,D,OK,1.3259024846093779,1
+Stairs,gravity,,,10.0,+Y,E,B: over limit,9.999999999999998,0
+Stairs,gravity,,,10.0,-Y,B,gravity,10.0,0
+Stairs,gravity,,,10.0,-Y,C0,OK,0.0,1
+Stairs,gravity,,,10.0,-Y,C,OK,0.0,1
+Stairs,gravity,,,10.0,-Y,D0,OK,2.0572835858931753,0
+Stairs,gravity,,,10.0,-Y,D,OK,1.2887547119813105,1
+Stairs,gravity,,,10.0,-Y,E,B: over limit,10.0,0

@@ -23,13 +23,13 @@ Already have a point cloud and GeoCalib parameters? Skip to [Compare seven align
 
 `run_all.py` saves candidate statuses, files and selection in `E_candidates.csv`. E chooses only between B and D.
 
-**Four scenes · Seven methods**
+**Five scenes · Seven methods · Four tests**
 
-![Pass counts by method across four scenes](docs/alignment-summary.svg)
+![Pass counts across five scenes](docs/alignment-summary.svg)
 
-Under gravity offsets, D passed **33/64** trials, D0 **18/64** and E **22/64**. D passed 16/16 in Lecture Room and 3/16 in Classroom.
+With the cloud fixed, D passed **44/80** gravity trials and D0 passed **22/80**. With gravity fixed and the cloud tilted, C and D each passed **71/220**. These counts measure repeatability.
 
-[VGGT source and license notes](docs/vggt-source.md)
+[VGGT license](LICENSE.txt)
 <!-- /alignment-overview -->
 
 ## Project structure
@@ -47,6 +47,7 @@ The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstru
 | `rotation.py` | Rotate a cloud and export aligned clouds and previews |
 | `evaluate.py stability` | Measure recovery across roll and pitch perturbations |
 | `evaluate.py gravity` | Test B, C0, C, D0, D and E with a fixed cloud and perturbed gravity |
+| `evaluate_cloud.py` | Tilt the cloud with gravity fixed and test all seven methods |
 
 ## Installation
 
@@ -67,6 +68,7 @@ Three scenes come from [ETH3D](https://www.eth3d.net/datasets). The fourth is an
 - Lecture Room (ETH3D · `lecture_room`)
 - Living Room (ETH3D · `living_room`)
 - Classroom (self-collected · separate from Lecture Room)
+- Stairs (additional test scene)
 
 ## Quick start
 
@@ -137,7 +139,7 @@ Standalone comparisons go to `outputs/RUN_ID/alignment/<timestamp>/`. Open `comp
 
 ## Alignment stability tests
 
-Start with matching `A.ply` and `B.ply` files from one comparison. Preserve point order and keep `rotation.py`, `evaluate.py`, `alignment_geometry.py` and `run_paths.py` in the project root. If you used `--no-ply`, rerun the comparison with point cloud export enabled.
+Start with matching `A.ply` and `B.ply` files from one comparison. Preserve point order and keep `rotation.py`, `evaluate.py`, `evaluate_cloud.py`, `alignment_geometry.py` and `run_paths.py` in the project root. If you used `--no-ply`, rerun the comparison with point cloud export enabled.
 
 Set `SCENE` to the folder containing both files. Without `--folder`, the scripts select the pair with the most recently modified B.ply under `outputs/`. Specify the path when switching scenes.
 
@@ -148,17 +150,20 @@ python rotation.py --folder "$SCENE" --roll 10 --pitch -5
 python evaluate.py stability --folder "$SCENE"
 python evaluate.py stability --folder "$SCENE" --angles="5,0;10,0;15,0;20,0;25,0;30,0;35,0;40,0;45,0;0,5;0,10;0,15;0,20;0,25;0,30;0,35;0,40;0,45"
 python evaluate.py gravity --folder "$SCENE" --angles 1,3,5,10
+python evaluate_cloud.py --folder "$SCENE" --angles 1,3,5,10,15,20,25,30,35,40,45
 ```
 
 Omit `--roll` and `--pitch` to enter angles interactively. Each run writes the source settings, plots and CSV files to a new `outputs/RUN_ID/experiments/<timestamp>/` folder. The demo also exports PLY files for successful methods.
 
-### Results across four scenes
+### Results across five scenes
 
 These tests use `--tol 0.012` (the default for `run_all.py` is 0.012) and `--max-angle 5`. After mapping back to the original frame, a trial passes if the vertical direction stays within 2° of that method’s unperturbed direction. Failed fits count against the success rate. Mean errors include valid outputs only. Cells show passes / trials.
 
-The four-scene totals include only the Classroom rerun with a different first image. The earlier reconstruction is retained for context. These two runs do not isolate the effect of the first image.
+The five-scene totals include only the Classroom rerun with a different first image. The earlier reconstruction is retained for context. These two runs do not isolate the effect of the first image.
 
 Small rotations use ten angle pairs. The wide sweep tests each axis separately from 5° to 45° in 5° steps. Both rotate the cloud and gravity together, so B should have near-zero drift. Gravity trials keep the cloud fixed and tilt the estimated up vector by 1°, 3°, 5° or 10° in four directions. A was omitted. C0 and C ignore gravity and serve as fixed controls.
+
+Cloud-only trials keep gravity fixed and use four directions at 1°, 3° and every 5° from 5° to 45°. Labels describe fixed up mapped back into the original cloud frame. C0 and C refit the plane. Only 1°, 3°, 5° and 10° overlap with the gravity test.
 
 #### Small rotations
 
@@ -168,7 +173,8 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 | Lecture Room | 0/10 | 10/10 | 7/10 | 10/10 | 10/10 | 10/10 | 10/10 |
 | Living Room | 0/10 | 10/10 | 0/10 | 0/10 | 10/10 | 10/10 | 10/10 |
 | Classroom | 0/10 | 10/10 | 0/10 | 0/10 | 10/10 | 10/10 | 10/10 |
-| Total | 0/40 | 40/40 | 15/40 | 20/40 | 40/40 | 40/40 | 40/40 |
+| Stairs | 0/10 | 10/10 | 3/10 | 7/10 | 10/10 | 10/10 | 10/10 |
+| Total | 0/50 | 50/50 | 18/50 | 27/50 | 50/50 | 50/50 | 50/50 |
 
 #### Wide rotations
 
@@ -178,7 +184,8 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 | Lecture Room | 0/18 | 18/18 | 4/18 | 7/18 | 18/18 | 18/18 | 18/18 |
 | Living Room | 0/18 | 18/18 | 0/18 | 0/18 | 18/18 | 18/18 | 18/18 |
 | Classroom | 0/18 | 18/18 | 0/18 | 0/18 | 18/18 | 18/18 | 18/18 |
-| Total | 0/72 | 72/72 | 9/72 | 14/72 | 72/72 | 72/72 | 72/72 |
+| Stairs | 0/18 | 18/18 | 0/18 | 3/18 | 18/18 | 18/18 | 18/18 |
+| Total | 0/90 | 90/90 | 9/90 | 17/90 | 90/90 | 90/90 | 90/90 |
 
 #### Gravity offsets
 
@@ -188,7 +195,19 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 | Lecture Room | — | 4/16 | 16/16 | 16/16 | 10/16 | 16/16 | 10/16 |
 | Living Room | — | 4/16 | 16/16 | 16/16 | 1/16 | 1/16 | 1/16 |
 | Classroom | — | 4/16 | 16/16 | 16/16 | 1/16 | 3/16 | 3/16 |
-| Total | — | 16/64 | 64/64 | 64/64 | 18/64 | 33/64 | 22/64 |
+| Stairs | — | 4/16 | 16/16 | 16/16 | 4/16 | 11/16 | 4/16 |
+| Total | — | 20/80 | 80/80 | 80/80 | 22/80 | 44/80 | 26/80 |
+
+#### Cloud-only rotation (fixed gravity)
+
+| Scene | A | B | C0 | C | D0 | D | E |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lounge | 4/44 | 4/44 | 23/44 | 25/44 | 10/44 | 20/44 | 8/44 |
+| Lecture Room | 4/44 | 4/44 | 13/44 | 24/44 | 14/44 | 26/44 | 10/44 |
+| Living Room | 4/44 | 4/44 | 0/44 | 0/44 | 3/44 | 1/44 | 1/44 |
+| Classroom | 4/44 | 4/44 | 2/44 | 4/44 | 2/44 | 5/44 | 3/44 |
+| Stairs | 4/44 | 4/44 | 7/44 | 18/44 | 6/44 | 19/44 | 4/44 |
+| Total | 20/220 | 20/220 | 45/220 | 71/220 | 35/220 | 71/220 | 26/220 |
 
 #### Baseline plane corrections (degrees)
 
@@ -198,19 +217,23 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 | Lecture Room | 14.3171 | 12.7064 | 4.7939 | 1.8235 | D |
 | Living Room | 4.833 | 3.8077 | 3.7202 | 3.8792 | D |
 | Classroom | 1.8881 | 1.6409 | 2.5293 | 1.3111 | D |
+| Stairs | 12.5268 | 16.0926 | 9.7064 | 6.7027 | B |
 
 C0 and C correct A. D0 and D correct B. These angles describe the requested correction, not the remaining tilt.
 
 #### What changed across scenes
 
-- **SVD refinement.** Under gravity offsets, D improved on D0 by 15 passes overall. In Living Room both passed 1/16. D produced no plane in five trials and exceeded 2° in ten others.
+- **SVD refinement.** Under gravity offsets, D improved on D0 by 22 passes overall. In Living Room both passed 1/16. D produced no plane in five trials and exceeded 2° in ten others.
 - **Classroom reruns.** Previously C0 failed its reliability check and C had too few inliers. Both now have baselines. C proposed a 1.6409° correction and D proposed 1.3111°. E selected D. These corrections do not measure absolute accuracy.
 - **Joint rotations.** In Classroom, C returned no valid plane in 28 trials. D passed all 28. The sole valid C0 fit drifted 3.63°, above the 2° threshold.
 - **Gravity offsets.** Classroom D passed 3/16, down from 5/16 previously. All three valid outputs passed and 13 fits failed. E selected D once and B 15 times (13 failed fits, two corrections above 5°). C0 and C ignore gravity and remain fixed in this test.
+- **Stairs.** E selected B because the baseline D correction of 6.7027° exceeded 5°. Under cloud-only rotation, D passed 19/44 and E passed 4/44.
 
 These trials measure repeatability relative to each method’s original direction. Absolute leveling accuracy requires an independent vertical reference.
 
-[Summary](alignment-results.csv) · [Trials](docs/alignment-trials.csv) · [Baseline corrections](docs/alignment-baselines.csv)
+[Summary](alignment-results.csv) · [Trials](docs/alignment-trials.csv) · [Baseline corrections](docs/alignment-baselines.csv) · [Cloud CSV](docs/cloud-by-angle.csv)
+
+All five scenes have per-angle cloud summaries. The trials file covers all three earlier tests and only Stairs for cloud-only rotation, the sole scene with individual cloud trials available. Use the summary for complete totals.
 
 ## Outputs
 
