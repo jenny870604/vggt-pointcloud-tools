@@ -27,7 +27,7 @@ Already have a point cloud and GeoCalib parameters? Skip to [Compare seven align
 
 ![Pass counts by method across four scenes](docs/alignment-summary.svg)
 
-With gravity offsets, D passed **35/64** trials, D0 **19/64** and E **22/64**. D passed 16/16 in Lecture Room and 5/16 in the self-collected Classroom.
+Under gravity offsets, D passed **33/64** trials, D0 **18/64** and E **22/64**. D passed 16/16 in Lecture Room and 3/16 in Classroom.
 
 [VGGT source and license notes](docs/vggt-source.md)
 <!-- /alignment-overview -->
@@ -156,7 +156,7 @@ Omit `--roll` and `--pitch` to enter angles interactively. Each run writes the s
 
 These tests use `--tol 0.012` (the default for `run_all.py` is 0.012) and `--max-angle 5`. After mapping back to the original frame, a trial passes if the vertical direction stays within 2° of that method’s unperturbed direction. Failed fits count against the success rate. Mean errors include valid outputs only. Cells show passes / trials.
 
-**N/A** indicates a missing unperturbed baseline. Classroom C0 and C have no reference for drift, so their totals cover three scenes. CSVs retain trial counts and fit status with blank scores for unavailable comparisons. Missing fits with an available baseline still count as failures.
+The four-scene totals include only the Classroom rerun with a different first image. The earlier reconstruction is retained for context. These two runs do not isolate the effect of the first image.
 
 Small rotations use ten angle pairs. The wide sweep tests each axis separately from 5° to 45° in 5° steps. Both rotate the cloud and gravity together, so B should have near-zero drift. Gravity trials keep the cloud fixed and tilt the estimated up vector by 1°, 3°, 5° or 10° in four directions. A was omitted. C0 and C ignore gravity and serve as fixed controls.
 
@@ -167,8 +167,8 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 | Lounge | 0/10 | 10/10 | 8/10 | 10/10 | 10/10 | 10/10 | 10/10 |
 | Lecture Room | 0/10 | 10/10 | 7/10 | 10/10 | 10/10 | 10/10 | 10/10 |
 | Living Room | 0/10 | 10/10 | 0/10 | 0/10 | 10/10 | 10/10 | 10/10 |
-| Classroom | 0/10 | 10/10 | N/A | N/A | 10/10 | 10/10 | 10/10 |
-| Total | 0/40 | 40/40 | 15/30 | 20/30 | 40/40 | 40/40 | 40/40 |
+| Classroom | 0/10 | 10/10 | 0/10 | 0/10 | 10/10 | 10/10 | 10/10 |
+| Total | 0/40 | 40/40 | 15/40 | 20/40 | 40/40 | 40/40 | 40/40 |
 
 #### Wide rotations
 
@@ -177,8 +177,8 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 | Lounge | 0/18 | 18/18 | 5/18 | 7/18 | 18/18 | 18/18 | 18/18 |
 | Lecture Room | 0/18 | 18/18 | 4/18 | 7/18 | 18/18 | 18/18 | 18/18 |
 | Living Room | 0/18 | 18/18 | 0/18 | 0/18 | 18/18 | 18/18 | 18/18 |
-| Classroom | 0/18 | 18/18 | N/A | N/A | 18/18 | 18/18 | 18/18 |
-| Total | 0/72 | 72/72 | 9/54 | 14/54 | 72/72 | 72/72 | 72/72 |
+| Classroom | 0/18 | 18/18 | 0/18 | 0/18 | 18/18 | 18/18 | 18/18 |
+| Total | 0/72 | 72/72 | 9/72 | 14/72 | 72/72 | 72/72 | 72/72 |
 
 #### Gravity offsets
 
@@ -187,8 +187,8 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 | Lounge | — | 4/16 | 16/16 | 16/16 | 6/16 | 13/16 | 8/16 |
 | Lecture Room | — | 4/16 | 16/16 | 16/16 | 10/16 | 16/16 | 10/16 |
 | Living Room | — | 4/16 | 16/16 | 16/16 | 1/16 | 1/16 | 1/16 |
-| Classroom | — | 4/16 | N/A | N/A | 2/16 | 5/16 | 3/16 |
-| Total | — | 16/64 | 48/48 | 48/48 | 19/64 | 35/64 | 22/64 |
+| Classroom | — | 4/16 | 16/16 | 16/16 | 1/16 | 3/16 | 3/16 |
+| Total | — | 16/64 | 64/64 | 64/64 | 18/64 | 33/64 | 22/64 |
 
 #### Baseline plane corrections (degrees)
 
@@ -197,14 +197,16 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 | Lounge | 12.7014 | 10.5889 | 2.7758 | 1.6462 | D |
 | Lecture Room | 14.3171 | 12.7064 | 4.7939 | 1.8235 | D |
 | Living Room | 4.833 | 3.8077 | 3.7202 | 3.8792 | D |
-| Classroom | N/A | N/A | 3.8137 | 2.8596 | D |
+| Classroom | 1.8881 | 1.6409 | 2.5293 | 1.3111 | D |
 
 C0 and C correct A. D0 and D correct B. These angles describe the requested correction, not the remaining tilt.
 
 #### What changed across scenes
 
-- **SVD refinement.** Under gravity offsets, D improved on D0 by 16 passes overall. In Living Room both passed 1/16. D produced no plane in five trials and exceeded 2° in ten others.
-- **Self-collected Classroom.** C0 failed the plane reliability check and C had too few inliers. E selected D at baseline (2.8596° correction, below 5°). Under gravity offsets, all five valid D outputs passed and 11 fits failed. E selected D three times and fell back to B 13 times (11 failed fits and two corrections above the limit). E passed 3/16.
+- **SVD refinement.** Under gravity offsets, D improved on D0 by 15 passes overall. In Living Room both passed 1/16. D produced no plane in five trials and exceeded 2° in ten others.
+- **Classroom reruns.** Previously C0 failed its reliability check and C had too few inliers. Both now have baselines. C proposed a 1.6409° correction and D proposed 1.3111°. E selected D. These corrections do not measure absolute accuracy.
+- **Joint rotations.** In Classroom, C returned no valid plane in 28 trials. D passed all 28. The sole valid C0 fit drifted 3.63°, above the 2° threshold.
+- **Gravity offsets.** Classroom D passed 3/16, down from 5/16 previously. All three valid outputs passed and 13 fits failed. E selected D once and B 15 times (13 failed fits, two corrections above 5°). C0 and C ignore gravity and remain fixed in this test.
 
 These trials measure repeatability relative to each method’s original direction. Absolute leveling accuracy requires an independent vertical reference.
 

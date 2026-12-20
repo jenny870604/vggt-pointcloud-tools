@@ -876,294 +876,294 @@ Living Room,small,-10,-10,,,D0,OK,6.003206398070058e-14,1
 Living Room,small,-10,-10,,,D,OK,5.7381859392251534e-15,1
 Living Room,small,-10,-10,,,E,D,5.7381859392251534e-15,1
 Classroom,small,5,0,,,A,input,5.0,0
-Classroom,small,5,0,,,B,gravity,3.975723683846805e-16,1
-Classroom,small,5,0,,,C0,平面可靠度不足,,
-Classroom,small,5,0,,,C,候選點不足,,
-Classroom,small,5,0,,,D0,OK,9.574769744927432e-15,1
-Classroom,small,5,0,,,D,OK,2.187063671537716e-15,1
-Classroom,small,5,0,,,E,D,2.187063671537716e-15,1
+Classroom,small,5,0,,,B,gravity,1.192724245767859e-15,1
+Classroom,small,5,0,,,C0,平面可靠度不足,,0
+Classroom,small,5,0,,,C,候選點不足,,0
+Classroom,small,5,0,,,D0,OK,8.891561798908942e-16,1
+Classroom,small,5,0,,,D,OK,1.2093035323682913e-15,1
+Classroom,small,5,0,,,E,D,1.2093035323682913e-15,1
 Classroom,small,-5,0,,,A,input,5.0,0
-Classroom,small,-5,0,,,B,gravity,0.0,1
-Classroom,small,-5,0,,,C0,平面可靠度不足,,
-Classroom,small,-5,0,,,C,候選點不足,,
-Classroom,small,-5,0,,,D0,OK,3.997453525100121e-15,1
-Classroom,small,-5,0,,,D,OK,4.97061051375224e-15,1
-Classroom,small,-5,0,,,E,D,4.97061051375224e-15,1
+Classroom,small,-5,0,,,B,gravity,6.212020862233431e-18,1
+Classroom,small,-5,0,,,C0,平面可靠度不足,,0
+Classroom,small,-5,0,,,C,候選點不足,,0
+Classroom,small,-5,0,,,D0,OK,1.0194420705092936e-14,1
+Classroom,small,-5,0,,,D,OK,2.39381334220559e-15,1
+Classroom,small,-5,0,,,E,D,2.39381334220559e-15,1
 Classroom,small,10,0,,,A,input,10.0,0
-Classroom,small,10,0,,,B,gravity,1.0245127265411572e-16,1
-Classroom,small,10,0,,,C0,平面可靠度不足,,
-Classroom,small,10,0,,,C,候選點不足,,
-Classroom,small,10,0,,,D0,OK,5.650644849876114e-15,1
-Classroom,small,10,0,,,D,OK,9.742476915796189e-15,1
-Classroom,small,10,0,,,E,D,9.742476915796189e-15,1
+Classroom,small,10,0,,,B,gravity,1.5902774473681604e-15,1
+Classroom,small,10,0,,,C0,平面可靠度不足,,0
+Classroom,small,10,0,,,C,候選點不足,,0
+Classroom,small,10,0,,,D0,OK,9.348549119980376e-15,1
+Classroom,small,10,0,,,D,OK,8.196337220880202e-16,1
+Classroom,small,10,0,,,E,D,8.196337220880202e-16,1
 Classroom,small,-10,0,,,A,input,10.0,0
-Classroom,small,-10,0,,,B,gravity,4.975879362402729e-16,1
-Classroom,small,-10,0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,small,-10,0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,small,-10,0,,,D0,OK,9.425983802366281e-15,1
-Classroom,small,-10,0,,,D,OK,1.0554323992174144e-14,1
-Classroom,small,-10,0,,,E,D,1.0554323992174144e-14,1
+Classroom,small,-10,0,,,B,gravity,6.212020862233431e-18,1
+Classroom,small,-10,0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,small,-10,0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,small,-10,0,,,D0,OK,8.916934689854335e-15,1
+Classroom,small,-10,0,,,D,OK,1.1591204801764705e-15,1
+Classroom,small,-10,0,,,E,D,1.1591204801764705e-15,1
 Classroom,small,0,5,,,A,input,5.0,0
-Classroom,small,0,5,,,B,gravity,1.739521828258344e-16,1
-Classroom,small,0,5,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,small,0,5,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,small,0,5,,,D0,OK,3.9776341346405375e-16,1
-Classroom,small,0,5,,,D,OK,1.8005968689996773e-15,1
-Classroom,small,0,5,,,E,D,1.8005968689996773e-15,1
+Classroom,small,0,5,,,B,gravity,4.975073477889234e-17,1
+Classroom,small,0,5,,,C0,平面可靠度不足,,0
+Classroom,small,0,5,,,C,候選點不足,,0
+Classroom,small,0,5,,,D0,OK,6.572254219638959e-15,1
+Classroom,small,0,5,,,D,OK,4.446696269816806e-16,1
+Classroom,small,0,5,,,E,D,4.446696269816806e-16,1
 Classroom,small,0,-5,,,A,input,5.0,0
-Classroom,small,0,-5,,,B,gravity,2.2366004829421777e-16,1
-Classroom,small,0,-5,,,C0,平面可靠度不足,,
-Classroom,small,0,-5,,,C,候選點不足,,
-Classroom,small,0,-5,,,D0,OK,3.556315482522424e-15,1
-Classroom,small,0,-5,,,D,OK,4.873745077384174e-15,1
-Classroom,small,0,-5,,,E,D,4.873745077384174e-15,1
+Classroom,small,0,-5,,,B,gravity,6.03415974723146e-16,1
+Classroom,small,0,-5,,,C0,平面可靠度不足,,0
+Classroom,small,0,-5,,,C,候選點不足,,0
+Classroom,small,0,-5,,,D0,OK,6.770706640680103e-15,1
+Classroom,small,0,-5,,,D,OK,1.3808059236010739e-15,1
+Classroom,small,0,-5,,,E,D,1.3808059236010739e-15,1
 Classroom,small,0,10,,,A,input,10.0,0
-Classroom,small,0,10,,,B,gravity,8.2607068560541e-16,1
-Classroom,small,0,10,,,C0,平面可靠度不足,,
-Classroom,small,0,10,,,C,候選點不足,,
-Classroom,small,0,10,,,D0,OK,2.5457161633227608e-15,1
-Classroom,small,0,10,,,D,OK,3.332446682968943e-15,1
-Classroom,small,0,10,,,E,D,3.332446682968943e-15,1
+Classroom,small,0,10,,,B,gravity,1.0024796214371994e-15,1
+Classroom,small,0,10,,,C0,平面可靠度不足,,0
+Classroom,small,0,10,,,C,候選點不足,,0
+Classroom,small,0,10,,,D0,OK,9.019178436634822e-15,1
+Classroom,small,0,10,,,D,OK,1.2921040725247747e-15,1
+Classroom,small,0,10,,,E,D,1.2921040725247747e-15,1
 Classroom,small,0,-10,,,A,input,10.0,0
-Classroom,small,0,-10,,,B,gravity,2.6764007253525847e-16,1
-Classroom,small,0,-10,,,C0,OK,,
-Classroom,small,0,-10,,,C,OK,,
-Classroom,small,0,-10,,,D0,OK,4.533055960758226e-15,1
-Classroom,small,0,-10,,,D,OK,1.4059629915301392e-15,1
-Classroom,small,0,-10,,,E,D,1.4059629915301392e-15,1
+Classroom,small,0,-10,,,B,gravity,5.223123016438912e-16,1
+Classroom,small,0,-10,,,C0,平面可靠度不足,,0
+Classroom,small,0,-10,,,C,候選點不足,,0
+Classroom,small,0,-10,,,D0,OK,6.608328990145941e-15,1
+Classroom,small,0,-10,,,D,OK,1.292115272000723e-15,1
+Classroom,small,0,-10,,,E,D,1.292115272000723e-15,1
 Classroom,small,10,10,,,A,input,14.106044260566367,0
-Classroom,small,10,10,,,B,gravity,2.5204600043873252e-15,1
-Classroom,small,10,10,,,C0,OK,,
-Classroom,small,10,10,,,C,OK,,
-Classroom,small,10,10,,,D0,OK,2.3185072794279287e-15,1
-Classroom,small,10,10,,,D,OK,7.962715571238163e-15,1
-Classroom,small,10,10,,,E,D,7.962715571238163e-15,1
+Classroom,small,10,10,,,B,gravity,2.808246131150786e-15,1
+Classroom,small,10,10,,,C0,平面可靠度不足,,0
+Classroom,small,10,10,,,C,候選點不足,,0
+Classroom,small,10,10,,,D0,OK,2.6772584779673002e-15,1
+Classroom,small,10,10,,,D,OK,2.189109453293912e-15,1
+Classroom,small,10,10,,,E,D,2.189109453293912e-15,1
 Classroom,small,-10,-10,,,A,input,14.106044260566367,0
-Classroom,small,-10,-10,,,B,gravity,2.123109931352873e-16,1
-Classroom,small,-10,-10,,,C0,平面可靠度不足,,
-Classroom,small,-10,-10,,,C,候選點不足,,
-Classroom,small,-10,-10,,,D0,OK,4.853095329447776e-15,1
-Classroom,small,-10,-10,,,D,OK,1.3810149503649775e-14,1
-Classroom,small,-10,-10,,,E,D,1.3810149503649775e-14,1
+Classroom,small,-10,-10,,,B,gravity,2.0073991512642186e-15,1
+Classroom,small,-10,-10,,,C0,平面可靠度不足,,0
+Classroom,small,-10,-10,,,C,候選點不足,,0
+Classroom,small,-10,-10,,,D0,OK,6.521452054722952e-15,1
+Classroom,small,-10,-10,,,D,OK,1.7101908923832067e-15,1
+Classroom,small,-10,-10,,,E,D,1.7101908923832067e-15,1
 Classroom,wide,5.0,0.0,,,A,input,5.0,0
-Classroom,wide,5.0,0.0,,,B,gravity,3.975723683846805e-16,1
-Classroom,wide,5.0,0.0,,,C0,平面可靠度不足,,
-Classroom,wide,5.0,0.0,,,C,候選點不足,,
-Classroom,wide,5.0,0.0,,,D0,OK,9.574769744927432e-15,1
-Classroom,wide,5.0,0.0,,,D,OK,2.187063671537716e-15,1
-Classroom,wide,5.0,0.0,,,E,D,2.187063671537716e-15,1
+Classroom,wide,5.0,0.0,,,B,gravity,1.192724245767859e-15,1
+Classroom,wide,5.0,0.0,,,C0,平面可靠度不足,,0
+Classroom,wide,5.0,0.0,,,C,候選點不足,,0
+Classroom,wide,5.0,0.0,,,D0,OK,8.891561798908942e-16,1
+Classroom,wide,5.0,0.0,,,D,OK,1.2093035323682913e-15,1
+Classroom,wide,5.0,0.0,,,E,D,1.2093035323682913e-15,1
 Classroom,wide,10.0,0.0,,,A,input,10.0,0
-Classroom,wide,10.0,0.0,,,B,gravity,1.0245127265411572e-16,1
-Classroom,wide,10.0,0.0,,,C0,平面可靠度不足,,
-Classroom,wide,10.0,0.0,,,C,候選點不足,,
-Classroom,wide,10.0,0.0,,,D0,OK,5.650644849876114e-15,1
-Classroom,wide,10.0,0.0,,,D,OK,9.742476915796189e-15,1
-Classroom,wide,10.0,0.0,,,E,D,9.742476915796189e-15,1
+Classroom,wide,10.0,0.0,,,B,gravity,1.5902774473681604e-15,1
+Classroom,wide,10.0,0.0,,,C0,平面可靠度不足,,0
+Classroom,wide,10.0,0.0,,,C,候選點不足,,0
+Classroom,wide,10.0,0.0,,,D0,OK,9.348549119980376e-15,1
+Classroom,wide,10.0,0.0,,,D,OK,8.196337220880202e-16,1
+Classroom,wide,10.0,0.0,,,E,D,8.196337220880202e-16,1
 Classroom,wide,15.0,0.0,,,A,input,14.999999999999998,0
-Classroom,wide,15.0,0.0,,,B,gravity,1.391726698366479e-15,1
-Classroom,wide,15.0,0.0,,,C0,OK,,
-Classroom,wide,15.0,0.0,,,C,OK,,
-Classroom,wide,15.0,0.0,,,D0,OK,4.642420702951409e-15,1
-Classroom,wide,15.0,0.0,,,D,OK,7.38032261939217e-15,1
-Classroom,wide,15.0,0.0,,,E,D,7.38032261939217e-15,1
+Classroom,wide,15.0,0.0,,,B,gravity,1.987856619142217e-15,1
+Classroom,wide,15.0,0.0,,,C0,平面可靠度不足,,0
+Classroom,wide,15.0,0.0,,,C,候選點不足,,0
+Classroom,wide,15.0,0.0,,,D0,OK,9.942739155881283e-16,1
+Classroom,wide,15.0,0.0,,,D,OK,1.9978794930509887e-15,1
+Classroom,wide,15.0,0.0,,,E,D,1.9978794930509887e-15,1
 Classroom,wide,20.0,0.0,,,A,input,20.0,0
-Classroom,wide,20.0,0.0,,,B,gravity,3.983498111029601e-16,1
-Classroom,wide,20.0,0.0,,,C0,平面可靠度不足,,
-Classroom,wide,20.0,0.0,,,C,候選點不足,,
-Classroom,wide,20.0,0.0,,,D0,OK,4.787368751232941e-15,1
-Classroom,wide,20.0,0.0,,,D,OK,1.406498102550052e-15,1
-Classroom,wide,20.0,0.0,,,E,D,1.406498102550052e-15,1
+Classroom,wide,20.0,0.0,,,B,gravity,3.9761805318681435e-16,1
+Classroom,wide,20.0,0.0,,,C0,平面可靠度不足,,0
+Classroom,wide,20.0,0.0,,,C,候選點不足,,0
+Classroom,wide,20.0,0.0,,,D0,OK,6.901063119143819e-15,1
+Classroom,wide,20.0,0.0,,,D,OK,9.379945803662049e-16,1
+Classroom,wide,20.0,0.0,,,E,D,9.379945803662049e-16,1
 Classroom,wide,25.0,0.0,,,A,input,25.0,0
-Classroom,wide,25.0,0.0,,,B,gravity,6.957516446731909e-16,1
-Classroom,wide,25.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,25.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,25.0,0.0,,,D0,OK,3.9776341346405375e-16,1
-Classroom,wide,25.0,0.0,,,D,OK,8.891873729522694e-16,1
-Classroom,wide,25.0,0.0,,,E,D,8.891873729522694e-16,1
+Classroom,wide,25.0,0.0,,,B,gravity,1.5902775303075788e-15,1
+Classroom,wide,25.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,25.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,25.0,0.0,,,D0,OK,1.2549378519341034e-14,1
+Classroom,wide,25.0,0.0,,,D,OK,5.965561827229814e-16,1
+Classroom,wide,25.0,0.0,,,E,D,5.965561827229814e-16,1
 Classroom,wide,30.0,0.0,,,A,input,29.999999999999996,0
-Classroom,wide,30.0,0.0,,,B,gravity,2.4851116477135302e-17,1
-Classroom,wide,30.0,0.0,,,C0,平面可靠度不足,,
-Classroom,wide,30.0,0.0,,,C,候選點不足,,
-Classroom,wide,30.0,0.0,,,D0,OK,5.62796748219723e-16,1
-Classroom,wide,30.0,0.0,,,D,OK,2.3194058805446535e-15,1
-Classroom,wide,30.0,0.0,,,E,D,2.3194058805446535e-15,1
+Classroom,wide,30.0,0.0,,,B,gravity,3.9761786363416483e-16,1
+Classroom,wide,30.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,30.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,30.0,0.0,,,D0,OK,2.89022615498782e-15,1
+Classroom,wide,30.0,0.0,,,D,OK,4.378175938592687e-15,1
+Classroom,wide,30.0,0.0,,,E,D,4.378175938592687e-15,1
 Classroom,wide,35.0,0.0,,,A,input,35.0,0
-Classroom,wide,35.0,0.0,,,B,gravity,3.975722186208876e-15,1
-Classroom,wide,35.0,0.0,,,C0,平面可靠度不足,,
-Classroom,wide,35.0,0.0,,,C,候選點不足,,
-Classroom,wide,35.0,0.0,,,D0,OK,5.310053455715651e-15,1
-Classroom,wide,35.0,0.0,,,D,OK,1.2576082429985367e-15,1
-Classroom,wide,35.0,0.0,,,E,D,1.2576082429985367e-15,1
+Classroom,wide,35.0,0.0,,,B,gravity,1.5902775303075788e-15,1
+Classroom,wide,35.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,35.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,35.0,0.0,,,D0,OK,8.290981573245377e-15,1
+Classroom,wide,35.0,0.0,,,D,OK,3.0230593851494867e-15,1
+Classroom,wide,35.0,0.0,,,E,D,3.0230593851494867e-15,1
 Classroom,wide,40.0,0.0,,,A,input,40.0,0
-Classroom,wide,40.0,0.0,,,B,gravity,5.0690461951779486e-15,1
-Classroom,wide,40.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,40.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,40.0,0.0,,,D0,OK,4.533055960758226e-15,1
-Classroom,wide,40.0,0.0,,,D,OK,3.798283757918693e-15,1
-Classroom,wide,40.0,0.0,,,E,D,3.798283757918693e-15,1
+Classroom,wide,40.0,0.0,,,B,gravity,5.565971559193462e-15,1
+Classroom,wide,40.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,40.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,40.0,0.0,,,D0,OK,7.397083829376956e-15,1
+Classroom,wide,40.0,0.0,,,D,OK,2.1957890162135622e-15,1
+Classroom,wide,40.0,0.0,,,E,D,2.1957890162135622e-15,1
 Classroom,wide,45.0,0.0,,,A,input,44.99999999999999,0
-Classroom,wide,45.0,0.0,,,B,gravity,2.385565171017951e-15,1
-Classroom,wide,45.0,0.0,,,C0,平面可靠度不足,,
-Classroom,wide,45.0,0.0,,,C,候選點不足,,
-Classroom,wide,45.0,0.0,,,D0,OK,4.155503021097463e-15,1
-Classroom,wide,45.0,0.0,,,D,OK,8.154450481799493e-15,1
-Classroom,wide,45.0,0.0,,,E,D,8.154450481799493e-15,1
+Classroom,wide,45.0,0.0,,,B,gravity,3.9756952475872645e-16,1
+Classroom,wide,45.0,0.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,45.0,0.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,45.0,0.0,,,D0,OK,2.7911560946462228e-15,1
+Classroom,wide,45.0,0.0,,,D,OK,5.168895047596848e-15,1
+Classroom,wide,45.0,0.0,,,E,D,5.168895047596848e-15,1
 Classroom,wide,0.0,5.0,,,A,input,5.0,0
-Classroom,wide,0.0,5.0,,,B,gravity,1.739521828258344e-16,1
-Classroom,wide,0.0,5.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,5.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,5.0,,,D0,OK,3.9776341346405375e-16,1
-Classroom,wide,0.0,5.0,,,D,OK,1.8005968689996773e-15,1
-Classroom,wide,0.0,5.0,,,E,D,1.8005968689996773e-15,1
+Classroom,wide,0.0,5.0,,,B,gravity,4.975073477889234e-17,1
+Classroom,wide,0.0,5.0,,,C0,平面可靠度不足,,0
+Classroom,wide,0.0,5.0,,,C,候選點不足,,0
+Classroom,wide,0.0,5.0,,,D0,OK,6.572254219638959e-15,1
+Classroom,wide,0.0,5.0,,,D,OK,4.446696269816806e-16,1
+Classroom,wide,0.0,5.0,,,E,D,4.446696269816806e-16,1
 Classroom,wide,0.0,10.0,,,A,input,10.0,0
-Classroom,wide,0.0,10.0,,,B,gravity,8.2607068560541e-16,1
-Classroom,wide,0.0,10.0,,,C0,平面可靠度不足,,
-Classroom,wide,0.0,10.0,,,C,候選點不足,,
-Classroom,wide,0.0,10.0,,,D0,OK,2.5457161633227608e-15,1
-Classroom,wide,0.0,10.0,,,D,OK,3.332446682968943e-15,1
-Classroom,wide,0.0,10.0,,,E,D,3.332446682968943e-15,1
+Classroom,wide,0.0,10.0,,,B,gravity,1.0024796214371994e-15,1
+Classroom,wide,0.0,10.0,,,C0,平面可靠度不足,,0
+Classroom,wide,0.0,10.0,,,C,候選點不足,,0
+Classroom,wide,0.0,10.0,,,D0,OK,9.019178436634822e-15,1
+Classroom,wide,0.0,10.0,,,D,OK,1.2921040725247747e-15,1
+Classroom,wide,0.0,10.0,,,E,D,1.2921040725247747e-15,1
 Classroom,wide,0.0,15.0,,,A,input,14.999999999999998,0
-Classroom,wide,0.0,15.0,,,B,gravity,2.6341945415115083e-15,1
-Classroom,wide,0.0,15.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,15.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,15.0,,,D0,OK,6.210430381285071e-15,1
-Classroom,wide,0.0,15.0,,,D,OK,6.6084019832394505e-15,1
-Classroom,wide,0.0,15.0,,,E,D,6.6084019832394505e-15,1
+Classroom,wide,0.0,15.0,,,B,gravity,2.518818994240745e-15,1
+Classroom,wide,0.0,15.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,15.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,15.0,,,D0,OK,1.0378219698887756e-14,1
+Classroom,wide,0.0,15.0,,,D,OK,1.8005968689996773e-15,1
+Classroom,wide,0.0,15.0,,,E,D,1.8005968689996773e-15,1
 Classroom,wide,0.0,20.0,,,A,input,20.0,0
-Classroom,wide,0.0,20.0,,,B,gravity,2.6093434293932702e-15,1
-Classroom,wide,0.0,20.0,,,C0,OK,,
-Classroom,wide,0.0,20.0,,,C,OK,,
-Classroom,wide,0.0,20.0,,,D0,OK,7.891613996184172e-15,1
-Classroom,wide,0.0,20.0,,,D,OK,4.572996783670204e-15,1
-Classroom,wide,0.0,20.0,,,E,D,4.572996783670204e-15,1
+Classroom,wide,0.0,20.0,,,B,gravity,3.544255968372464e-16,1
+Classroom,wide,0.0,20.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,20.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,20.0,,,D0,OK,3.777063215312718e-15,1
+Classroom,wide,0.0,20.0,,,D,OK,2.286785282612485e-15,1
+Classroom,wide,0.0,20.0,,,E,D,2.286785282612485e-15,1
 Classroom,wide,0.0,25.0,,,A,input,25.0,0
-Classroom,wide,0.0,25.0,,,B,gravity,2.037773686861132e-15,1
-Classroom,wide,0.0,25.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,25.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,25.0,,,D0,OK,2.0290784280181756e-15,1
-Classroom,wide,0.0,25.0,,,D,OK,3.65632181260197e-15,1
-Classroom,wide,0.0,25.0,,,E,D,3.65632181260197e-15,1
+Classroom,wide,0.0,25.0,,,B,gravity,1.0757315141808426e-15,1
+Classroom,wide,0.0,25.0,,,C0,OK,3.6330280048951322,0
+Classroom,wide,0.0,25.0,,,C,平面可靠度不足,,0
+Classroom,wide,0.0,25.0,,,D0,OK,3.0862965291317267e-15,1
+Classroom,wide,0.0,25.0,,,D,OK,2.8901072396701477e-15,1
+Classroom,wide,0.0,25.0,,,E,D,2.8901072396701477e-15,1
 Classroom,wide,0.0,30.0,,,A,input,29.999999999999996,0
-Classroom,wide,0.0,30.0,,,B,gravity,1.3667994953884962e-15,1
-Classroom,wide,0.0,30.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,30.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,30.0,,,D0,OK,5.650576557783073e-15,1
-Classroom,wide,0.0,30.0,,,D,OK,3.1811612662829237e-15,1
-Classroom,wide,0.0,30.0,,,E,D,3.1811612662829237e-15,1
+Classroom,wide,0.0,30.0,,,B,gravity,1.3471389304779204e-15,1
+Classroom,wide,0.0,30.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,30.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,30.0,,,D0,OK,1.8328725196135253e-15,1
+Classroom,wide,0.0,30.0,,,D,OK,2.8490429876704966e-15,1
+Classroom,wide,0.0,30.0,,,E,D,2.8490429876704966e-15,1
 Classroom,wide,0.0,35.0,,,A,input,35.0,0
-Classroom,wide,0.0,35.0,,,B,gravity,3.677929582044413e-15,1
-Classroom,wide,0.0,35.0,,,C0,平面可靠度不足,,
-Classroom,wide,0.0,35.0,,,C,候選點不足,,
-Classroom,wide,0.0,35.0,,,D0,OK,1.0497785935543897e-14,1
-Classroom,wide,0.0,35.0,,,D,OK,6.2427564495578525e-15,1
-Classroom,wide,0.0,35.0,,,E,D,6.2427564495578525e-15,1
+Classroom,wide,0.0,35.0,,,B,gravity,5.55276738266385e-15,1
+Classroom,wide,0.0,35.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,35.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,35.0,,,D0,OK,3.797837977466755e-15,1
+Classroom,wide,0.0,35.0,,,D,OK,5.0187141067092225e-15,1
+Classroom,wide,0.0,35.0,,,E,D,5.0187141067092225e-15,1
 Classroom,wide,0.0,40.0,,,A,input,40.0,0
-Classroom,wide,0.0,40.0,,,B,gravity,2.51190036340062e-15,1
-Classroom,wide,0.0,40.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,40.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,40.0,,,D0,OK,3.397947020202864e-15,1
-Classroom,wide,0.0,40.0,,,D,OK,2.70536896255702e-15,1
-Classroom,wide,0.0,40.0,,,E,D,2.70536896255702e-15,1
+Classroom,wide,0.0,40.0,,,B,gravity,6.596962201789571e-15,1
+Classroom,wide,0.0,40.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,40.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,40.0,,,D0,OK,6.37366963172333e-15,1
+Classroom,wide,0.0,40.0,,,D,OK,2.6765250804770934e-15,1
+Classroom,wide,0.0,40.0,,,E,D,2.6765250804770934e-15,1
 Classroom,wide,0.0,45.0,,,A,input,44.99999999999999,0
-Classroom,wide,0.0,45.0,,,B,gravity,2.0401903756380686e-15,1
-Classroom,wide,0.0,45.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,45.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,
-Classroom,wide,0.0,45.0,,,D0,OK,8.934682898912366e-15,1
-Classroom,wide,0.0,45.0,,,D,OK,3.036153396636086e-15,1
-Classroom,wide,0.0,45.0,,,E,D,3.036153396636086e-15,1
-Classroom,gravity,,,1.0,+X,B,gravity,1.0000000000000004,1
-Classroom,gravity,,,1.0,+X,C0,平面可靠度不足,,
-Classroom,gravity,,,1.0,+X,C,候選點不足,,
-Classroom,gravity,,,1.0,+X,D0,平面可靠度不足,,0
-Classroom,gravity,,,1.0,+X,D,候選點不足,,0
-Classroom,gravity,,,1.0,+X,E,B: D failed,2.5243582774403768,0
-Classroom,gravity,,,1.0,-X,B,gravity,1.0000000000000002,1
-Classroom,gravity,,,1.0,-X,C0,平面可靠度不足,,
-Classroom,gravity,,,1.0,-X,C,候選點不足,,
-Classroom,gravity,,,1.0,-X,D0,OK,3.25464137520252,0
-Classroom,gravity,,,1.0,-X,D,OK,0.10474780058487233,1
-Classroom,gravity,,,1.0,-X,E,D,0.10474780058487233,1
-Classroom,gravity,,,1.0,+Y,B,gravity,1.0000000000000004,1
-Classroom,gravity,,,1.0,+Y,C0,平面可靠度不足,,
-Classroom,gravity,,,1.0,+Y,C,候選點不足,,
-Classroom,gravity,,,1.0,+Y,D0,OK,1.1021054906661094,1
-Classroom,gravity,,,1.0,+Y,D,OK,0.046720417674821386,1
-Classroom,gravity,,,1.0,+Y,E,D,0.046720417674821386,1
+Classroom,wide,0.0,45.0,,,B,gravity,1.1565547574259125e-15,1
+Classroom,wide,0.0,45.0,,,C0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,45.0,,,C,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,wide,0.0,45.0,,,D0,OK,1.2350913006462947e-14,1
+Classroom,wide,0.0,45.0,,,D,OK,4.056512646497102e-15,1
+Classroom,wide,0.0,45.0,,,E,D,4.056512646497102e-15,1
+Classroom,gravity,,,1.0,+X,B,gravity,1.0,1
+Classroom,gravity,,,1.0,+X,C0,OK,0.0,1
+Classroom,gravity,,,1.0,+X,C,OK,0.0,1
+Classroom,gravity,,,1.0,+X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,1.0,+X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,1.0,+X,E,B: D failed,1.1159873585211724,1
+Classroom,gravity,,,1.0,-X,B,gravity,1.0,1
+Classroom,gravity,,,1.0,-X,C0,OK,0.0,1
+Classroom,gravity,,,1.0,-X,C,OK,0.0,1
+Classroom,gravity,,,1.0,-X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,1.0,-X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,1.0,-X,E,B: D failed,2.0475738869659192,0
+Classroom,gravity,,,1.0,+Y,B,gravity,1.0000000000000002,1
+Classroom,gravity,,,1.0,+Y,C0,OK,0.0,1
+Classroom,gravity,,,1.0,+Y,C,OK,0.0,1
+Classroom,gravity,,,1.0,+Y,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,1.0,+Y,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,1.0,+Y,E,B: D failed,0.7415818291354376,1
 Classroom,gravity,,,1.0,-Y,B,gravity,1.0000000000000002,1
-Classroom,gravity,,,1.0,-Y,C0,平面可靠度不足,,
-Classroom,gravity,,,1.0,-Y,C,候選點不足,,
+Classroom,gravity,,,1.0,-Y,C0,OK,0.0,1
+Classroom,gravity,,,1.0,-Y,C,OK,0.0,1
 Classroom,gravity,,,1.0,-Y,D0,平面可靠度不足,,0
 Classroom,gravity,,,1.0,-Y,D,候選點不足,,0
-Classroom,gravity,,,1.0,-Y,E,B: D failed,2.0475240584353527,0
-Classroom,gravity,,,3.0,+X,B,gravity,3.000000000000001,0
-Classroom,gravity,,,3.0,+X,C0,平面可靠度不足,,
-Classroom,gravity,,,3.0,+X,C,候選點不足,,
+Classroom,gravity,,,1.0,-Y,E,B: D failed,2.2109209930717073,0
+Classroom,gravity,,,3.0,+X,B,gravity,3.0000000000000004,0
+Classroom,gravity,,,3.0,+X,C0,OK,0.0,1
+Classroom,gravity,,,3.0,+X,C,OK,0.0,1
 Classroom,gravity,,,3.0,+X,D0,平面可靠度不足,,0
 Classroom,gravity,,,3.0,+X,D,候選點不足,,0
-Classroom,gravity,,,3.0,+X,E,B: D failed,2.9595949152142653,0
-Classroom,gravity,,,3.0,-X,B,gravity,3.000000000000001,0
-Classroom,gravity,,,3.0,-X,C0,平面可靠度不足,,
-Classroom,gravity,,,3.0,-X,C,候選點不足,,
+Classroom,gravity,,,3.0,+X,E,B: D failed,2.5094503772227346,0
+Classroom,gravity,,,3.0,-X,B,gravity,3.0000000000000004,0
+Classroom,gravity,,,3.0,-X,C0,OK,0.0,1
+Classroom,gravity,,,3.0,-X,C,OK,0.0,1
 Classroom,gravity,,,3.0,-X,D0,平面可靠度不足,,0
 Classroom,gravity,,,3.0,-X,D,候選點不足,,0
-Classroom,gravity,,,3.0,-X,E,B: D failed,5.058024256943635,0
-Classroom,gravity,,,3.0,+Y,B,gravity,3.000000000000001,0
-Classroom,gravity,,,3.0,+Y,C0,平面可靠度不足,,
-Classroom,gravity,,,3.0,+Y,C,候選點不足,,
-Classroom,gravity,,,3.0,+Y,D0,OK,4.018619621400439,0
-Classroom,gravity,,,3.0,+Y,D,OK,0.19413607144864972,1
-Classroom,gravity,,,3.0,+Y,E,B: over limit,5.66823383419201,0
-Classroom,gravity,,,3.0,-Y,B,gravity,3.0000000000000004,0
-Classroom,gravity,,,3.0,-Y,C0,平面可靠度不足,,
-Classroom,gravity,,,3.0,-Y,C,候選點不足,,
-Classroom,gravity,,,3.0,-Y,D0,OK,0.7500911551233571,1
-Classroom,gravity,,,3.0,-Y,D,OK,0.01563484860316227,1
-Classroom,gravity,,,3.0,-Y,E,D,0.01563484860316227,1
-Classroom,gravity,,,5.0,+X,B,gravity,5.000000000000001,0
-Classroom,gravity,,,5.0,+X,C0,平面可靠度不足,,
-Classroom,gravity,,,5.0,+X,C,候選點不足,,
+Classroom,gravity,,,3.0,-X,E,B: D failed,3.8908526015602445,0
+Classroom,gravity,,,3.0,+Y,B,gravity,3.0000000000000013,0
+Classroom,gravity,,,3.0,+Y,C0,OK,0.0,1
+Classroom,gravity,,,3.0,+Y,C,OK,0.0,1
+Classroom,gravity,,,3.0,+Y,D0,OK,1.5454527439248793,1
+Classroom,gravity,,,3.0,+Y,D,OK,4.78769519557587e-15,1
+Classroom,gravity,,,3.0,+Y,E,D,4.78769519557587e-15,1
+Classroom,gravity,,,3.0,-Y,B,gravity,3.000000000000001,0
+Classroom,gravity,,,3.0,-Y,C0,OK,0.0,1
+Classroom,gravity,,,3.0,-Y,C,OK,0.0,1
+Classroom,gravity,,,3.0,-Y,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,3.0,-Y,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,3.0,-Y,E,B: D failed,4.1504166635488975,0
+Classroom,gravity,,,5.0,+X,B,gravity,5.0,0
+Classroom,gravity,,,5.0,+X,C0,OK,0.0,1
+Classroom,gravity,,,5.0,+X,C,OK,0.0,1
 Classroom,gravity,,,5.0,+X,D0,平面可靠度不足,,0
 Classroom,gravity,,,5.0,+X,D,候選點不足,,0
-Classroom,gravity,,,5.0,+X,E,B: D failed,4.375039681715817,0
-Classroom,gravity,,,5.0,-X,B,gravity,5.000000000000003,0
-Classroom,gravity,,,5.0,-X,C0,平面可靠度不足,,
-Classroom,gravity,,,5.0,-X,C,候選點不足,,
-Classroom,gravity,,,5.0,-X,D0,平面可靠度不足,,0
-Classroom,gravity,,,5.0,-X,D,候選點不足,,0
-Classroom,gravity,,,5.0,-X,E,B: D failed,6.868889253159619,0
-Classroom,gravity,,,5.0,+Y,B,gravity,5.000000000000001,0
-Classroom,gravity,,,5.0,+Y,C0,平面可靠度不足,,
-Classroom,gravity,,,5.0,+Y,C,候選點不足,,
-Classroom,gravity,,,5.0,+Y,D0,OK,2.50410475834239,0
-Classroom,gravity,,,5.0,+Y,D,OK,0.0414025101110061,1
-Classroom,gravity,,,5.0,+Y,E,B: over limit,7.621990148310321,0
-Classroom,gravity,,,5.0,-Y,B,gravity,5.000000000000001,0
-Classroom,gravity,,,5.0,-Y,C0,平面可靠度不足,,
-Classroom,gravity,,,5.0,-Y,C,候選點不足,,
-Classroom,gravity,,,5.0,-Y,D0,平面可靠度不足,,0
-Classroom,gravity,,,5.0,-Y,D,候選點不足,,0
-Classroom,gravity,,,5.0,-Y,E,B: D failed,2.8721851695985485,0
-Classroom,gravity,,,10.0,+X,B,gravity,10.000000000000004,0
-Classroom,gravity,,,10.0,+X,C0,平面可靠度不足,,
-Classroom,gravity,,,10.0,+X,C,候選點不足,,
+Classroom,gravity,,,5.0,+X,E,B: D failed,4.398670079481182,0
+Classroom,gravity,,,5.0,-X,B,gravity,5.0,0
+Classroom,gravity,,,5.0,-X,C0,OK,0.0,1
+Classroom,gravity,,,5.0,-X,C,OK,0.0,1
+Classroom,gravity,,,5.0,-X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,5.0,-X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,5.0,-X,E,B: D failed,5.838146276130303,0
+Classroom,gravity,,,5.0,+Y,B,gravity,5.000000000000002,0
+Classroom,gravity,,,5.0,+Y,C0,OK,0.0,1
+Classroom,gravity,,,5.0,+Y,C,OK,0.0,1
+Classroom,gravity,,,5.0,+Y,D0,平面可靠度不足,,0
+Classroom,gravity,,,5.0,+Y,D,候選點不足,,0
+Classroom,gravity,,,5.0,+Y,E,B: D failed,3.983988516674822,0
+Classroom,gravity,,,5.0,-Y,B,gravity,5.0,0
+Classroom,gravity,,,5.0,-Y,C0,OK,0.0,1
+Classroom,gravity,,,5.0,-Y,C,OK,0.0,1
+Classroom,gravity,,,5.0,-Y,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,5.0,-Y,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
+Classroom,gravity,,,5.0,-Y,E,B: D failed,6.12889088462426,0
+Classroom,gravity,,,10.0,+X,B,gravity,10.0,0
+Classroom,gravity,,,10.0,+X,C0,OK,0.0,1
+Classroom,gravity,,,10.0,+X,C,OK,0.0,1
 Classroom,gravity,,,10.0,+X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
 Classroom,gravity,,,10.0,+X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
-Classroom,gravity,,,10.0,+X,E,B: D failed,8.948366442851416,0
-Classroom,gravity,,,10.0,-X,B,gravity,10.000000000000004,0
-Classroom,gravity,,,10.0,-X,C0,平面可靠度不足,,
-Classroom,gravity,,,10.0,-X,C,候選點不足,,
-Classroom,gravity,,,10.0,-X,D0,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
-Classroom,gravity,,,10.0,-X,D,找不到可信的下方平面，請檢查原始方向或調整 --tol,,0
-Classroom,gravity,,,10.0,-X,E,B: D failed,11.668525542469213,0
-Classroom,gravity,,,10.0,+Y,B,gravity,9.999999999999998,0
-Classroom,gravity,,,10.0,+Y,C0,平面可靠度不足,,
-Classroom,gravity,,,10.0,+Y,C,候選點不足,,
-Classroom,gravity,,,10.0,+Y,D0,平面可靠度不足,,0
-Classroom,gravity,,,10.0,+Y,D,候選點不足,,0
-Classroom,gravity,,,10.0,+Y,E,B: D failed,12.569898014093619,0
+Classroom,gravity,,,10.0,+X,E,B: D failed,9.325850965811739,0
+Classroom,gravity,,,10.0,-X,B,gravity,9.999999999999998,0
+Classroom,gravity,,,10.0,-X,C0,OK,0.0,1
+Classroom,gravity,,,10.0,-X,C,OK,0.0,1
+Classroom,gravity,,,10.0,-X,D0,OK,3.1622703844612357,0
+Classroom,gravity,,,10.0,-X,D,OK,0.07664348607836147,1
+Classroom,gravity,,,10.0,-X,E,B: over limit,10.790866156221396,0
+Classroom,gravity,,,10.0,+Y,B,gravity,10.000000000000002,0
+Classroom,gravity,,,10.0,+Y,C0,OK,0.0,1
+Classroom,gravity,,,10.0,+Y,C,OK,0.0,1
+Classroom,gravity,,,10.0,+Y,D0,OK,4.171098660049824,0
+Classroom,gravity,,,10.0,+Y,D,OK,1.3750825027427103,1
+Classroom,gravity,,,10.0,+Y,E,B: over limit,8.945527037086702,0
 Classroom,gravity,,,10.0,-Y,B,gravity,10.000000000000002,0
-Classroom,gravity,,,10.0,-Y,C0,平面可靠度不足,,
-Classroom,gravity,,,10.0,-Y,C,候選點不足,,
+Classroom,gravity,,,10.0,-Y,C0,OK,0.0,1
+Classroom,gravity,,,10.0,-Y,C,OK,0.0,1
 Classroom,gravity,,,10.0,-Y,D0,平面可靠度不足,,0
 Classroom,gravity,,,10.0,-Y,D,候選點不足,,0
-Classroom,gravity,,,10.0,-Y,E,B: D failed,7.6362179581867595,0
+Classroom,gravity,,,10.0,-Y,E,B: D failed,11.108767915300554,0
