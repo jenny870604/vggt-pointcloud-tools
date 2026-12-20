@@ -1,4 +1,6 @@
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from PIL import Image, ImageOps
 import gc
 import time
 
@@ -35,6 +37,25 @@ def export_frames(images,points,folder):
     return dest
 
 
+def read_inputs(paths, loader):
+    sizes, tags, inputs = [], [], []
+    with TemporaryDirectory() as tmp:
+        for i, path in enumerate(paths):
+            with Image.open(path) as src:
+                tag = int(src.getexif().get(274, 1))
+                tags.append(tag)
+                if tag in range(2, 9):
+                    upright = ImageOps.exif_transpose(src)
+                    # Write only pixels so downstream loaders cannot apply EXIF twice.
+                    path = Path(tmp) / f"{i:05d}.png"
+                    Image.fromarray(np.asarray(upright.convert("RGB"))).save(path)
+                else:
+                    upright = src
+                sizes.append([upright.height, upright.width])
+                inputs.append(str(path))
+        return loader(inputs), np.asarray(sizes), np.asarray(tags)
+
+
 def main():
     import torch
     import torch.nn.functional as F
@@ -46,11 +67,11 @@ def main():
 
     paths = sorted(
         p for p in IMAGE_DIR.glob("*")
-        if p.suffix.lower() in {".jpg", ".jpeg", ".png"}
+        if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp"}
     )
 
     if len(paths) < 2:
-        raise RuntimeError("請在 my_images 放入至少 2 張 JPG／PNG。")
+        raise RuntimeError("請在 my_images 放入至少 2 張 JPG／PNG／WebP。")
 
     paths = paths[:MAX_IMAGES]
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -58,7 +79,8 @@ def main():
     print("使用照片：", [p.name for p in paths], flush=True)
 
     # 先使用官方讀圖流程，再縮小為 14 的倍數。
-    images = load_and_preprocess_images([str(p) for p in paths])
+    images, sizes, tags = read_inputs(paths, load_and_preprocess_images)
+    print("第一張", paths[0].name, "EXIF", tags[0], "校正後高寬", sizes[0])
     h, w = images.shape[-2:]
     scale = min(1.0, LONG_SIDE / max(h, w))
     new_h = max(14, int(h * scale) // 14 * 14)
@@ -71,6 +93,8 @@ def main():
         align_corners=False,
     ).float()
 
+    preview = (array(images[0]).transpose(1, 2, 0).clip(0, 1)*255).round().astype("u1")
+    Image.fromarray(preview).save(OUTPUT_DIR / "first_input.png")
     print("輸入形狀：", tuple(images.shape), flush=True)
     print("載入模型；第一次需要下載較大的權重檔。", flush=True)
 
@@ -110,6 +134,8 @@ def main():
         points=points,
         confidence=confidence,
         colors=colors,
+        original_image_size_hw=sizes,
+        source_exif_orientation=tags,
         image_names=np.array([p.name for p in paths]),
         inference_seconds=np.array(elapsed),
     )
