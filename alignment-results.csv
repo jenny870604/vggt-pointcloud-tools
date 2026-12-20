@@ -1,136 +1,136 @@
-scene,test,method,passed,trials,success_pct,valid,no_output,mae_deg,max_deg,fallback_to_B
-Lounge,gravity,B,4,16,25.0,16,0,4.75,10.0,
-Lounge,gravity,C0,16,16,100.0,16,0,0.0,0.0,
-Lounge,gravity,C,16,16,100.0,16,0,0.0,0.0,
-Lounge,gravity,D0,6,16,37.5,16,0,2.252504,3.614056,
-Lounge,gravity,D,13,16,81.25,16,0,1.076586,2.787707,
-Lounge,gravity,E,8,16,50.0,16,0,3.998984,11.506885,7
-Lounge,wide,A,0,18,0.0,18,0,25.0,45.0,
-Lounge,wide,B,18,18,100.0,18,0,0.0,0.0,
-Lounge,wide,C0,5,18,27.7778,18,0,12.851656,52.630612,
-Lounge,wide,C,7,18,38.8889,9,9,6.271369,46.98512,
-Lounge,wide,D0,18,18,100.0,18,0,0.0,0.0,
-Lounge,wide,D,18,18,100.0,18,0,0.00676,0.018539,
-Lounge,wide,E,18,18,100.0,18,0,0.00676,0.018539,0
-Lounge,small,A,0,10,0.0,10,0,8.821209,14.106044,
-Lounge,small,B,10,10,100.0,10,0,0.0,0.0,
-Lounge,small,C0,8,10,80.0,10,0,1.546451,3.667266,
-Lounge,small,C,10,10,100.0,10,0,1.223306,1.699056,
-Lounge,small,D0,10,10,100.0,10,0,0.0,0.0,
-Lounge,small,D,10,10,100.0,10,0,0.001252,0.004125,
-Lounge,small,E,10,10,100.0,10,0,0.001252,0.004125,0
-Lecture Room,wide,A,0,18,0.0,18,0,25.0,45.0,
-Lecture Room,wide,B,18,18,100.0,18,0,0.0,0.0,
-Lecture Room,wide,C0,4,18,22.2222,13,5,8.885096,31.566238,
-Lecture Room,wide,C,7,18,38.8889,8,10,2.150812,15.449132,
-Lecture Room,wide,D0,18,18,100.0,18,0,0.0,0.0,
-Lecture Room,wide,D,18,18,100.0,18,0,0.00321,0.012204,
-Lecture Room,wide,E,18,18,100.0,18,0,0.00321,0.012204,0
-Lecture Room,gravity,B,4,16,25.0,16,0,4.75,10.0,
-Lecture Room,gravity,C0,16,16,100.0,16,0,0.0,0.0,
-Lecture Room,gravity,C,16,16,100.0,16,0,0.0,0.0,
-Lecture Room,gravity,D0,10,16,62.5,16,0,2.254221,5.773599,
-Lecture Room,gravity,D,16,16,100.0,16,0,0.025306,0.315216,
-Lecture Room,gravity,E,10,16,62.5,16,0,3.304014,11.782158,6
-Lecture Room,small,A,0,10,0.0,10,0,8.821209,14.106044,
-Lecture Room,small,B,10,10,100.0,10,0,0.0,0.0,
-Lecture Room,small,C0,7,10,70.0,10,0,1.904025,4.893932,
-Lecture Room,small,C,10,10,100.0,10,0,0.016207,0.066045,
-Lecture Room,small,D0,10,10,100.0,10,0,0.0,0.0,
-Lecture Room,small,D,10,10,100.0,10,0,0.001302,0.006512,
-Lecture Room,small,E,10,10,100.0,10,0,0.001302,0.006512,0
-Living Room,gravity,B,4,16,25.0,16,0,4.75,10.0,
-Living Room,gravity,C0,16,16,100.0,16,0,0.0,0.0,
-Living Room,gravity,C,16,16,100.0,16,0,0.0,0.0,
-Living Room,gravity,D0,1,16,6.25,11,5,3.742708,7.338102,
-Living Room,gravity,D,1,16,6.25,11,5,3.49012,5.978675,
-Living Room,gravity,E,1,16,6.25,16,0,5.665015,13.873807,11
-Living Room,wide,A,0,18,0.0,18,0,25.0,45.0,
-Living Room,wide,B,18,18,100.0,18,0,0.0,0.0,
-Living Room,wide,C0,0,18,0.0,5,13,4.929519,6.352157,
-Living Room,wide,C,0,18,0.0,5,13,2.648431,2.687898,
-Living Room,wide,D0,18,18,100.0,18,0,0.0,0.0,
-Living Room,wide,D,18,18,100.0,18,0,0.001508,0.013573,
-Living Room,wide,E,18,18,100.0,18,0,0.001508,0.013573,0
-Living Room,small,A,0,10,0.0,10,0,8.821209,14.106044,
-Living Room,small,B,10,10,100.0,10,0,0.0,0.0,
-Living Room,small,C0,0,10,0.0,7,3,5.515461,6.850994,
-Living Room,small,C,0,10,0.0,7,3,2.6725,2.698196,
-Living Room,small,D0,10,10,100.0,10,0,0.0,0.0,
-Living Room,small,D,10,10,100.0,10,0,0.0,0.0,
-Living Room,small,E,10,10,100.0,10,0,0.0,0.0,0
-Classroom,small,A,0,10,0.0,10,0,8.821209,14.106044,
-Classroom,small,B,10,10,100.0,10,0,0.0,0.0,
-Classroom,small,C0,0,10,0.0,0,10,,,
-Classroom,small,C,0,10,0.0,0,10,,,
-Classroom,small,D0,10,10,100.0,10,0,0.0,0.0,
-Classroom,small,D,10,10,100.0,10,0,0.0,0.0,
-Classroom,small,E,10,10,100.0,10,0,0.0,0.0,0
-Classroom,wide,A,0,18,0.0,18,0,25.0,45.0,
-Classroom,wide,B,18,18,100.0,18,0,0.0,0.0,
-Classroom,wide,C0,0,18,0.0,1,17,3.633028,3.633028,
-Classroom,wide,C,0,18,0.0,0,18,,,
-Classroom,wide,D0,18,18,100.0,18,0,0.0,0.0,
-Classroom,wide,D,18,18,100.0,18,0,0.0,0.0,
-Classroom,wide,E,18,18,100.0,18,0,0.0,0.0,0
-Classroom,gravity,B,4,16,25.0,16,0,4.75,10.0,
-Classroom,gravity,C0,16,16,100.0,16,0,0.0,0.0,
-Classroom,gravity,C,16,16,100.0,16,0,0.0,0.0,
-Classroom,gravity,D0,1,16,6.25,3,13,2.959607,4.171099,
-Classroom,gravity,D,3,16,18.75,3,13,0.483909,1.375083,
-Classroom,gravity,E,3,16,18.75,16,0,4.824218,11.108768,15
-Stairs,wide,A,0,18,0.0,18,0,25.0,45.0,
-Stairs,wide,B,18,18,100.0,18,0,0.0,0.0,
-Stairs,wide,C0,0,18,0.0,18,0,24.480291,77.339955,
-Stairs,wide,C,3,18,16.6667,13,5,25.646104,80.187635,
-Stairs,wide,D0,18,18,100.0,18,0,0.0,0.0,
-Stairs,wide,D,18,18,100.0,18,0,0.005755,0.0148,
-Stairs,wide,E,18,18,100.0,18,0,0.0,0.0,18
-Stairs,cloud,A,4,44,9.0909,44,0,20.405545,44.610555,
-Stairs,cloud,B,4,44,9.0909,44,0,20.818182,45.0,
-Stairs,cloud,C0,7,44,15.9091,41,3,14.459002,79.372519,
-Stairs,cloud,C,18,44,40.9091,35,9,9.772071,83.615953,
-Stairs,cloud,D0,6,44,13.6364,38,6,7.627525,61.789745,
-Stairs,cloud,D,19,44,43.1818,31,13,4.745387,45.85662,
-Stairs,cloud,E,4,44,9.0909,44,0,20.852525,45.0,41
-Stairs,small,A,0,10,0.0,10,0,8.821209,14.106044,
-Stairs,small,B,10,10,100.0,10,0,0.0,0.0,
-Stairs,small,C0,3,10,30.0,10,0,2.879912,7.956323,
-Stairs,small,C,7,10,70.0,9,1,1.150016,2.450224,
-Stairs,small,D0,10,10,100.0,10,0,0.0,0.0,
-Stairs,small,D,10,10,100.0,10,0,0.00296,0.0148,
-Stairs,small,E,10,10,100.0,10,0,0.0,0.0,10
-Stairs,gravity,B,4,16,25.0,16,0,4.75,10.0,
-Stairs,gravity,C0,16,16,100.0,16,0,0.0,0.0,
-Stairs,gravity,C,16,16,100.0,16,0,0.0,0.0,
-Stairs,gravity,D0,4,16,25.0,16,0,3.278435,6.237675,
-Stairs,gravity,D,11,16,68.75,16,0,2.033094,7.833336,
-Stairs,gravity,E,4,16,25.0,16,0,4.844993,10.0,13
-Lounge,cloud,A,4,44,9.0909,44,0,20.708107,44.97679,
-Lounge,cloud,B,4,44,9.0909,44,0,20.818182,45.0,
-Lounge,cloud,C0,23,44,52.2727,44,0,7.777423,43.127175,
-Lounge,cloud,C,25,44,56.8182,27,17,1.195072,2.194548,
-Lounge,cloud,D0,10,44,22.7273,43,1,7.515947,35.325224,
-Lounge,cloud,D,20,44,45.4545,26,18,1.262119,3.032513,
-Lounge,cloud,E,8,44,18.1818,44,0,20.56206,46.489432,35
-Lecture Room,cloud,A,4,44,9.0909,44,0,20.625945,44.96729,
-Lecture Room,cloud,B,4,44,9.0909,44,0,20.818182,45.0,
-Lecture Room,cloud,C0,13,44,29.5455,37,7,7.347617,32.333227,
-Lecture Room,cloud,C,24,44,54.5455,31,13,4.025566,26.993899,
-Lecture Room,cloud,D0,14,44,31.8182,41,3,7.477325,29.651811,
-Lecture Room,cloud,D,26,44,59.0909,32,12,3.889894,27.21819,
-Lecture Room,cloud,E,10,44,22.7273,44,0,20.310008,46.776258,34
-Living Room,cloud,A,4,44,9.0909,44,0,20.810992,44.999651,
-Living Room,cloud,B,4,44,9.0909,44,0,20.818182,45.0,
-Living Room,cloud,C0,0,44,0.0,22,22,9.507688,52.506341,
-Living Room,cloud,C,0,44,0.0,21,23,7.301639,50.500261,
-Living Room,cloud,D0,3,44,6.8182,27,17,12.890917,67.052723,
-Living Room,cloud,D,1,44,2.2727,22,22,10.58124,66.432339,
-Living Room,cloud,E,1,44,2.2727,44,0,21.233708,48.87222,39
-Classroom,cloud,A,4,44,9.0909,44,0,20.807694,44.999993,
-Classroom,cloud,B,4,44,9.0909,44,0,20.818182,45.0,
-Classroom,cloud,C0,2,44,4.5455,5,39,3.043183,4.586745,
-Classroom,cloud,C,4,44,9.0909,4,40,0.515576,1.918594,
-Classroom,cloud,D0,2,44,4.5455,6,38,3.087907,5.762517,
-Classroom,cloud,D,5,44,11.3636,6,38,0.776269,3.094508,
-Classroom,cloud,E,3,44,6.8182,44,0,20.854712,46.089177,43
+scene,test,method,passed,trials,success_pct,valid,no_output,mae_deg,max_deg,fallback_to_B,role,stable,unstable,coverage_pct,conditional_stability_pct,overall_stability_pct
+Lounge,gravity,B,4,16,25.0,16,0,4.75,10.0,,Gravity baseline,4,12,100.0,25.0,25.0
+Lounge,gravity,C0,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Lounge,gravity,C,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Lounge,gravity,D0,6,16,37.5,16,0,2.252504,3.614056,,Hybrid ablation,6,10,100.0,37.5,37.5
+Lounge,gravity,D,13,16,81.25,16,0,1.076586,2.787707,,Hybrid,13,3,100.0,81.25,81.25
+Lounge,gravity,E,8,16,50.0,16,0,3.998984,11.506885,7,Fallback,8,8,100.0,50.0,50.0
+Lounge,wide,A,0,18,0.0,18,0,25.0,45.0,,Camera baseline,0,18,100.0,0.0,0.0
+Lounge,wide,B,18,18,100.0,18,0,0.0,0.0,,Gravity baseline,18,0,100.0,100.0,100.0
+Lounge,wide,C0,5,18,27.7778,18,0,12.851656,52.630612,,Geometry ablation,5,13,100.0,27.777778,27.777778
+Lounge,wide,C,7,18,38.8889,9,9,6.271369,46.98512,,Geometry,7,2,50.0,77.777778,38.888889
+Lounge,wide,D0,18,18,100.0,18,0,0.0,0.0,,Hybrid ablation,18,0,100.0,100.0,100.0
+Lounge,wide,D,18,18,100.0,18,0,0.00676,0.018539,,Hybrid,18,0,100.0,100.0,100.0
+Lounge,wide,E,18,18,100.0,18,0,0.00676,0.018539,0,Fallback,18,0,100.0,100.0,100.0
+Lounge,small,A,0,10,0.0,10,0,8.821209,14.106044,,Camera baseline,0,10,100.0,0.0,0.0
+Lounge,small,B,10,10,100.0,10,0,0.0,0.0,,Gravity baseline,10,0,100.0,100.0,100.0
+Lounge,small,C0,8,10,80.0,10,0,1.546451,3.667266,,Geometry ablation,8,2,100.0,80.0,80.0
+Lounge,small,C,10,10,100.0,10,0,1.223306,1.699056,,Geometry,10,0,100.0,100.0,100.0
+Lounge,small,D0,10,10,100.0,10,0,0.0,0.0,,Hybrid ablation,10,0,100.0,100.0,100.0
+Lounge,small,D,10,10,100.0,10,0,0.001252,0.004125,,Hybrid,10,0,100.0,100.0,100.0
+Lounge,small,E,10,10,100.0,10,0,0.001252,0.004125,0,Fallback,10,0,100.0,100.0,100.0
+Lecture Room,wide,A,0,18,0.0,18,0,25.0,45.0,,Camera baseline,0,18,100.0,0.0,0.0
+Lecture Room,wide,B,18,18,100.0,18,0,0.0,0.0,,Gravity baseline,18,0,100.0,100.0,100.0
+Lecture Room,wide,C0,4,18,22.2222,13,5,8.885096,31.566238,,Geometry ablation,4,9,72.222222,30.769231,22.222222
+Lecture Room,wide,C,7,18,38.8889,8,10,2.150812,15.449132,,Geometry,7,1,44.444444,87.5,38.888889
+Lecture Room,wide,D0,18,18,100.0,18,0,0.0,0.0,,Hybrid ablation,18,0,100.0,100.0,100.0
+Lecture Room,wide,D,18,18,100.0,18,0,0.00321,0.012204,,Hybrid,18,0,100.0,100.0,100.0
+Lecture Room,wide,E,18,18,100.0,18,0,0.00321,0.012204,0,Fallback,18,0,100.0,100.0,100.0
+Lecture Room,gravity,B,4,16,25.0,16,0,4.75,10.0,,Gravity baseline,4,12,100.0,25.0,25.0
+Lecture Room,gravity,C0,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Lecture Room,gravity,C,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Lecture Room,gravity,D0,10,16,62.5,16,0,2.254221,5.773599,,Hybrid ablation,10,6,100.0,62.5,62.5
+Lecture Room,gravity,D,16,16,100.0,16,0,0.025306,0.315216,,Hybrid,16,0,100.0,100.0,100.0
+Lecture Room,gravity,E,10,16,62.5,16,0,3.304014,11.782158,6,Fallback,10,6,100.0,62.5,62.5
+Lecture Room,small,A,0,10,0.0,10,0,8.821209,14.106044,,Camera baseline,0,10,100.0,0.0,0.0
+Lecture Room,small,B,10,10,100.0,10,0,0.0,0.0,,Gravity baseline,10,0,100.0,100.0,100.0
+Lecture Room,small,C0,7,10,70.0,10,0,1.904025,4.893932,,Geometry ablation,7,3,100.0,70.0,70.0
+Lecture Room,small,C,10,10,100.0,10,0,0.016207,0.066045,,Geometry,10,0,100.0,100.0,100.0
+Lecture Room,small,D0,10,10,100.0,10,0,0.0,0.0,,Hybrid ablation,10,0,100.0,100.0,100.0
+Lecture Room,small,D,10,10,100.0,10,0,0.001302,0.006512,,Hybrid,10,0,100.0,100.0,100.0
+Lecture Room,small,E,10,10,100.0,10,0,0.001302,0.006512,0,Fallback,10,0,100.0,100.0,100.0
+Living Room,gravity,B,4,16,25.0,16,0,4.75,10.0,,Gravity baseline,4,12,100.0,25.0,25.0
+Living Room,gravity,C0,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Living Room,gravity,C,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Living Room,gravity,D0,1,16,6.25,11,5,3.742708,7.338102,,Hybrid ablation,1,10,68.75,9.090909,6.25
+Living Room,gravity,D,1,16,6.25,11,5,3.49012,5.978675,,Hybrid,1,10,68.75,9.090909,6.25
+Living Room,gravity,E,1,16,6.25,16,0,5.665015,13.873807,11,Fallback,1,15,100.0,6.25,6.25
+Living Room,wide,A,0,18,0.0,18,0,25.0,45.0,,Camera baseline,0,18,100.0,0.0,0.0
+Living Room,wide,B,18,18,100.0,18,0,0.0,0.0,,Gravity baseline,18,0,100.0,100.0,100.0
+Living Room,wide,C0,0,18,0.0,5,13,4.929519,6.352157,,Geometry ablation,0,5,27.777778,0.0,0.0
+Living Room,wide,C,0,18,0.0,5,13,2.648431,2.687898,,Geometry,0,5,27.777778,0.0,0.0
+Living Room,wide,D0,18,18,100.0,18,0,0.0,0.0,,Hybrid ablation,18,0,100.0,100.0,100.0
+Living Room,wide,D,18,18,100.0,18,0,0.001508,0.013573,,Hybrid,18,0,100.0,100.0,100.0
+Living Room,wide,E,18,18,100.0,18,0,0.001508,0.013573,0,Fallback,18,0,100.0,100.0,100.0
+Living Room,small,A,0,10,0.0,10,0,8.821209,14.106044,,Camera baseline,0,10,100.0,0.0,0.0
+Living Room,small,B,10,10,100.0,10,0,0.0,0.0,,Gravity baseline,10,0,100.0,100.0,100.0
+Living Room,small,C0,0,10,0.0,7,3,5.515461,6.850994,,Geometry ablation,0,7,70.0,0.0,0.0
+Living Room,small,C,0,10,0.0,7,3,2.6725,2.698196,,Geometry,0,7,70.0,0.0,0.0
+Living Room,small,D0,10,10,100.0,10,0,0.0,0.0,,Hybrid ablation,10,0,100.0,100.0,100.0
+Living Room,small,D,10,10,100.0,10,0,0.0,0.0,,Hybrid,10,0,100.0,100.0,100.0
+Living Room,small,E,10,10,100.0,10,0,0.0,0.0,0,Fallback,10,0,100.0,100.0,100.0
+Classroom,small,A,0,10,0.0,10,0,8.821209,14.106044,,Camera baseline,0,10,100.0,0.0,0.0
+Classroom,small,B,10,10,100.0,10,0,0.0,0.0,,Gravity baseline,10,0,100.0,100.0,100.0
+Classroom,small,C0,0,10,0.0,0,10,,,,Geometry ablation,0,0,0.0,,0.0
+Classroom,small,C,0,10,0.0,0,10,,,,Geometry,0,0,0.0,,0.0
+Classroom,small,D0,10,10,100.0,10,0,0.0,0.0,,Hybrid ablation,10,0,100.0,100.0,100.0
+Classroom,small,D,10,10,100.0,10,0,0.0,0.0,,Hybrid,10,0,100.0,100.0,100.0
+Classroom,small,E,10,10,100.0,10,0,0.0,0.0,0,Fallback,10,0,100.0,100.0,100.0
+Classroom,wide,A,0,18,0.0,18,0,25.0,45.0,,Camera baseline,0,18,100.0,0.0,0.0
+Classroom,wide,B,18,18,100.0,18,0,0.0,0.0,,Gravity baseline,18,0,100.0,100.0,100.0
+Classroom,wide,C0,0,18,0.0,1,17,3.633028,3.633028,,Geometry ablation,0,1,5.555556,0.0,0.0
+Classroom,wide,C,0,18,0.0,0,18,,,,Geometry,0,0,0.0,,0.0
+Classroom,wide,D0,18,18,100.0,18,0,0.0,0.0,,Hybrid ablation,18,0,100.0,100.0,100.0
+Classroom,wide,D,18,18,100.0,18,0,0.0,0.0,,Hybrid,18,0,100.0,100.0,100.0
+Classroom,wide,E,18,18,100.0,18,0,0.0,0.0,0,Fallback,18,0,100.0,100.0,100.0
+Classroom,gravity,B,4,16,25.0,16,0,4.75,10.0,,Gravity baseline,4,12,100.0,25.0,25.0
+Classroom,gravity,C0,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Classroom,gravity,C,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Classroom,gravity,D0,1,16,6.25,3,13,2.959607,4.171099,,Hybrid ablation,1,2,18.75,33.333333,6.25
+Classroom,gravity,D,3,16,18.75,3,13,0.483909,1.375083,,Hybrid,3,0,18.75,100.0,18.75
+Classroom,gravity,E,3,16,18.75,16,0,4.824218,11.108768,15,Fallback,3,13,100.0,18.75,18.75
+Stairs,wide,A,0,18,0.0,18,0,25.0,45.0,,Camera baseline,0,18,100.0,0.0,0.0
+Stairs,wide,B,18,18,100.0,18,0,0.0,0.0,,Gravity baseline,18,0,100.0,100.0,100.0
+Stairs,wide,C0,0,18,0.0,18,0,24.480291,77.339955,,Geometry ablation,0,18,100.0,0.0,0.0
+Stairs,wide,C,3,18,16.6667,13,5,25.646104,80.187635,,Geometry,3,10,72.222222,23.076923,16.666667
+Stairs,wide,D0,18,18,100.0,18,0,0.0,0.0,,Hybrid ablation,18,0,100.0,100.0,100.0
+Stairs,wide,D,18,18,100.0,18,0,0.005755,0.0148,,Hybrid,18,0,100.0,100.0,100.0
+Stairs,wide,E,18,18,100.0,18,0,0.0,0.0,18,Fallback,18,0,100.0,100.0,100.0
+Stairs,cloud,A,4,44,9.0909,44,0,20.405545,44.610555,,Camera baseline,4,40,100.0,9.090909,9.090909
+Stairs,cloud,B,4,44,9.0909,44,0,20.818182,45.0,,Gravity baseline,4,40,100.0,9.090909,9.090909
+Stairs,cloud,C0,7,44,15.9091,41,3,14.459002,79.372519,,Geometry ablation,7,34,93.181818,17.073171,15.909091
+Stairs,cloud,C,18,44,40.9091,35,9,9.772071,83.615953,,Geometry,18,17,79.545455,51.428571,40.909091
+Stairs,cloud,D0,6,44,13.6364,38,6,7.627525,61.789745,,Hybrid ablation,6,32,86.363636,15.789474,13.636364
+Stairs,cloud,D,19,44,43.1818,31,13,4.745387,45.85662,,Hybrid,19,12,70.454545,61.290323,43.181818
+Stairs,cloud,E,4,44,9.0909,44,0,20.852525,45.0,41,Fallback,4,40,100.0,9.090909,9.090909
+Stairs,small,A,0,10,0.0,10,0,8.821209,14.106044,,Camera baseline,0,10,100.0,0.0,0.0
+Stairs,small,B,10,10,100.0,10,0,0.0,0.0,,Gravity baseline,10,0,100.0,100.0,100.0
+Stairs,small,C0,3,10,30.0,10,0,2.879912,7.956323,,Geometry ablation,3,7,100.0,30.0,30.0
+Stairs,small,C,7,10,70.0,9,1,1.150016,2.450224,,Geometry,7,2,90.0,77.777778,70.0
+Stairs,small,D0,10,10,100.0,10,0,0.0,0.0,,Hybrid ablation,10,0,100.0,100.0,100.0
+Stairs,small,D,10,10,100.0,10,0,0.00296,0.0148,,Hybrid,10,0,100.0,100.0,100.0
+Stairs,small,E,10,10,100.0,10,0,0.0,0.0,10,Fallback,10,0,100.0,100.0,100.0
+Stairs,gravity,B,4,16,25.0,16,0,4.75,10.0,,Gravity baseline,4,12,100.0,25.0,25.0
+Stairs,gravity,C0,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Stairs,gravity,C,16,16,100.0,16,0,0.0,0.0,,Fixed Control,16,0,100.0,100.0,100.0
+Stairs,gravity,D0,4,16,25.0,16,0,3.278435,6.237675,,Hybrid ablation,4,12,100.0,25.0,25.0
+Stairs,gravity,D,11,16,68.75,16,0,2.033094,7.833336,,Hybrid,11,5,100.0,68.75,68.75
+Stairs,gravity,E,4,16,25.0,16,0,4.844993,10.0,13,Fallback,4,12,100.0,25.0,25.0
+Lounge,cloud,A,4,44,9.0909,44,0,20.708107,44.97679,,Camera baseline,4,40,100.0,9.090909,9.090909
+Lounge,cloud,B,4,44,9.0909,44,0,20.818182,45.0,,Gravity baseline,4,40,100.0,9.090909,9.090909
+Lounge,cloud,C0,23,44,52.2727,44,0,7.777423,43.127175,,Geometry ablation,23,21,100.0,52.272727,52.272727
+Lounge,cloud,C,25,44,56.8182,27,17,1.195072,2.194548,,Geometry,25,2,61.363636,92.592593,56.818182
+Lounge,cloud,D0,10,44,22.7273,43,1,7.515947,35.325224,,Hybrid ablation,10,33,97.727273,23.255814,22.727273
+Lounge,cloud,D,20,44,45.4545,26,18,1.262119,3.032513,,Hybrid,20,6,59.090909,76.923077,45.454545
+Lounge,cloud,E,8,44,18.1818,44,0,20.56206,46.489432,35,Fallback,8,36,100.0,18.181818,18.181818
+Lecture Room,cloud,A,4,44,9.0909,44,0,20.625945,44.96729,,Camera baseline,4,40,100.0,9.090909,9.090909
+Lecture Room,cloud,B,4,44,9.0909,44,0,20.818182,45.0,,Gravity baseline,4,40,100.0,9.090909,9.090909
+Lecture Room,cloud,C0,13,44,29.5455,37,7,7.347617,32.333227,,Geometry ablation,13,24,84.090909,35.135135,29.545455
+Lecture Room,cloud,C,24,44,54.5455,31,13,4.025566,26.993899,,Geometry,24,7,70.454545,77.419355,54.545455
+Lecture Room,cloud,D0,14,44,31.8182,41,3,7.477325,29.651811,,Hybrid ablation,14,27,93.181818,34.146341,31.818182
+Lecture Room,cloud,D,26,44,59.0909,32,12,3.889894,27.21819,,Hybrid,26,6,72.727273,81.25,59.090909
+Lecture Room,cloud,E,10,44,22.7273,44,0,20.310008,46.776258,34,Fallback,10,34,100.0,22.727273,22.727273
+Living Room,cloud,A,4,44,9.0909,44,0,20.810992,44.999651,,Camera baseline,4,40,100.0,9.090909,9.090909
+Living Room,cloud,B,4,44,9.0909,44,0,20.818182,45.0,,Gravity baseline,4,40,100.0,9.090909,9.090909
+Living Room,cloud,C0,0,44,0.0,22,22,9.507688,52.506341,,Geometry ablation,0,22,50.0,0.0,0.0
+Living Room,cloud,C,0,44,0.0,21,23,7.301639,50.500261,,Geometry,0,21,47.727273,0.0,0.0
+Living Room,cloud,D0,3,44,6.8182,27,17,12.890917,67.052723,,Hybrid ablation,3,24,61.363636,11.111111,6.818182
+Living Room,cloud,D,1,44,2.2727,22,22,10.58124,66.432339,,Hybrid,1,21,50.0,4.545455,2.272727
+Living Room,cloud,E,1,44,2.2727,44,0,21.233708,48.87222,39,Fallback,1,43,100.0,2.272727,2.272727
+Classroom,cloud,A,4,44,9.0909,44,0,20.807694,44.999993,,Camera baseline,4,40,100.0,9.090909,9.090909
+Classroom,cloud,B,4,44,9.0909,44,0,20.818182,45.0,,Gravity baseline,4,40,100.0,9.090909,9.090909
+Classroom,cloud,C0,2,44,4.5455,5,39,3.043183,4.586745,,Geometry ablation,2,3,11.363636,40.0,4.545455
+Classroom,cloud,C,4,44,9.0909,4,40,0.515576,1.918594,,Geometry,4,0,9.090909,100.0,9.090909
+Classroom,cloud,D0,2,44,4.5455,6,38,3.087907,5.762517,,Hybrid ablation,2,4,13.636364,33.333333,4.545455
+Classroom,cloud,D,5,44,11.3636,6,38,0.776269,3.094508,,Hybrid,5,1,13.636364,83.333333,11.363636
+Classroom,cloud,E,3,44,6.8182,44,0,20.854712,46.089177,43,Fallback,3,41,100.0,6.818182,6.818182

@@ -1,5 +1,6 @@
 """Run either stability or gravity sensitivity on an A/B pair."""
 import sys
+from evaluation_metrics import metrics
 import argparse
 from rotation import parser, load, methods, trial, table, np, plt, angle
 
@@ -41,17 +42,18 @@ def stability(argv):
                  STD_deg=valid.std() if valid.size else None,
                  Max_deg=valid.max() if valid.size else None,
                  success_pct=rate,fallback_pct=fallback)
+        rec.update(metrics('sync', k, group, 'error_deg', a.threshold, ok))
         summary.append(rec)
-        print(k,'有效',len(valid),'/',n,'成功率',f'{rate:.1f}%' if ok else '基準失敗')
+        print(k,'有效',len(valid),'/',n,'整體穩定率',f'{rate:.1f}%' if ok else '基準失敗')
         ax.plot(range(n),errs,marker=marker,label=k,color=color,linestyle='--' if k=='E' else '-',fillstyle='none')
         bx.bar(k,rate or 0,color=color)
         bx.text(k,(rate or 0)+2,f'{rate:.1f}%' if ok else 'N/A',ha='center')
     table(out/'summary.csv',summary)
     ax.axhline(a.threshold,color='grey',ls=':',label='Threshold')
     ax.set_xticks(range(n),[f'{r:g},{h:g}' for r,h in pairs],rotation=45)
-    ax.set(xlabel='Roll, Pitch (deg)',ylabel='Recovery error (deg)',title='Stability relative to each method’s baseline | gaps = unavailable')
+    ax.set(xlabel='Roll, Pitch (deg)',ylabel='Relative drift (deg)',title='Rotation equivariance check | gaps = unavailable')
     ax.legend(ncol=6)
-    bx.set(ylim=(0,115),ylabel='Success (%)',title=f'Error ≤ {a.threshold:g}° including failed trials in denominator')
+    bx.set(ylim=(0,115),ylabel='Overall stability (%)',title=f'Drift ≤ {a.threshold:g}° including failed trials in denominator')
     fig.savefig(out/'stability.png',dpi=160)
     plt.close(fig)
     print('完成',out)
@@ -104,10 +106,13 @@ def gravity(argv):
                 MAE_deg=mean,STD_deg=np.std(errs) if errs else None,Max_deg=max(errs,default=None),
                 success_pct=rate,mean_gap_to_fixed_C_deg=np.mean(gaps) if gaps else None,
                 fallback_count=sum(r['status'].startswith('B:') for r in g) if k=='E' else None))
+            stats[-1].update(metrics('gravity', k, g, 'drift_deg', a.threshold, base[k][0] is not None))
             if degree is not None:
                 values.append(mean);rates.append(rate)
+        if k in ('C0','C'):
+            color = '#84909c'
         for ax,y in zip(axes,[values,rates]):
-            ax.plot(levels,y,color=color,marker=marker,ms=8,label=k,
+            ax.plot(levels,y,color=color,marker=marker,ms=8,label=(k+' (Fixed Control)' if k in ('C0','C') else k),
                     linestyle='--' if k=='E' else '-',fillstyle='none')
             ax.set_xticks(levels)
             ax.set_xlabel('Injected gravity error (deg)')

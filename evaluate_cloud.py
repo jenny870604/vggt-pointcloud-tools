@@ -3,6 +3,7 @@ Direction labels match gravity trials via Q.T @ up. Drift is relative to each
 method's unperturbed up vector, not an absolute leveling error.
 """
 import sys
+from evaluation_metrics import metrics
 import numpy as np
 from rotation import parser, load, methods, table, plt, angle
 from alignment_geometry import compare
@@ -62,6 +63,7 @@ def main(argv):
                 MAE_deg=mean,STD_deg=np.std(errs) if errs else None,Max_deg=max(errs,default=None),
                 success_pct=rate,mean_gap_to_baseline_C_deg=np.mean(gaps) if gaps else None,
                 fallback_count=sum(r['status'].startswith('B:') for r in g) if k=='E' else None))
+            stats[-1].update(metrics('cloud', k, g, 'drift_deg', a.threshold, base[k][0] is not None))
             if degree is not None:
                 values.append(mean);rates.append(rate)
         for ax,y in zip(axes,[values,rates]):

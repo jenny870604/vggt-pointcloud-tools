@@ -1,4 +1,4 @@
-# VGGT Point Cloud Tools
+# VGGT Point Cloud Leveling Methods and Their Robustness
 
 **English** · [繁體中文](README.zh-TW.md) · [Alignment stability tests](#alignment-stability-tests)
 
@@ -23,11 +23,11 @@ Already have a point cloud and GeoCalib parameters? Skip to [Compare seven align
 
 `run_all.py` saves candidate statuses, files and selection in `E_candidates.csv`. E chooses only between B and D.
 
-**Five scenes · Seven methods · Four tests**
+**Five scenes · Three experiments · Seven methods**
 
-![Pass counts across five scenes](docs/alignment-summary.svg)
+![Direction stability relative to each baseline](docs/alignment-summary.svg)
 
-With the cloud fixed, D passed **44/80** gravity trials and D0 passed **22/80**. With gravity fixed and the cloud tilted, C and D each passed **71/220**. These counts measure repeatability.
+Joint rotation checks coordinate consistency. Separate tests probe gravity bias and cloud tilt. Each method uses its own baseline. Absolute accuracy remains unverified.
 
 [VGGT license](LICENSE.txt)
 <!-- /alignment-overview -->
@@ -45,7 +45,7 @@ The pipeline uses [VGGT](https://github.com/facebookresearch/vggt) for reconstru
 | `run_ransac.py` | Fit a plane to the point cloud using RANSAC |
 | `run_all.py` | Compare methods A–E using an existing PLY file and gravity estimate |
 | `rotation.py` | Rotate a cloud and export aligned clouds and previews |
-| `evaluate.py stability` | Measure recovery across roll and pitch perturbations |
+| `evaluate.py stability` | Verify rotation equivariance |
 | `evaluate.py gravity` | Test B, C0, C, D0, D and E with a fixed cloud and perturbed gravity |
 | `evaluate_cloud.py` | Tilt the cloud with gravity fixed and test all seven methods |
 
@@ -157,7 +157,7 @@ Omit `--roll` and `--pitch` to enter angles interactively. Each run writes the s
 
 ### Results across five scenes
 
-These tests use `--tol 0.012` (the default for `run_all.py` is 0.012) and `--max-angle 5`. After mapping back to the original frame, a trial passes if the vertical direction stays within 2° of that method’s unperturbed direction. Failed fits count against the success rate. Mean errors include valid outputs only. Cells show passes / trials.
+Settings were `--tol 0.012` and `--max-angle 5`. Counts show stable / total trials. Stability requires drift ≤2° from the method’s own unperturbed direction in the original frame. Means include available outputs only.
 
 The five-scene totals include only the Classroom rerun with a different first image. The earlier reconstruction is retained for context. These two runs do not isolate the effect of the first image.
 
@@ -165,7 +165,7 @@ Small rotations use ten angle pairs. The wide sweep tests each axis separately f
 
 Cloud-only trials keep gravity fixed and use four directions at 1°, 3° and every 5° from 5° to 45°. Labels describe fixed up mapped back into the original cloud frame. C0 and C refit the plane. Only 1°, 3°, 5° and 10° overlap with the gravity test.
 
-#### Small rotations
+#### 1a Rotation equivariance check (small)
 
 | Scene | A | B | C0 | C | D0 | D | E |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -176,7 +176,7 @@ Cloud-only trials keep gravity fixed and use four directions at 1°, 3° and eve
 | Stairs | 0/10 | 10/10 | 3/10 | 7/10 | 10/10 | 10/10 | 10/10 |
 | Total | 0/50 | 50/50 | 18/50 | 27/50 | 50/50 | 50/50 | 50/50 |
 
-#### Wide rotations
+#### 1b Rotation equivariance check (wide)
 
 | Scene | A | B | C0 | C | D0 | D | E |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -187,9 +187,9 @@ Cloud-only trials keep gravity fixed and use four directions at 1°, 3° and eve
 | Stairs | 0/18 | 18/18 | 0/18 | 3/18 | 18/18 | 18/18 | 18/18 |
 | Total | 0/90 | 90/90 | 9/90 | 17/90 | 90/90 | 90/90 | 90/90 |
 
-#### Gravity offsets
+#### 2 Gravity sensitivity (C0 and C are Fixed Controls)
 
-| Scene | A | B | C0 | C | D0 | D | E |
+| Scene | A | B | C0 (Fixed Control) | C (Fixed Control) | D0 | D | E |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Lounge | — | 4/16 | 16/16 | 16/16 | 6/16 | 13/16 | 8/16 |
 | Lecture Room | — | 4/16 | 16/16 | 16/16 | 10/16 | 16/16 | 10/16 |
@@ -198,7 +198,7 @@ Cloud-only trials keep gravity fixed and use four directions at 1°, 3° and eve
 | Stairs | — | 4/16 | 16/16 | 16/16 | 4/16 | 11/16 | 4/16 |
 | Total | — | 20/80 | 80/80 | 80/80 | 22/80 | 44/80 | 26/80 |
 
-#### Cloud-only rotation (fixed gravity)
+#### 3 Cloud–gravity inconsistency (cloud tilt only)
 
 | Scene | A | B | C0 | C | D0 | D | E |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -221,15 +221,30 @@ Cloud-only trials keep gravity fixed and use four directions at 1°, 3° and eve
 
 C0 and C correct A. D0 and D correct B. These angles describe the requested correction, not the remaining tilt.
 
-#### What changed across scenes
+#### Interpreting the results
 
-- **SVD refinement.** Under gravity offsets, D improved on D0 by 22 passes overall. In Living Room both passed 1/16. D produced no plane in five trials and exceeded 2° in ten others.
-- **Classroom reruns.** Previously C0 failed its reliability check and C had too few inliers. Both now have baselines. C proposed a 1.6409° correction and D proposed 1.3111°. E selected D. These corrections do not measure absolute accuracy.
-- **Joint rotations.** In Classroom, C returned no valid plane in 28 trials. D passed all 28. The sole valid C0 fit drifted 3.63°, above the 2° threshold.
-- **Gravity offsets.** Classroom D passed 3/16, down from 5/16 previously. All three valid outputs passed and 13 fits failed. E selected D once and B 15 times (13 failed fits, two corrections above 5°). C0 and C ignore gravity and remain fixed in this test.
-- **Stairs.** E selected B because the baseline D correction of 6.7027° exceeded 5°. Under cloud-only rotation, D passed 19/44 and E passed 4/44.
+- **Joint rotations** preserve the relative orientation of gravity and the cloud. Consistency for B, D0, D and E is expected even with biased gravity. C0 and C use a fixed search direction.
+- **Gravity sensitivity** uses C0 and C as fixed controls. Only 1° offsets fall within B’s 2° threshold (20/80). D stayed stable in 44/80 trials and D0 in 22/80. Both recorded 1/16 in Living Room. E depends on fit reliability and the proposed correction.
+- **Cloud tilt** produced 71/220 stable trials each for C and D. Counts were 25/44 and 20/44 in Lounge, versus 24/44 and 26/44 in Lecture Room. Equal totals hide scene differences.
 
-These trials measure repeatability relative to each method’s original direction. Absolute leveling accuracy requires an independent vertical reference.
+Coverage = valid / total. Conditional stability = stable / valid (N/A without valid outputs). Overall stability = stable / total. Drift above 2° alone cannot establish that a plane is wrong.
+
+| Method | No output | Drift >2° | Stable | Coverage | Conditional | Overall |
+|---|---:|---:|---:|---:|---:|---:|
+| C0 | 71 | 104 | 45 | 67.73% | 30.20% | 20.45% |
+| C | 102 | 47 | 71 | 53.64% | 60.17% | 32.27% |
+| D0 | 65 | 120 | 35 | 70.45% | 22.58% | 15.91% |
+| D | 103 | 46 | 71 | 53.18% | 60.68% | 32.27% |
+
+#### Conclusions and limitations
+
+Under cloud tilt, refined variants had lower coverage and higher conditional stability. Means over different valid subsets cannot rank methods. Each scene contributes one reconstruction. Trials share the cloud and fixed seed, so they are dependent. The 25° search limit, 5° fallback and 2° drift threshold affect outcomes. No overall winner is established.
+
+#### Refresh the figures
+
+Keep `evaluation_metrics.py` beside the evaluation scripts. Run `python generate_summary.py` at the project root to validate the archived five-scene counts and refresh two CSVs and four SVGs. Legacy `success_pct` denotes overall stability. New outputs are stored separately and are not automatically merged.
+
+[Equivariance](docs/rotation-equivariance.svg) · [Gravity](docs/gravity-sensitivity.svg) · [Cloud tilt](docs/cloud-stability.svg)
 
 [Summary](alignment-results.csv) · [Trials](docs/alignment-trials.csv) · [Baseline corrections](docs/alignment-baselines.csv) · [Cloud CSV](docs/cloud-by-angle.csv)
 

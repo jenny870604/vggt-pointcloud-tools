@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 487" font-family="Arial, sans-serif"><rect width="100%" height="100%" fill="white"/>
+<text x="32" y="40" font-size="26" font-weight="700" fill="#18344b">VGGT   /   Direction stability across five scenes</text>
+<text x="32" y="69" font-size="16" font-weight="400" fill="#18344b">Drift from each method’s own baseline. These tests do not measure absolute leveling accuracy.</text>
+<rect x="32" y="91" width="17" height="15" fill="#087f76"/>
+<text x="57" y="104" font-size="15" font-weight="400" fill="#18344b">Stable (≤ 2°)</text>
+<rect x="237" y="91" width="17" height="15" fill="#db8735"/>
+<text x="262" y="104" font-size="15" font-weight="400" fill="#18344b">Drift > 2°</text>
+<rect x="442" y="91" width="17" height="15" fill="#dfe6ed"/>
+<text x="467" y="104" font-size="15" font-weight="400" fill="#18344b">No output</text>
+<text x="32" y="151" font-size="21" font-weight="700" fill="#18344b">03   Cloud tilt  /  fixed gravity</text>
+<text x="32" y="175" font-size="15" font-weight="400" fill="#18344b">Coverage includes all available outputs. Conditional stability uses only those outputs.</text>
+<text x="32" y="209" font-size="14" font-weight="700" fill="#18344b">Method</text>
+<text x="209" y="209" font-size="14" font-weight="700" fill="#18344b">Share of all trials</text>
+<text x="610" y="209" font-size="14" font-weight="700" fill="#18344b">Stable / all</text>
+<text x="722" y="209" font-size="14" font-weight="700" fill="#18344b">Coverage</text>
+<text x="839" y="209" font-size="14" font-weight="700" fill="#18344b">Conditional</text>
+<text x="951" y="209" font-size="14" font-weight="700" fill="#18344b">Overall</text>
+<text x="32" y="241" font-size="16" font-weight="700" fill="#18344b">A</text>
+<rect x="209" y="227" width="33.90909090909091" height="17" fill="#087f76"/>
+<rect x="242.9090909090909" y="227" width="339.09090909090907" height="17" fill="#db8735"/>
+<rect x="582.0" y="227" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="241" font-size="15" font-weight="400" fill="#18344b">20 / 220</text>
+<text x="722" y="241" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="241" font-size="15" font-weight="400" fill="#18344b">9.1%</text>
+<text x="951" y="241" font-size="15" font-weight="400" fill="#18344b">9.1%</text>
+<text x="32" y="273" font-size="16" font-weight="700" fill="#18344b">B</text>
+<rect x="209" y="259" width="33.90909090909091" height="17" fill="#087f76"/>
+<rect x="242.9090909090909" y="259" width="339.09090909090907" height="17" fill="#db8735"/>
+<rect x="582.0" y="259" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="273" font-size="15" font-weight="400" fill="#18344b">20 / 220</text>
+<text x="722" y="273" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="273" font-size="15" font-weight="400" fill="#18344b">9.1%</text>
+<text x="951" y="273" font-size="15" font-weight="400" fill="#18344b">9.1%</text>
+<text x="32" y="305" font-size="16" font-weight="700" fill="#18344b">C0</text>
+<rect x="209" y="291" width="76.29545454545455" height="17" fill="#087f76"/>
+<rect x="285.29545454545456" y="291" width="176.3272727272727" height="17" fill="#db8735"/>
+<rect x="461.6227272727273" y="291" width="120.37727272727273" height="17" fill="#dfe6ed"/>
+<text x="610" y="305" font-size="15" font-weight="400" fill="#18344b">45 / 220</text>
+<text x="722" y="305" font-size="15" font-weight="400" fill="#18344b">67.7%</text>
+<text x="839" y="305" font-size="15" font-weight="400" fill="#18344b">30.2%</text>
+<text x="951" y="305" font-size="15" font-weight="400" fill="#18344b">20.5%</text>
+<text x="32" y="337" font-size="16" font-weight="700" fill="#18344b">C</text>
+<rect x="209" y="323" width="120.37727272727273" height="17" fill="#087f76"/>
+<rect x="329.3772727272727" y="323" width="79.68636363636364" height="17" fill="#db8735"/>
+<rect x="409.06363636363636" y="323" width="172.93636363636364" height="17" fill="#dfe6ed"/>
+<text x="610" y="337" font-size="15" font-weight="400" fill="#18344b">71 / 220</text>
+<text x="722" y="337" font-size="15" font-weight="400" fill="#18344b">53.6%</text>
+<text x="839" y="337" font-size="15" font-weight="400" fill="#18344b">60.2%</text>
+<text x="951" y="337" font-size="15" font-weight="400" fill="#18344b">32.3%</text>
+<text x="32" y="369" font-size="16" font-weight="700" fill="#18344b">D0</text>
+<rect x="209" y="355" width="59.34090909090909" height="17" fill="#087f76"/>
+<rect x="268.3409090909091" y="355" width="203.45454545454547" height="17" fill="#db8735"/>
+<rect x="471.7954545454546" y="355" width="110.20454545454545" height="17" fill="#dfe6ed"/>
+<text x="610" y="369" font-size="15" font-weight="400" fill="#18344b">35 / 220</text>
+<text x="722" y="369" font-size="15" font-weight="400" fill="#18344b">70.5%</text>
+<text x="839" y="369" font-size="15" font-weight="400" fill="#18344b">22.6%</text>
+<text x="951" y="369" font-size="15" font-weight="400" fill="#18344b">15.9%</text>
+<text x="32" y="401" font-size="16" font-weight="700" fill="#18344b">D</text>
+<rect x="209" y="387" width="120.37727272727273" height="17" fill="#087f76"/>
+<rect x="329.3772727272727" y="387" width="77.99090909090908" height="17" fill="#db8735"/>
+<rect x="407.3681818181818" y="387" width="174.63181818181818" height="17" fill="#dfe6ed"/>
+<text x="610" y="401" font-size="15" font-weight="400" fill="#18344b">71 / 220</text>
+<text x="722" y="401" font-size="15" font-weight="400" fill="#18344b">53.2%</text>
+<text x="839" y="401" font-size="15" font-weight="400" fill="#18344b">60.7%</text>
+<text x="951" y="401" font-size="15" font-weight="400" fill="#18344b">32.3%</text>
+<text x="32" y="433" font-size="16" font-weight="700" fill="#18344b">E</text>
+<rect x="209" y="419" width="44.08181818181818" height="17" fill="#087f76"/>
+<rect x="253.08181818181816" y="419" width="328.91818181818184" height="17" fill="#db8735"/>
+<rect x="582.0" y="419" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="433" font-size="15" font-weight="400" fill="#18344b">26 / 220</text>
+<text x="722" y="433" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="433" font-size="15" font-weight="400" fill="#18344b">11.8%</text>
+<text x="951" y="433" font-size="15" font-weight="400" fill="#18344b">11.8%</text></svg>

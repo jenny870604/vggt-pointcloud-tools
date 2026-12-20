@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 823" font-family="Arial, sans-serif"><rect width="100%" height="100%" fill="white"/>
+<text x="32" y="40" font-size="26" font-weight="700" fill="#18344b">VGGT   /   Direction stability across five scenes</text>
+<text x="32" y="69" font-size="16" font-weight="400" fill="#18344b">Drift from each method’s own baseline. These tests do not measure absolute leveling accuracy.</text>
+<rect x="32" y="91" width="17" height="15" fill="#087f76"/>
+<text x="57" y="104" font-size="15" font-weight="400" fill="#18344b">Stable (≤ 2°)</text>
+<rect x="237" y="91" width="17" height="15" fill="#db8735"/>
+<text x="262" y="104" font-size="15" font-weight="400" fill="#18344b">Drift > 2°</text>
+<rect x="442" y="91" width="17" height="15" fill="#dfe6ed"/>
+<text x="467" y="104" font-size="15" font-weight="400" fill="#18344b">No output</text>
+<text x="32" y="151" font-size="21" font-weight="700" fill="#18344b">01a   Rotation equivariance  /  small</text>
+<text x="32" y="175" font-size="15" font-weight="400" fill="#18344b">Consistency check only. Cloud and gravity rotate together.</text>
+<text x="32" y="209" font-size="14" font-weight="700" fill="#18344b">Method</text>
+<text x="209" y="209" font-size="14" font-weight="700" fill="#18344b">Share of all trials</text>
+<text x="610" y="209" font-size="14" font-weight="700" fill="#18344b">Stable / all</text>
+<text x="722" y="209" font-size="14" font-weight="700" fill="#18344b">Coverage</text>
+<text x="839" y="209" font-size="14" font-weight="700" fill="#18344b">Conditional</text>
+<text x="951" y="209" font-size="14" font-weight="700" fill="#18344b">Overall</text>
+<text x="32" y="241" font-size="16" font-weight="700" fill="#18344b">A</text>
+<rect x="209" y="227" width="0.0" height="17" fill="#087f76"/>
+<rect x="209.0" y="227" width="373.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="227" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="241" font-size="15" font-weight="400" fill="#18344b">0 / 50</text>
+<text x="722" y="241" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="241" font-size="15" font-weight="400" fill="#18344b">0.0%</text>
+<text x="951" y="241" font-size="15" font-weight="400" fill="#18344b">0.0%</text>
+<text x="32" y="273" font-size="16" font-weight="700" fill="#18344b">B</text>
+<rect x="209" y="259" width="373.0" height="17" fill="#087f76"/>
+<rect x="582.0" y="259" width="0.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="259" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="273" font-size="15" font-weight="400" fill="#18344b">50 / 50</text>
+<text x="722" y="273" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="273" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="951" y="273" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="32" y="305" font-size="16" font-weight="700" fill="#18344b">C0</text>
+<rect x="209" y="291" width="134.28" height="17" fill="#087f76"/>
+<rect x="343.28" y="291" width="141.74" height="17" fill="#db8735"/>
+<rect x="485.02" y="291" width="96.98" height="17" fill="#dfe6ed"/>
+<text x="610" y="305" font-size="15" font-weight="400" fill="#18344b">18 / 50</text>
+<text x="722" y="305" font-size="15" font-weight="400" fill="#18344b">74.0%</text>
+<text x="839" y="305" font-size="15" font-weight="400" fill="#18344b">48.6%</text>
+<text x="951" y="305" font-size="15" font-weight="400" fill="#18344b">36.0%</text>
+<text x="32" y="337" font-size="16" font-weight="700" fill="#18344b">C</text>
+<rect x="209" y="323" width="201.42" height="17" fill="#087f76"/>
+<rect x="410.41999999999996" y="323" width="67.14" height="17" fill="#db8735"/>
+<rect x="477.55999999999995" y="323" width="104.44" height="17" fill="#dfe6ed"/>
+<text x="610" y="337" font-size="15" font-weight="400" fill="#18344b">27 / 50</text>
+<text x="722" y="337" font-size="15" font-weight="400" fill="#18344b">72.0%</text>
+<text x="839" y="337" font-size="15" font-weight="400" fill="#18344b">75.0%</text>
+<text x="951" y="337" font-size="15" font-weight="400" fill="#18344b">54.0%</text>
+<text x="32" y="369" font-size="16" font-weight="700" fill="#18344b">D0</text>
+<rect x="209" y="355" width="373.0" height="17" fill="#087f76"/>
+<rect x="582.0" y="355" width="0.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="355" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="369" font-size="15" font-weight="400" fill="#18344b">50 / 50</text>
+<text x="722" y="369" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="369" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="951" y="369" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="32" y="401" font-size="16" font-weight="700" fill="#18344b">D</text>
+<rect x="209" y="387" width="373.0" height="17" fill="#087f76"/>
+<rect x="582.0" y="387" width="0.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="387" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="401" font-size="15" font-weight="400" fill="#18344b">50 / 50</text>
+<text x="722" y="401" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="401" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="951" y="401" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="32" y="433" font-size="16" font-weight="700" fill="#18344b">E</text>
+<rect x="209" y="419" width="373.0" height="17" fill="#087f76"/>
+<rect x="582.0" y="419" width="0.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="419" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="433" font-size="15" font-weight="400" fill="#18344b">50 / 50</text>
+<text x="722" y="433" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="433" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="951" y="433" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="32" y="487" font-size="21" font-weight="700" fill="#18344b">01b   Rotation equivariance  /  wide</text>
+<text x="32" y="511" font-size="15" font-weight="400" fill="#18344b">Consistency check only. Cloud and gravity rotate together.</text>
+<text x="32" y="545" font-size="14" font-weight="700" fill="#18344b">Method</text>
+<text x="209" y="545" font-size="14" font-weight="700" fill="#18344b">Share of all trials</text>
+<text x="610" y="545" font-size="14" font-weight="700" fill="#18344b">Stable / all</text>
+<text x="722" y="545" font-size="14" font-weight="700" fill="#18344b">Coverage</text>
+<text x="839" y="545" font-size="14" font-weight="700" fill="#18344b">Conditional</text>
+<text x="951" y="545" font-size="14" font-weight="700" fill="#18344b">Overall</text>
+<text x="32" y="577" font-size="16" font-weight="700" fill="#18344b">A</text>
+<rect x="209" y="563" width="0.0" height="17" fill="#087f76"/>
+<rect x="209.0" y="563" width="373.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="563" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="577" font-size="15" font-weight="400" fill="#18344b">0 / 90</text>
+<text x="722" y="577" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="577" font-size="15" font-weight="400" fill="#18344b">0.0%</text>
+<text x="951" y="577" font-size="15" font-weight="400" fill="#18344b">0.0%</text>
+<text x="32" y="609" font-size="16" font-weight="700" fill="#18344b">B</text>
+<rect x="209" y="595" width="373.0" height="17" fill="#087f76"/>
+<rect x="582.0" y="595" width="0.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="595" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="609" font-size="15" font-weight="400" fill="#18344b">90 / 90</text>
+<text x="722" y="609" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="609" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="951" y="609" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="32" y="641" font-size="16" font-weight="700" fill="#18344b">C0</text>
+<rect x="209" y="627" width="37.3" height="17" fill="#087f76"/>
+<rect x="246.3" y="627" width="190.64444444444445" height="17" fill="#db8735"/>
+<rect x="436.94444444444446" y="627" width="145.05555555555554" height="17" fill="#dfe6ed"/>
+<text x="610" y="641" font-size="15" font-weight="400" fill="#18344b">9 / 90</text>
+<text x="722" y="641" font-size="15" font-weight="400" fill="#18344b">61.1%</text>
+<text x="839" y="641" font-size="15" font-weight="400" fill="#18344b">16.4%</text>
+<text x="951" y="641" font-size="15" font-weight="400" fill="#18344b">10.0%</text>
+<text x="32" y="673" font-size="16" font-weight="700" fill="#18344b">C</text>
+<rect x="209" y="659" width="70.45555555555555" height="17" fill="#087f76"/>
+<rect x="279.4555555555555" y="659" width="74.6" height="17" fill="#db8735"/>
+<rect x="354.05555555555554" y="659" width="227.94444444444446" height="17" fill="#dfe6ed"/>
+<text x="610" y="673" font-size="15" font-weight="400" fill="#18344b">17 / 90</text>
+<text x="722" y="673" font-size="15" font-weight="400" fill="#18344b">38.9%</text>
+<text x="839" y="673" font-size="15" font-weight="400" fill="#18344b">48.6%</text>
+<text x="951" y="673" font-size="15" font-weight="400" fill="#18344b">18.9%</text>
+<text x="32" y="705" font-size="16" font-weight="700" fill="#18344b">D0</text>
+<rect x="209" y="691" width="373.0" height="17" fill="#087f76"/>
+<rect x="582.0" y="691" width="0.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="691" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="705" font-size="15" font-weight="400" fill="#18344b">90 / 90</text>
+<text x="722" y="705" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="705" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="951" y="705" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="32" y="737" font-size="16" font-weight="700" fill="#18344b">D</text>
+<rect x="209" y="723" width="373.0" height="17" fill="#087f76"/>
+<rect x="582.0" y="723" width="0.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="723" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="737" font-size="15" font-weight="400" fill="#18344b">90 / 90</text>
+<text x="722" y="737" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="737" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="951" y="737" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="32" y="769" font-size="16" font-weight="700" fill="#18344b">E</text>
+<rect x="209" y="755" width="373.0" height="17" fill="#087f76"/>
+<rect x="582.0" y="755" width="0.0" height="17" fill="#db8735"/>
+<rect x="582.0" y="755" width="0.0" height="17" fill="#dfe6ed"/>
+<text x="610" y="769" font-size="15" font-weight="400" fill="#18344b">90 / 90</text>
+<text x="722" y="769" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="839" y="769" font-size="15" font-weight="400" fill="#18344b">100.0%</text>
+<text x="951" y="769" font-size="15" font-weight="400" fill="#18344b">100.0%</text></svg>
